@@ -727,7 +727,7 @@ function plans(){
  <h3>${price(p)}</h3><p>${num(p.seats)} sièges · ${num(p.topics)} suivis · ${num(p.questions)} questions / mois · ${num(p.documents)} documents</p>
  <details><summary>Fonctionnalités incluses</summary><ul>${p.features.map(x=>`<li>${e(labels[x]||x)}${p.experimental?.includes(x)?' (expérimental)':''}</li>`).join('')}</ul></details>
  <div class="actions">${isAdmin(s)&&s.local&&s.billing.status==='sandbox'&&plan.id!==p.id?form('plan',hidden('plan',p.id),'Tester '+p.name):''}
- ${p.quote||!s.stripe?link('mailto:contact@leka.digital?subject=Evidaxo%20'+encodeURIComponent(p.name),'Contacter l’équipe','sm'):isAdmin(s)&&!['active','trialing'].includes(s.billing.status)?form('checkout',hidden('plan',p.id),'Stripe test · '+p.name):''}</div></article>`).join('')}</div>`;
+ ${p.quote||!s.stripe?link('mailto:contact@evidaxo.com?subject=Evidaxo%20'+encodeURIComponent(p.name),'Contacter l’équipe','sm'):isAdmin(s)&&!['active','trialing'].includes(s.billing.status)?form('checkout',hidden('plan',p.id),'Stripe test · '+p.name):''}</div></article>`).join('')}</div>`;
 }
 // Public examples only. Never copy an internal term into an external lookup.
 const examples={
