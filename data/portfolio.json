@@ -1,0 +1,1045 @@
+{
+  "workspace": {
+    "name": "Espace démo micronutrition",
+    "note": "Portefeuille, produits et documents internes fictifs, créés pour la démonstration. Publications, essais et textes réglementaires réels, issus de sources publiques."
+  },
+  "actives": [
+    {
+      "id": "tryptophane",
+      "label": "L-tryptophane",
+      "family": "Acide aminé",
+      "claims": "none",
+      "epmc": "((TITLE:\"tryptophan supplementation\" OR TITLE:\"L-tryptophan\" OR (TITLE:\"tryptophan\" AND (TITLE:supplement* OR TITLE:intake))) AND (TITLE_ABS:placebo OR TITLE_ABS:participants OR TITLE_ABS:volunteers OR TITLE_ABS:\"healthy adults\" OR PUB_TYPE:\"Randomized Controlled Trial\" OR PUB_TYPE:\"Systematic Review\" OR PUB_TYPE:\"Meta-Analysis\"))",
+      "ctgov": "tryptophan",
+      "topics": [
+        "sommeil",
+        "humeur"
+      ]
+    },
+    {
+      "id": "theanine",
+      "label": "L-théanine",
+      "family": "Acide aminé",
+      "claims": "none",
+      "epmc": "(TITLE:\"theanine\")",
+      "ctgov": "theanine",
+      "topics": [
+        "stress",
+        "sommeil",
+        "cognition"
+      ]
+    },
+    {
+      "id": "glycine",
+      "label": "Glycine",
+      "family": "Acide aminé",
+      "claims": "none",
+      "epmc": "(TITLE:\"glycine\" AND TITLE_ABS:supplement*)",
+      "ctgov": "glycine supplement",
+      "topics": [
+        "sommeil"
+      ]
+    },
+    {
+      "id": "taurine",
+      "label": "Taurine",
+      "family": "Acide aminé",
+      "claims": "none",
+      "epmc": "(TITLE:\"taurine\" AND TITLE_ABS:supplement*)",
+      "ctgov": "taurine",
+      "topics": [
+        "sport",
+        "stress"
+      ]
+    },
+    {
+      "id": "glutamine",
+      "label": "L-glutamine",
+      "family": "Acide aminé",
+      "claims": "none",
+      "epmc": "(TITLE:\"glutamine\" AND TITLE_ABS:supplement*)",
+      "ctgov": "glutamine",
+      "topics": [
+        "sport",
+        "immunité"
+      ]
+    },
+    {
+      "id": "nac",
+      "label": "N-acétylcystéine",
+      "family": "Dérivé d'acide aminé",
+      "claims": "none",
+      "epmc": "(TITLE:\"N-acetylcysteine\" OR TITLE:\"N-acetyl cysteine\")",
+      "ctgov": "N-acetylcysteine",
+      "topics": [
+        "immunité",
+        "foie"
+      ]
+    },
+    {
+      "id": "carnitine",
+      "label": "L-carnitine",
+      "family": "Dérivé d'acide aminé",
+      "claims": "none",
+      "epmc": "(TITLE:\"carnitine\" AND TITLE_ABS:supplement*)",
+      "ctgov": "carnitine",
+      "topics": [
+        "sport",
+        "fatigue"
+      ]
+    },
+    {
+      "id": "creatine",
+      "label": "Créatine",
+      "family": "Dérivé d'acide aminé",
+      "claims": "creatine",
+      "epmc": "(TITLE:\"creatine\" AND TITLE_ABS:supplement*)",
+      "ctgov": "creatine",
+      "topics": [
+        "sport",
+        "cognition"
+      ]
+    },
+    {
+      "id": "magnesium",
+      "label": "Magnésium",
+      "family": "Minéral",
+      "claims": "magnesium",
+      "epmc": "(TITLE:\"magnesium\" AND TITLE_ABS:supplement*)",
+      "ctgov": "magnesium supplement",
+      "topics": [
+        "fatigue",
+        "sommeil",
+        "stress"
+      ]
+    },
+    {
+      "id": "b6",
+      "label": "Vitamine B6",
+      "family": "Vitamine",
+      "claims": "vitamine_b6",
+      "epmc": "(TITLE:\"vitamin B6\" OR TITLE:\"pyridoxine\" OR TITLE:\"pyridoxal\")",
+      "ctgov": "vitamin B6",
+      "topics": [
+        "fatigue",
+        "humeur"
+      ]
+    },
+    {
+      "id": "vitd",
+      "label": "Vitamine D3",
+      "family": "Vitamine",
+      "claims": "vitamine_d",
+      "epmc": "(TITLE:\"vitamin D\" AND TITLE_ABS:supplement*)",
+      "ctgov": "vitamin D3",
+      "topics": [
+        "immunité",
+        "os"
+      ]
+    },
+    {
+      "id": "zinc",
+      "label": "Zinc",
+      "family": "Minéral",
+      "claims": "zinc",
+      "epmc": "(TITLE:\"zinc\" AND TITLE_ABS:supplement*)",
+      "ctgov": "zinc supplement",
+      "topics": [
+        "immunité",
+        "peau"
+      ]
+    },
+    {
+      "id": "selenium",
+      "label": "Sélénium",
+      "family": "Minéral",
+      "claims": "selenium",
+      "epmc": "(TITLE:\"selenium\" AND TITLE_ABS:supplement*)",
+      "ctgov": "selenium",
+      "topics": [
+        "immunité",
+        "thyroïde"
+      ]
+    },
+    {
+      "id": "melatonine",
+      "label": "Mélatonine",
+      "family": "Hormone (complément)",
+      "claims": "melatonine",
+      "epmc": "(TITLE:\"melatonin\" AND (TITLE_ABS:supplement* OR TITLE_ABS:\"sleep\"))",
+      "ctgov": "melatonin",
+      "topics": [
+        "sommeil"
+      ]
+    },
+    {
+      "id": "curcumine",
+      "label": "Curcumine",
+      "family": "Extrait de plante",
+      "claims": "botanical",
+      "epmc": "(TITLE:\"curcumin\" OR TITLE:\"turmeric\" OR TITLE:\"Curcuma longa\")",
+      "ctgov": "curcumin",
+      "topics": [
+        "articulations",
+        "foie"
+      ]
+    },
+    {
+      "id": "ashwagandha",
+      "label": "Ashwagandha",
+      "family": "Extrait de plante",
+      "claims": "botanical",
+      "epmc": "(TITLE:\"ashwagandha\" OR TITLE:\"Withania somnifera\")",
+      "ctgov": "ashwagandha",
+      "topics": [
+        "stress",
+        "sommeil",
+        "foie"
+      ]
+    },
+    {
+      "id": "riz-rouge",
+      "label": "Levure de riz rouge",
+      "family": "Extrait fermenté",
+      "claims": "monacoline_k",
+      "epmc": "(TITLE:\"red yeast rice\" OR TITLE:\"monacolin\")",
+      "ctgov": "red yeast rice",
+      "topics": [
+        "cholestérol",
+        "foie"
+      ]
+    },
+    {
+      "id": "the-vert",
+      "label": "Extrait de thé vert",
+      "family": "Extrait de plante",
+      "claims": "botanical",
+      "epmc": "(TITLE:\"green tea extract\" OR TITLE:\"epigallocatechin\" OR TITLE:\"EGCG\")",
+      "ctgov": "green tea extract",
+      "topics": [
+        "poids",
+        "foie"
+      ]
+    },
+    {
+      "id": "fer",
+      "label": "Fer",
+      "family": "Minéral",
+      "claims": "pending",
+      "epmc": "((TITLE:\"iron\" OR TITLE:\"ferrous sulfate\" OR TITLE:\"ferrous sulphate\") AND TITLE_ABS:supplement*)",
+      "ctgov": "iron supplementation",
+      "topics": [
+        "fatigue"
+      ]
+    },
+    {
+      "id": "iode",
+      "label": "Iode",
+      "family": "Minéral",
+      "claims": "pending",
+      "epmc": "((TITLE:\"iodine\" OR TITLE:\"potassium iodide\") AND TITLE_ABS:supplement*)",
+      "ctgov": "iodine supplementation",
+      "topics": [
+        "thyroïde"
+      ]
+    },
+    {
+      "id": "b9",
+      "label": "Vitamine B9",
+      "family": "Vitamine",
+      "claims": "pending",
+      "epmc": "((TITLE:\"folic acid\" OR TITLE:\"folate\" OR TITLE:\"vitamin B9\") AND TITLE_ABS:supplement*)",
+      "ctgov": "folic acid",
+      "topics": [
+        "fatigue"
+      ]
+    },
+    {
+      "id": "b12",
+      "label": "Vitamine B12",
+      "family": "Vitamine",
+      "claims": "pending",
+      "epmc": "((TITLE:\"vitamin B12\" OR TITLE:\"cobalamin\" OR TITLE:\"cyanocobalamin\") AND TITLE_ABS:supplement*)",
+      "ctgov": "vitamin B12",
+      "topics": [
+        "fatigue"
+      ]
+    },
+    {
+      "id": "vitc",
+      "label": "Vitamine C",
+      "family": "Vitamine",
+      "claims": "pending",
+      "epmc": "((TITLE:\"vitamin C\" OR TITLE:\"ascorbic acid\") AND TITLE_ABS:supplement*)",
+      "ctgov": "vitamin C",
+      "topics": [
+        "immunité"
+      ]
+    },
+    {
+      "id": "calcium",
+      "label": "Calcium",
+      "family": "Minéral",
+      "claims": "pending",
+      "epmc": "((TITLE:\"calcium\") AND TITLE_ABS:supplement*)",
+      "ctgov": "calcium supplementation",
+      "topics": [
+        "os"
+      ]
+    },
+    {
+      "id": "k2",
+      "label": "Vitamine K2",
+      "family": "Vitamine",
+      "claims": "pending",
+      "epmc": "((TITLE:\"vitamin K2\" OR TITLE:\"menaquinone\") AND TITLE_ABS:supplement*)",
+      "ctgov": "vitamin K2",
+      "topics": [
+        "os"
+      ]
+    },
+    {
+      "id": "safran",
+      "label": "Safran",
+      "family": "Extrait de plante",
+      "claims": "pending",
+      "epmc": "(TITLE:\"saffron\" OR TITLE:\"Crocus sativus\")",
+      "ctgov": "saffron",
+      "topics": [
+        "humeur"
+      ]
+    },
+    {
+      "id": "valeriane",
+      "label": "Valériane",
+      "family": "Extrait de plante",
+      "claims": "pending",
+      "epmc": "(TITLE:\"valerian\" OR TITLE:\"Valeriana officinalis\")",
+      "ctgov": "valerian",
+      "topics": [
+        "sommeil"
+      ]
+    },
+    {
+      "id": "omega3",
+      "label": "Oméga-3 (EPA/DHA)",
+      "family": "Acide gras",
+      "claims": "pending",
+      "epmc": "((TITLE:\"omega-3\" OR TITLE:\"eicosapentaenoic acid\" OR TITLE:\"docosahexaenoic acid\") AND TITLE_ABS:supplement*)",
+      "ctgov": "omega-3",
+      "topics": [
+        "cholestérol"
+      ]
+    },
+    {
+      "id": "collagene",
+      "label": "Collagène",
+      "family": "Protéine",
+      "claims": "pending",
+      "epmc": "(TITLE:\"collagen peptides\" OR TITLE:\"hydrolyzed collagen\" OR TITLE:\"collagen supplementation\")",
+      "ctgov": "collagen peptides",
+      "topics": [
+        "peau",
+        "articulations"
+      ]
+    },
+    {
+      "id": "lgg",
+      "label": "Lacticaseibacillus rhamnosus GG",
+      "family": "Probiotique",
+      "claims": "pending",
+      "epmc": "(TITLE:\"Lactobacillus rhamnosus GG\" OR TITLE:\"Lacticaseibacillus rhamnosus GG\")",
+      "ctgov": "Lactobacillus rhamnosus GG",
+      "topics": [
+        "immunité"
+      ]
+    }
+  ],
+  "regulatory": [
+    {
+      "id": "reg-2022-860",
+      "active": "riz-rouge",
+      "dimension": "reglementaire",
+      "maturity": 4,
+      "kind": "Règlement (UE) 2022/860",
+      "date": "2022-06-01",
+      "issuer": "Commission européenne",
+      "title": "Monacolines de la levure de riz rouge : restriction et contrôle communautaire",
+      "quote": "Une portion individuelle du produit pour la consommation journalière contient moins de 3 mg de monacolines de la levure de riz rouge.",
+      "detail": "Ajout en partie B (substances soumises à restrictions) et en partie C (substances sous contrôle communautaire) de l'annexe III du règlement (CE) n° 1925/2006. Mentions obligatoires sur l'étiquette, dont l'interdiction pour les femmes enceintes ou allaitantes, les moins de 18 ans et les plus de 70 ans.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022R0860",
+      "ref": "CELEX 32022R0860"
+    },
+    {
+      "id": "reg-2022-2340",
+      "active": "the-vert",
+      "dimension": "reglementaire",
+      "maturity": 4,
+      "kind": "Règlement (UE) 2022/2340",
+      "date": "2022-11-30",
+      "issuer": "Commission européenne",
+      "title": "Extraits de thé vert contenant de l'EGCG : restriction et contrôle communautaire",
+      "quote": "Une portion journalière d'aliment contient moins de 800 mg de (–)-3-gallate d'épigallocatéchine.",
+      "detail": "Avertissements obligatoires, dont « Ne doit pas être consommé à jeun ». Produits non conformes tolérés sur le marché jusqu'au 21 juin 2023.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022R2340",
+      "ref": "CELEX 32022R2340"
+    },
+    {
+      "id": "efsa-2023-b6",
+      "active": "b6",
+      "dimension": "securite",
+      "maturity": 3,
+      "kind": "Avis scientifique EFSA (NDA)",
+      "date": "2023-05-17",
+      "issuer": "EFSA",
+      "title": "Limite supérieure de sécurité de la vitamine B6 fixée à 12 mg/jour chez l'adulte",
+      "quote": "a UL of 12 mg/day is established by the Panel for vitamin B6 for adults (including pregnant and lactating women)",
+      "detail": "Effet critique retenu : neuropathie périphérique. L'avis ne fixe pas à lui seul de teneur maximale réglementaire dans les compléments.",
+      "url": "https://doi.org/10.2903/j.efsa.2023.8006",
+      "ref": "EFSA Journal 2023;21(5):8006"
+    },
+    {
+      "id": "reg-2024-2041",
+      "active": "riz-rouge",
+      "dimension": "reglementaire",
+      "maturity": 4,
+      "kind": "Règlement (UE) 2024/2041",
+      "date": "2024-07-29",
+      "issuer": "Commission européenne",
+      "title": "Suppression de l’allégation sur la monacoline K de la levure de riz rouge",
+      "quote": "",
+      "detail": "La mention historique du règlement de 2012 est retirée de la liste de l’Union. Ne pas la réutiliser.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R2041",
+      "ref": "CELEX 32024R2041"
+    },
+    {
+      "id": "reg-2026-2677",
+      "active": "riz-rouge",
+      "dimension": "reglementaire",
+      "maturity": 4,
+      "kind": "Règlement (UE) 2026/2677",
+      "date": "2026-12-09",
+      "issuer": "Commission européenne",
+      "title": "Monacolines de la levure de riz rouge · interdiction alimentaire à compter du 29 décembre 2026",
+      "quote": "",
+      "detail": "À partir du 29/12/2026, ajout et utilisation alimentaires interdits quelle que soit la teneur. Pour les denrées légalement mises sur le marché auparavant, maintien possible jusqu’au 29/12/2027 sous réserve de justificatifs. Aucune réactivation de l’allégation retirée en 2024.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2677",
+      "ref": "CELEX 32026R2677"
+    },
+    {
+      "id": "reg-2026-1118",
+      "active": "creatine",
+      "dimension": "reglementaire",
+      "maturity": 4,
+      "kind": "Règlement (UE) 2026/1118",
+      "date": "2026-05-27",
+      "issuer": "Commission européenne",
+      "title": "Créatine et amélioration cognitive · allégation refusée",
+      "quote": "",
+      "detail": "Ce refus relatif à la cognition ne qualifie pas la sécurité de la créatine. Ne pas extrapoler les allégations sportives. Deux entrées distinctes concernent les efforts intenses de courte durée et la musculation régulière après 55 ans. Vérifier les conditions propres à chaque population.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R1118",
+      "ref": "CELEX 32026R1118"
+    }
+  ],
+  "claimsNotes": {
+    "none": "Aucune entrée relevée pour cet ingrédient dans l’annexe de 2012 consultée. Vérifier le registre actualisé avant toute communication.",
+    "botanical": "Aucune ligne relevée pour cet extrait dans l’annexe d’origine. CJUE, C-386/23 du 30 avril 2025. Vérifier la nature de la fonction invoquée, les preuves et les conditions du régime transitoire pertinent de l’article 28, paragraphes 5 ou 6. Revue réglementaire avant utilisation."
+  },
+  "products": [
+    {
+      "id": "som-30",
+      "code": "SOM-30",
+      "name": "Sommeil",
+      "format": "30 gélules",
+      "composition": [
+        {
+          "active": "melatonine",
+          "dose": "1 mg"
+        },
+        {
+          "active": "tryptophane",
+          "dose": "250 mg"
+        },
+        {
+          "active": "glycine",
+          "dose": "500 mg"
+        },
+        {
+          "active": "magnesium",
+          "dose": "150 mg",
+          "vnr": 40
+        },
+        {
+          "active": "b6",
+          "dose": "1,4 mg",
+          "vnr": 100
+        }
+      ]
+    },
+    {
+      "id": "str-60",
+      "code": "STR-60",
+      "name": "Stress et tension",
+      "format": "60 gélules",
+      "composition": [
+        {
+          "active": "theanine",
+          "dose": "200 mg"
+        },
+        {
+          "active": "ashwagandha",
+          "dose": "300 mg d'extrait"
+        },
+        {
+          "active": "magnesium",
+          "dose": "100 mg",
+          "vnr": 27
+        },
+        {
+          "active": "b6",
+          "dose": "2 mg",
+          "vnr": 143
+        },
+        {
+          "active": "taurine",
+          "dose": "250 mg"
+        }
+      ]
+    },
+    {
+      "id": "imm-30",
+      "code": "IMM-30",
+      "name": "Défenses",
+      "format": "30 sachets",
+      "composition": [
+        {
+          "active": "zinc",
+          "dose": "10 mg",
+          "vnr": 100
+        },
+        {
+          "active": "vitd",
+          "dose": "25 µg",
+          "vnr": 500
+        },
+        {
+          "active": "selenium",
+          "dose": "55 µg",
+          "vnr": 100
+        },
+        {
+          "active": "nac",
+          "dose": "200 mg"
+        },
+        {
+          "active": "glutamine",
+          "dose": "1 g"
+        }
+      ]
+    },
+    {
+      "id": "car-30",
+      "code": "CAR-30",
+      "name": "Cholestérol et cœur",
+      "format": "30 comprimés",
+      "composition": [
+        {
+          "active": "riz-rouge",
+          "dose": "2,9 mg de monacolines"
+        },
+        {
+          "active": "the-vert",
+          "dose": "300 mg d'EGCG"
+        }
+      ]
+    },
+    {
+      "id": "art-90",
+      "code": "ART-90",
+      "name": "Articulations",
+      "format": "90 gélules",
+      "composition": [
+        {
+          "active": "curcumine",
+          "dose": "500 mg d'extrait"
+        },
+        {
+          "active": "vitd",
+          "dose": "10 µg",
+          "vnr": 200
+        }
+      ]
+    },
+    {
+      "id": "spo-30",
+      "code": "SPO-30",
+      "name": "Récupération sportive",
+      "format": "30 doses",
+      "composition": [
+        {
+          "active": "creatine",
+          "dose": "3 g"
+        },
+        {
+          "active": "glutamine",
+          "dose": "2 g"
+        },
+        {
+          "active": "carnitine",
+          "dose": "1 g"
+        },
+        {
+          "active": "taurine",
+          "dose": "1 g"
+        },
+        {
+          "active": "magnesium",
+          "dose": "120 mg",
+          "vnr": 32
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "fa-theanine",
+      "kind": "Fiche actif",
+      "title": "Fiche actif L-théanine",
+      "version": "v3",
+      "date": "2026-10-14",
+      "status": "validee",
+      "access": "interne",
+      "actives": [
+        "theanine"
+      ]
+    },
+    {
+      "id": "fa-melatonine",
+      "kind": "Fiche actif",
+      "title": "Fiche actif mélatonine",
+      "version": "v4",
+      "date": "2026-06-02",
+      "status": "validee",
+      "access": "interne",
+      "actives": [
+        "melatonine"
+      ]
+    },
+    {
+      "id": "fa-magnesium",
+      "kind": "Fiche actif",
+      "title": "Fiche actif magnésium",
+      "version": "v5",
+      "date": "2026-09-21",
+      "status": "validee",
+      "access": "interne",
+      "actives": [
+        "magnesium"
+      ]
+    },
+    {
+      "id": "fa-b6",
+      "kind": "Fiche actif",
+      "title": "Fiche actif vitamine B6",
+      "version": "v2",
+      "date": "2022-11-08",
+      "status": "revision",
+      "access": "interne",
+      "actives": [
+        "b6"
+      ]
+    },
+    {
+      "id": "fa-ashwagandha",
+      "kind": "Fiche actif",
+      "title": "Fiche actif ashwagandha",
+      "version": "v1",
+      "date": "2025-03-12",
+      "status": "brouillon",
+      "access": "interne",
+      "actives": [
+        "ashwagandha"
+      ]
+    },
+    {
+      "id": "fa-riz-rouge",
+      "kind": "Fiche actif",
+      "title": "Fiche actif levure de riz rouge",
+      "version": "v3",
+      "date": "2022-07-04",
+      "status": "validee",
+      "access": "interne",
+      "actives": [
+        "riz-rouge"
+      ]
+    },
+    {
+      "id": "fa-the-vert",
+      "kind": "Fiche actif",
+      "title": "Fiche actif extrait de thé vert",
+      "version": "v2",
+      "date": "2023-01-16",
+      "status": "validee",
+      "access": "interne",
+      "actives": [
+        "the-vert"
+      ]
+    },
+    {
+      "id": "fa-curcumine",
+      "kind": "Fiche actif",
+      "title": "Fiche actif curcumine",
+      "version": "v2",
+      "date": "2024-05-27",
+      "status": "validee",
+      "access": "interne",
+      "actives": [
+        "curcumine"
+      ]
+    },
+    {
+      "id": "fa-creatine",
+      "kind": "Fiche actif",
+      "title": "Fiche actif créatine",
+      "version": "v2",
+      "date": "2025-11-03",
+      "status": "validee",
+      "access": "interne",
+      "actives": [
+        "creatine"
+      ]
+    },
+    {
+      "id": "fa-zinc",
+      "kind": "Fiche actif",
+      "title": "Fiche actif zinc",
+      "version": "v3",
+      "date": "2026-02-10",
+      "status": "validee",
+      "access": "interne",
+      "actives": [
+        "zinc"
+      ]
+    },
+    {
+      "id": "fa-vitd",
+      "kind": "Fiche actif",
+      "title": "Fiche actif vitamine D3",
+      "version": "v4",
+      "date": "2026-04-18",
+      "status": "validee",
+      "access": "interne",
+      "actives": [
+        "vitd"
+      ]
+    },
+    {
+      "id": "ds-som-30",
+      "kind": "Dossier scientifique",
+      "title": "Dossier scientifique SOM-30",
+      "version": "v4",
+      "date": "2025-09-30",
+      "status": "validee",
+      "access": "interne",
+      "products": [
+        "som-30"
+      ]
+    },
+    {
+      "id": "ds-str-60",
+      "kind": "Dossier scientifique",
+      "title": "Dossier scientifique STR-60",
+      "version": "v2",
+      "date": "2024-12-05",
+      "status": "validee",
+      "access": "interne",
+      "products": [
+        "str-60"
+      ]
+    },
+    {
+      "id": "ds-car-30",
+      "kind": "Dossier scientifique",
+      "title": "Dossier scientifique CAR-30",
+      "version": "v2",
+      "date": "2021-11-22",
+      "status": "validee",
+      "access": "interne",
+      "products": [
+        "car-30"
+      ]
+    },
+    {
+      "id": "ds-imm-30",
+      "kind": "Dossier scientifique",
+      "title": "Dossier scientifique IMM-30",
+      "version": "v3",
+      "date": "2026-01-15",
+      "status": "validee",
+      "access": "interne",
+      "products": [
+        "imm-30"
+      ]
+    },
+    {
+      "id": "ds-art-90",
+      "kind": "Dossier scientifique",
+      "title": "Dossier scientifique ART-90",
+      "version": "v1",
+      "date": "2024-06-11",
+      "status": "validee",
+      "access": "interne",
+      "products": [
+        "art-90"
+      ]
+    },
+    {
+      "id": "ds-spo-30",
+      "kind": "Dossier scientifique",
+      "title": "Dossier scientifique SPO-30",
+      "version": "v2",
+      "date": "2025-12-01",
+      "status": "validee",
+      "access": "interne",
+      "products": [
+        "spo-30"
+      ]
+    },
+    {
+      "id": "et-str-60",
+      "kind": "Étude interne",
+      "title": "Étude interne de tolérance STR-60, 12 semaines",
+      "version": "rapport final",
+      "date": "2025-06-20",
+      "status": "validee",
+      "access": "rd",
+      "products": [
+        "str-60"
+      ],
+      "actives": [
+        "ashwagandha",
+        "theanine"
+      ]
+    },
+    {
+      "id": "cm-som-30",
+      "kind": "Communication",
+      "title": "Page produit SOM-30",
+      "version": "2026",
+      "date": "2026-03-01",
+      "status": "validee",
+      "access": "interne",
+      "products": [
+        "som-30"
+      ]
+    },
+    {
+      "id": "cm-car-30",
+      "kind": "Communication",
+      "title": "Fiche conseil officine CAR-30",
+      "version": "2021",
+      "date": "2021-12-10",
+      "status": "validee",
+      "access": "interne",
+      "products": [
+        "car-30"
+      ]
+    },
+    {
+      "id": "cm-str-60",
+      "kind": "Communication",
+      "title": "Argumentaire visiteurs STR-60",
+      "version": "2025",
+      "date": "2025-02-14",
+      "status": "validee",
+      "access": "interne",
+      "products": [
+        "str-60"
+      ]
+    },
+    {
+      "id": "cm-spo-30",
+      "kind": "Communication",
+      "title": "Page produit SPO-30",
+      "version": "2026",
+      "date": "2026-01-20",
+      "status": "validee",
+      "access": "interne",
+      "products": [
+        "spo-30"
+      ]
+    },
+    {
+      "id": "fo-aa",
+      "kind": "Formation",
+      "title": "Module Acides aminés : preuves et allégations",
+      "version": "v1",
+      "date": "2026-12-01",
+      "status": "validee",
+      "access": "interne",
+      "actives": [
+        "tryptophane",
+        "theanine",
+        "glycine",
+        "taurine",
+        "glutamine",
+        "nac",
+        "carnitine",
+        "creatine"
+      ]
+    },
+    {
+      "id": "fo-som",
+      "kind": "Formation",
+      "title": "Module Sommeil pour les équipes officine",
+      "version": "v2",
+      "date": "2025-10-07",
+      "status": "validee",
+      "access": "interne",
+      "products": [
+        "som-30"
+      ]
+    },
+    {
+      "id": "fo-car",
+      "kind": "Formation",
+      "title": "Module Métabolisme lipidique",
+      "version": "v1",
+      "date": "2021-09-15",
+      "status": "validee",
+      "access": "interne",
+      "products": [
+        "car-30"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "dirsci",
+      "label": "Direction scientifique",
+      "access": [
+        "interne",
+        "rd"
+      ],
+      "drafts": true,
+      "approve": true
+    },
+    {
+      "id": "rd",
+      "label": "R&D",
+      "access": [
+        "interne",
+        "rd"
+      ],
+      "drafts": true,
+      "approve": false
+    },
+    {
+      "id": "reg",
+      "label": "Affaires réglementaires",
+      "access": [
+        "interne",
+        "rd"
+      ],
+      "drafts": true,
+      "approve": false
+    },
+    {
+      "id": "qualite",
+      "label": "Qualité",
+      "access": [
+        "interne"
+      ],
+      "drafts": true,
+      "approve": false
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing",
+      "access": [
+        "interne"
+      ],
+      "drafts": false,
+      "approve": false
+    },
+    {
+      "id": "formation",
+      "label": "Formation",
+      "access": [
+        "interne"
+      ],
+      "drafts": false,
+      "approve": false
+    },
+    {
+      "id": "dg",
+      "label": "Direction générale",
+      "access": [
+        "interne",
+        "rd"
+      ],
+      "drafts": false,
+      "approve": false
+    },
+    {
+      "id": "pharmacien",
+      "label": "Pharmacien",
+      "access": [
+        "interne"
+      ],
+      "drafts": false,
+      "approve": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Europe PMC",
+      "use": "Publications MEDLINE, résumés, types d'étude",
+      "access": "API REST publique, CORS ouvert",
+      "state": "connecte",
+      "note": "Testé le 19/12/2026. Résumés soumis au droit des éditeurs : stockage et réutilisation à cadrer."
+    },
+    {
+      "name": "ClinicalTrials.gov",
+      "use": "Essais cliniques, statuts, dates",
+      "access": "API v2 publique, CORS ouvert",
+      "state": "connecte",
+      "note": "Testé le 19/12/2026."
+    },
+    {
+      "name": "EUR-Lex",
+      "use": "Règlements UE, registre des allégations",
+      "access": "Pages HTML consultables",
+      "state": "verifie",
+      "note": "Annexe de 2012 conservée pour traçabilité. Retrait de la monacoline K en 2024. Revue manuelle des évolutions."
+    },
+    {
+      "name": "EFSA Journal",
+      "use": "Avis scientifiques",
+      "access": "Via Europe PMC",
+      "state": "verifie",
+      "note": "Avis B6 de 2023 relu. Les références EFSA indexées sont incluses dans les recherches ciblées, sans garantie d’exhaustivité."
+    },
+    {
+      "name": "ANSES",
+      "use": "Nutrivigilance, avis",
+      "access": "Bloqué pour les robots",
+      "state": "bloque",
+      "note": "Le site renvoie un challenge anti-robot : pas de collecte automatique sans accord ou flux officiel."
+    },
+    {
+      "name": "Cochrane, Embase",
+      "use": "Revues systématiques, base biomédicale",
+      "access": "Licence payante",
+      "state": "absent",
+      "note": "Non connecté. Droits à négocier par laboratoire client."
+    },
+    {
+      "name": "SharePoint du laboratoire",
+      "use": "Fiches actifs, dossiers, communications",
+      "access": "Connecteur à construire",
+      "state": "demo",
+      "note": "Documents internes simulés dans le prototype."
+    }
+  ]
+}

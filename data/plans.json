@@ -1,0 +1,139 @@
+[
+  {
+    "id": "watch",
+    "name": "Watch",
+    "price": 499,
+    "seats": 3,
+    "topics": 10,
+    "questions": 0,
+    "documents": 0,
+    "features": [
+      "watch"
+    ],
+    "period": "mois",
+    "currency": "eur",
+    "quote": false,
+    "support": "à contractualiser",
+    "premiumSources": [],
+    "experimental": [],
+    "privateHosting": "non inclus"
+  },
+  {
+    "id": "intelligence",
+    "name": "Intelligence",
+    "price": 999,
+    "seats": 10,
+    "topics": 30,
+    "questions": 500,
+    "documents": 0,
+    "features": [
+      "watch",
+      "copilot",
+      "review",
+      "academy"
+    ],
+    "period": "mois",
+    "currency": "eur",
+    "quote": false,
+    "support": "à contractualiser",
+    "premiumSources": [],
+    "experimental": [],
+    "privateHosting": "non inclus"
+  },
+  {
+    "id": "enterprise",
+    "name": "Enterprise",
+    "price": 2490,
+    "seats": 50,
+    "topics": 100,
+    "questions": 2000,
+    "documents": 100,
+    "features": [
+      "watch",
+      "copilot",
+      "review",
+      "academy",
+      "impact",
+      "radar",
+      "hub",
+      "mcp",
+      "sso"
+    ],
+    "period": "mois",
+    "currency": "eur",
+    "quote": true,
+    "support": "à contractualiser",
+    "premiumSources": [],
+    "experimental": [
+      "impact",
+      "hub",
+      "mcp",
+      "sso"
+    ],
+    "privateHosting": "non inclus"
+  },
+  {
+    "id": "private",
+    "name": "Private Hub",
+    "price": 4990,
+    "seats": 100,
+    "topics": 250,
+    "questions": 5000,
+    "documents": 500,
+    "features": [
+      "watch",
+      "copilot",
+      "review",
+      "academy",
+      "impact",
+      "radar",
+      "hub",
+      "mcp",
+      "sso"
+    ],
+    "period": "mois",
+    "currency": "eur",
+    "quote": true,
+    "support": "à contractualiser",
+    "premiumSources": [],
+    "experimental": [
+      "impact",
+      "hub",
+      "mcp",
+      "sso"
+    ],
+    "privateHosting": "sur étude"
+  },
+  {
+    "id": "pilot",
+    "name": "Pilote",
+    "price": 3000,
+    "seats": 6,
+    "topics": 30,
+    "questions": 200,
+    "documents": 25,
+    "features": [
+      "watch",
+      "copilot",
+      "review",
+      "academy",
+      "impact",
+      "radar",
+      "hub",
+      "mcp",
+      "sso"
+    ],
+    "period": "3 mois",
+    "currency": "eur",
+    "quote": true,
+    "support": "pilote encadré",
+    "premiumSources": [],
+    "experimental": [
+      "impact",
+      "hub",
+      "mcp",
+      "sso"
+    ],
+    "privateHosting": "non inclus"
+  }
+]

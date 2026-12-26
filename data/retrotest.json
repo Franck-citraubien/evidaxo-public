@@ -1,0 +1,501 @@
+{
+ "generated": "2026-12-20",
+ "months": 36,
+ "rules": "engine.js du 20/12/2026, corrections 1 à 3 appliquées",
+ "decisions": [
+  {
+   "event": "reg-2022-860",
+   "kind": "Règlement (UE) 2022/860",
+   "date": "2022-06-01",
+   "active": "riz-rouge",
+   "label": "Levure de riz rouge",
+   "window": [
+    "2019-06-01",
+    "2022-05-31"
+   ],
+   "pubs": 38,
+   "counts": {
+    "securite": 1,
+    "scientifique": 0,
+    "retractation": 0
+   },
+   "firstSafety": "2019-09-01",
+   "leadDays": 1004,
+   "safety": [
+    {
+     "official": false,
+     "date": "2019-09-01",
+     "title": "[Red yeast rice as the presumed cause of acute kidney and liver failure].",
+     "journal": "Ugeskr Laeger",
+     "design": "Cas clinique",
+     "url": "https://europepmc.org/article/MED/31566178",
+     "relevant": true,
+     "note": ""
+    }
+   ],
+   "relevantSafety": 1,
+   "firstRelevant": "2019-09-01",
+   "leadMonths": 33
+  },
+  {
+   "event": "reg-2022-2340",
+   "kind": "Règlement (UE) 2022/2340",
+   "date": "2022-11-30",
+   "active": "the-vert",
+   "label": "Extrait de thé vert",
+   "window": [
+    "2019-11-30",
+    "2022-11-29"
+   ],
+   "pubs": 122,
+   "counts": {
+    "securite": 2,
+    "scientifique": 10,
+    "retractation": 0
+   },
+   "firstSafety": "2021-01-29",
+   "leadDays": 670,
+   "safety": [
+    {
+     "official": false,
+     "date": "2021-01-29",
+     "title": "Epigallocatechin Gallate During Dietary Restriction - Potential Mechanisms of Enhanced Liver Injury.",
+     "journal": "Front Pharmacol",
+     "design": "Type non indexé",
+     "url": "https://europepmc.org/article/MED/33584288",
+     "relevant": true,
+     "note": ""
+    },
+    {
+     "official": false,
+     "date": "2022-09-30",
+     "title": "Hepatotoxicity with High-Dose Green Tea Extract: Effect of Catechol-O-Methyltransferase and Uridine 5'-Diphospho-glucuronosyltransferase 1A4 Genotypes.",
+     "journal": "J Diet Suppl",
+     "design": "Essai randomisé",
+     "url": "https://europepmc.org/article/MED/36178169",
+     "relevant": true,
+     "note": ""
+    }
+   ],
+   "relevantSafety": 2,
+   "firstRelevant": "2021-01-29",
+   "leadMonths": 22
+  },
+  {
+   "event": "efsa-2023-b6",
+   "kind": "Avis scientifique EFSA (NDA)",
+   "date": "2023-05-17",
+   "active": "b6",
+   "label": "Vitamine B6",
+   "window": [
+    "2020-05-17",
+    "2023-05-16"
+   ],
+   "pubs": 169,
+   "counts": {
+    "securite": 1,
+    "scientifique": 9,
+    "retractation": 0
+   },
+   "firstSafety": "2021-12-06",
+   "leadDays": 527,
+   "safety": [
+    {
+     "official": false,
+     "date": "2021-12-06",
+     "title": "Preventing Vitamin B6-Related Neurotoxicity.",
+     "journal": "Am J Ther",
+     "design": "Type non indexé",
+     "url": "https://europepmc.org/article/MED/36608063",
+     "relevant": true,
+     "note": ""
+    }
+   ],
+   "relevantSafety": 1,
+   "firstRelevant": "2021-12-06",
+   "leadMonths": 17
+  }
+ ],
+ "controls": [
+  {
+   "active": "magnesium",
+   "label": "Magnésium",
+   "window": [
+    "2019-11-30",
+    "2022-11-29"
+   ],
+   "pubs": 297,
+   "counts": {
+    "securite": 0,
+    "scientifique": 39,
+    "retractation": 1
+   },
+   "firstSafety": null,
+   "leadDays": null,
+   "safety": [],
+   "relevantSafety": 0
+  },
+  {
+   "active": "theanine",
+   "label": "L-théanine",
+   "window": [
+    "2019-11-30",
+    "2022-11-29"
+   ],
+   "pubs": 30,
+   "counts": {
+    "securite": 0,
+    "scientifique": 3,
+    "retractation": 0
+   },
+   "firstSafety": null,
+   "leadDays": null,
+   "safety": [],
+   "relevantSafety": 0
+  },
+  {
+   "active": "zinc",
+   "label": "Zinc",
+   "window": [
+    "2019-11-30",
+    "2022-11-29"
+   ],
+   "pubs": 729,
+   "counts": {
+    "securite": 5,
+    "scientifique": 40,
+    "retractation": 0
+   },
+   "firstSafety": "2021-03-20",
+   "leadDays": 620,
+   "safety": [
+    {
+     "official": false,
+     "date": "2021-03-20",
+     "title": "Integrated multi-omics uncovers reliable potential biomarkers and adverse effects of zinc deficiency.",
+     "journal": "Clin Nutr",
+     "design": "Type non indexé",
+     "url": "https://europepmc.org/article/MED/33933734",
+     "relevant": false,
+     "note": "Carence, pas toxicité"
+    },
+    {
+     "official": false,
+     "date": "2021-06-02",
+     "title": "Zinc Administration and Improved Serum Markers of Hepatic Fibrosis in Patients with Autoimmune Hepatitis.",
+     "journal": "J Clin Med",
+     "design": "Type non indexé",
+     "url": "https://europepmc.org/article/MED/34199421",
+     "relevant": false,
+     "note": "Effet protecteur"
+    },
+    {
+     "official": false,
+     "date": "2021-10-08",
+     "title": "IL28B rs12979860 polymorphism and zinc supplementation affect treatment outcome and liver fibrosis after direct-acting antiviral hepatitis C therapy.",
+     "journal": "J Genet Eng Biotechnol",
+     "design": "Type non indexé",
+     "url": "https://europepmc.org/article/MED/34623551",
+     "relevant": false,
+     "note": "Effet thérapeutique"
+    },
+    {
+     "official": true,
+     "date": "2022-06-10",
+     "title": "Safety of zinc l-carnosine as a Novel food pursuant to Regulation (EU) 2015/2283 and the bioavailability of zinc from this source in the context of Directive 2002/46/EC on food supplements.",
+     "journal": "EFSA J",
+     "design": "Type non indexé",
+     "url": "https://europepmc.org/article/MED/35706682",
+     "relevant": false,
+     "note": "Avis EFSA « nouvel aliment » favorable : autorisation, pas risque"
+    },
+    {
+     "official": false,
+     "date": "2022-09-30",
+     "title": "The Beneficial Impact of Zinc Supplementation on the Vascular Tissue of the Abdominal Aorta under Repeated Intoxication with Cadmium: A Study in an In Vivo Experimental Model.",
+     "journal": "Nutrients",
+     "design": "Type non indexé",
+     "url": "https://europepmc.org/article/MED/36235732",
+     "relevant": false,
+     "note": "Étude animale, effet protecteur"
+    }
+   ],
+   "relevantSafety": 0
+  },
+  {
+   "active": "creatine",
+   "label": "Créatine",
+   "window": [
+    "2019-11-30",
+    "2022-11-29"
+   ],
+   "pubs": 139,
+   "counts": {
+    "securite": 1,
+    "scientifique": 19,
+    "retractation": 0
+   },
+   "firstSafety": "2020-04-27",
+   "leadDays": 947,
+   "safety": [
+    {
+     "official": false,
+     "date": "2020-04-27",
+     "title": "Beneficial Impact of Semicarbazide-Sensitive Amine Oxidase Inhibition on the Potential Cytotoxicity of Creatine Supplementation in Type 2 Diabetes Mellitus.",
+     "journal": "Molecules",
+     "design": "Revue narrative",
+     "url": "https://europepmc.org/article/MED/32349282",
+     "relevant": false,
+     "note": "Mécanisme in vitro, pas de cas humain"
+    }
+   ],
+   "relevantSafety": 0
+  },
+  {
+   "active": "ashwagandha",
+   "label": "Ashwagandha",
+   "window": [
+    "2019-11-30",
+    "2022-11-29"
+   ],
+   "pubs": 49,
+   "counts": {
+    "securite": 3,
+    "scientifique": 3,
+    "retractation": 0
+   },
+   "firstSafety": "2020-02-11",
+   "leadDays": 1023,
+   "safety": [
+    {
+     "official": false,
+     "date": "2020-02-11",
+     "title": "Ashwagandha-induced liver injury: A case series from Iceland and the US Drug-Induced Liver Injury Network.",
+     "journal": "Liver Int",
+     "design": "Cas clinique",
+     "url": "https://europepmc.org/article/MED/31991029",
+     "relevant": true,
+     "note": ""
+    },
+    {
+     "official": false,
+     "date": "2021-12-01",
+     "title": "Drug-induced hepatocellular injury due to herbal supplement ashwagandha.",
+     "journal": "J R Coll Physicians Edinb",
+     "design": "Cas clinique",
+     "url": "https://europepmc.org/article/MED/34882134",
+     "relevant": true,
+     "note": ""
+    },
+    {
+     "official": false,
+     "date": "2022-03-25",
+     "title": "Ashwagandha as a Unique Cause of Thyrotoxicosis Presenting With Supraventricular Tachycardia.",
+     "journal": "Cureus",
+     "design": "Cas clinique",
+     "url": "https://europepmc.org/article/MED/35475098",
+     "relevant": true,
+     "note": ""
+    }
+   ],
+   "relevantSafety": 3
+  },
+  {
+   "active": "curcumine",
+   "label": "Curcumine",
+   "window": [
+    "2019-11-30",
+    "2022-11-29"
+   ],
+   "pubs": 745,
+   "counts": {
+    "securite": 11,
+    "scientifique": 62,
+    "retractation": 1
+   },
+   "firstSafety": "2020-03-16",
+   "leadDays": 989,
+   "safety": [
+    {
+     "official": false,
+     "date": "2020-03-16",
+     "title": "Autoimmune Hepatitis Associated With Turmeric Consumption.",
+     "journal": "ACG Case Rep J",
+     "design": "Cas clinique",
+     "url": "https://europepmc.org/article/MED/32337301",
+     "relevant": true,
+     "note": ""
+    },
+    {
+     "official": false,
+     "date": "2020-07-20",
+     "title": "Acute liver injury following turmeric use in Tuscany: An analysis of the Italian Phytovigilance database and systematic review of case reports.",
+     "journal": "Br J Clin Pharmacol",
+     "design": "Revue systématique",
+     "url": "https://europepmc.org/article/MED/32656820",
+     "relevant": true,
+     "note": ""
+    },
+    {
+     "official": false,
+     "date": "2020-09-28",
+     "title": "Curcumin and Photobiomodulation in Chronic Viral Hepatitis and Hepatocellular Carcinoma.",
+     "journal": "Int J Mol Sci",
+     "design": "Revue narrative",
+     "url": "https://europepmc.org/article/MED/32998270",
+     "relevant": false,
+     "note": "Usage thérapeutique"
+    },
+    {
+     "official": false,
+     "date": "2020-10-01",
+     "title": "Turmeric (Curcuma longa L.) food supplements and hepatotoxicity: an integrated evaluation approach.",
+     "journal": "Ann Ist Super Sanita",
+     "design": "Type non indexé",
+     "url": "https://europepmc.org/article/MED/33346172",
+     "relevant": true,
+     "note": ""
+    },
+    {
+     "official": false,
+     "date": "2021-03-09",
+     "title": "In Vivo Efficacy and Toxicity of Curcumin Nanoparticles in Breast Cancer Treatment: A Systematic Review.",
+     "journal": "Front Oncol",
+     "design": "Revue systématique",
+     "url": "https://europepmc.org/article/MED/33767985",
+     "relevant": false,
+     "note": "Études animales, oncologie"
+    },
+    {
+     "official": false,
+     "date": "2021-06-16",
+     "title": "Safety assessment of a highly bioavailable curcumin-galactomannoside complex (CurQfen) in healthy volunteers, with a special reference to the recent hepatotoxic reports of curcumin supplements: A 90-days prospective study.",
+     "journal": "Toxicol Rep",
+     "design": "Type non indexé",
+     "url": "https://europepmc.org/article/MED/34195017",
+     "relevant": false,
+     "note": "Étude de tolérance d'un fabricant"
+    },
+    {
+     "official": false,
+     "date": "2021-10-29",
+     "title": "Curcuma longa Hepatotoxicity: A Baseless Accusation. Cases Assessed for Causality Using RUCAM Method.",
+     "journal": "Front Pharmacol",
+     "design": "Revue narrative",
+     "url": "https://europepmc.org/article/MED/34776989",
+     "relevant": true,
+     "note": ""
+    },
+    {
+     "official": true,
+     "date": "2021-12-22",
+     "title": "Safety of tetrahydrocurcuminoids from turmeric (&lt;i&gt;Curcuma longa&lt;/i&gt; L.) as a novel food pursuant to Regulation (EU) 2015/2283.",
+     "journal": "EFSA J",
+     "design": "Type non indexé",
+     "url": "https://europepmc.org/article/MED/34987620",
+     "relevant": false,
+     "note": "Avis EFSA « nouvel aliment » favorable : autorisation, pas risque"
+    },
+    {
+     "official": false,
+     "date": "2021-12-22",
+     "title": "Turmeric-Induced Hepatotoxicity: Report of 2 Cases.",
+     "journal": "Int Med Case Rep J",
+     "design": "Cas clinique",
+     "url": "https://europepmc.org/article/MED/34992472",
+     "relevant": true,
+     "note": ""
+    },
+    {
+     "official": false,
+     "date": "2022-07-04",
+     "title": "The Role of Singlet Oxygen in Photoreactivity and Phototoxicity of Curcumin.",
+     "journal": "Photochem Photobiol",
+     "design": "Type non indexé",
+     "url": "https://europepmc.org/article/MED/35713484",
+     "relevant": false,
+     "note": "Photochimie"
+    },
+    {
+     "official": false,
+     "date": "2022-10-14",
+     "title": "Liver Injury Associated with Turmeric-A Growing Problem: Ten Cases from the Drug-Induced Liver Injury Network [DILIN].",
+     "journal": "Am J Med",
+     "design": "Cas clinique",
+     "url": "https://europepmc.org/article/MED/36252717",
+     "relevant": true,
+     "note": ""
+    }
+   ],
+   "relevantSafety": 6
+  }
+ ],
+ "review": {
+  "by": "relecture manuelle du 20/12/2026",
+  "signals": 24,
+  "relevant": 13
+ },
+ "precursors": [
+  {
+   "active": "riz-rouge",
+   "date": "2018-08-03",
+   "title": "Scientific opinion on the safety of monacolins in red yeast rice",
+   "journal": "EFSA J",
+   "pmid": "32626016",
+   "url": "https://europepmc.org/article/MED/32626016"
+  },
+  {
+   "active": "the-vert",
+   "date": "2018-04-18",
+   "title": "Scientific opinion on the safety of green tea catechins",
+   "journal": "EFSA J",
+   "pmid": "32625874",
+   "url": "https://europepmc.org/article/MED/32625874"
+  }
+ ],
+ "previous": {
+  "label": "règles initiales",
+  "signals": 35,
+  "relevant": 13
+ },
+ "wide": {
+  "months": 60,
+  "signals": 43,
+  "relevant": 22,
+  "decisions": [
+   {
+    "kind": "Règlement (UE) 2022/860",
+    "label": "Levure de riz rouge",
+    "leadMonths": 46,
+    "first": {
+     "title": "Scientific opinion on the safety of monacolins in red yeast rice.",
+     "url": "https://europepmc.org/article/MED/32626016",
+     "date": "2018-08-03",
+     "official": true
+    }
+   },
+   {
+    "kind": "Règlement (UE) 2022/2340",
+    "label": "Extrait de thé vert",
+    "leadMonths": 53,
+    "first": {
+     "title": "A Case of Acute Severe Hepatotoxicity and Mild Constriction of Common Bile Duct Associated With Ingestion of Green Tea Extract: A Clinical Challenge.",
+     "url": "https://europepmc.org/article/MED/30057447",
+     "date": "2018-06-05",
+     "official": false
+    }
+   },
+   {
+    "kind": "Avis scientifique EFSA (NDA)",
+    "label": "Vitamine B6",
+    "leadMonths": 17,
+    "first": {
+     "title": "Preventing Vitamin B6-Related Neurotoxicity.",
+     "url": "https://europepmc.org/article/MED/36608063",
+     "date": "2021-12-06",
+     "official": false
+    }
+   }
+  ]
+ }
+}

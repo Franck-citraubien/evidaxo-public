@@ -1,0 +1,119 @@
+{
+  "pharma": {
+    "name": "Pharmaceutique",
+    "topic": "Apixaban",
+    "product": "Dossier A-17",
+    "doc": "Comparateurs en recherche clinique",
+    "course": "Lecture des protocoles",
+    "pmid": "43172660",
+    "date": "2026-12-11",
+    "journal": "J Am Acad Orthop Surg Glob Res Rev",
+    "citation": "ROXI-APEX · protocole de phase 3 comparant REGN7508 à l’apixaban et à l’énoxaparine",
+    "focus": "L’apixaban apparaît comme comparateur dans un protocole. La fiche de lecture doit préciser son rôle.",
+    "why": "Un protocole décrit une méthode. Il ne suffit pas pour conclure à un effet du traitement.",
+    "edit": "Préciser le rôle de comparateur de l’apixaban et la nature du protocole avant toute synthèse de résultats.",
+    "question": "Comment classer ce document avant la revue médicale ?",
+    "answers": [
+      "Comme un compte rendu de résultats",
+      "Comme un protocole d’étude",
+      "Comme un avis réglementaire"
+    ],
+    "correct": 1,
+    "extra": "https://clinicaltrials.gov/study/NCT07015905",
+    "extraLabel": "Essai NCT07015905",
+    "route": "/dashboard.html#pharma",
+    "scope": "Exercice documentaire, sans fonction de pharmacovigilance réglementée."
+  },
+  "nutrition": {
+    "name": "Micronutrition",
+    "topic": "Créatine",
+    "product": "Formule C-04",
+    "doc": "Fiche de l’équipe scientifique",
+    "course": "Lecture d’une méta-analyse",
+    "pmid": "43050022",
+    "date": "2026-11-17",
+    "journal": "Int Urol Nephrol",
+    "citation": "Créatine et fonction rénale chez des adultes en bonne santé et physiquement actifs · revue systématique et méta-analyse",
+    "focus": "Le titre précise une population d’adultes physiquement actifs. La fiche de la formule ne précise pas cette population.",
+    "why": "Les caractéristiques des participants conditionnent la transposition des résultats à une autre population.",
+    "edit": "Documenter le profil des adultes étudiés. Vérifier les critères évalués avant toute extrapolation à une autre population.",
+    "question": "Quelle précision faut-il conserver dans une synthèse de cette étude ?",
+    "answers": [
+      "La population étudiée",
+      "La position de la revue dans un classement",
+      "La popularité de la formule"
+    ],
+    "correct": 0,
+    "route": "/dashboard.html#actif-creatine",
+    "scope": "Une publication scientifique ne suffit pas à autoriser une allégation."
+  },
+  "dermo": {
+    "name": "Dermocosmétique",
+    "topic": "Extrait de thé vert",
+    "product": "Sérum V-08",
+    "doc": "Argumentaire sur la tolérance",
+    "course": "Documenter une allégation",
+    "pmid": "43047052",
+    "date": "2026-08-28",
+    "journal": "J Cosmet Dermatol",
+    "citation": "Extrait de thé vert et vieillissement de la peau du visage · revue systématique sur l’efficacité et les effets indésirables",
+    "focus": "Un extrait de thé vert figure dans la formule. La revue porte sur la peau du visage. La voie d’application et la concentration restent à vérifier.",
+    "why": "La présence d’un ingrédient commun ne valide pas la tolérance ou l’efficacité d’un soin fini.",
+    "edit": "Documenter les concentrations, voies d’application et critères de tolérance. Distinguer chaque extrait de la formule du sérum.",
+    "question": "Que vérifier avant de rapprocher cette revue du sérum ?",
+    "answers": [
+      "La seule présence du mot « peau »",
+      "La notoriété de la marque",
+      "La formulation, la concentration et la voie d’application"
+    ],
+    "correct": 2,
+    "route": "/dashboard.html#actif-the-vert",
+    "scope": "Exercice sur la justification documentaire. La tolérance et l’efficacité du soin restent à établir."
+  },
+  "ingredients": {
+    "name": "Fabricant d’ingrédients",
+    "topic": "Collagène",
+    "product": "Hydrolysat H-12",
+    "doc": "Fiche technique destinée aux formulateurs",
+    "course": "Substances et formulations",
+    "pmid": "43047132",
+    "date": "2026-08-25",
+    "journal": "J Cosmet Dermatol",
+    "citation": "HYCOS · étude randomisée en double aveugle sur une formulation de collagène hydrolysé et l’élasticité de la peau",
+    "focus": "Une formulation de collagène fait l’objet d’une étude. L’équipe R&D veut vérifier si la documentation d’une autre matière première doit évoluer.",
+    "why": "Une référence sur une formulation ne démontre pas à elle seule une équivalence avec un ingrédient différent.",
+    "edit": "Confronter le type de collagène, le procédé, la dose et la formulation étudiés aux spécifications de la matière première.",
+    "question": "Pourquoi vérifier les spécifications de la matière première ?",
+    "answers": [
+      "Pour confirmer qu’un brevet est disponible",
+      "Pour examiner si les deux formulations sont comparables",
+      "Pour garantir une application commerciale"
+    ],
+    "correct": 1,
+    "route": "/dashboard.html#actif-collagene",
+    "scope": "Piste de veille concurrentielle. Les brevets et applications industrielles doivent être recherchés et examinés séparément."
+  },
+  "recherche": {
+    "name": "Recherche scientifique",
+    "topic": "Magnésium",
+    "product": "Corpus MAG-R",
+    "doc": "Fiche de sélection des revues",
+    "course": "Protocole ou résultats",
+    "pmid": "43219659",
+    "date": "2026-12-08",
+    "journal": "MethodsX",
+    "citation": "Protocole de méta-recherche sur la qualité des revues systématiques consacrées à la supplémentation orale en magnésium",
+    "focus": "Une équipe prépare une synthèse. Cette référence décrit une méthode pour évaluer des revues. Faut-il la compter parmi les résultats disponibles ?",
+    "why": "Le titre annonce un protocole. Cette référence permet de préparer une grille de lecture. Elle ne donne aucun résultat sur l’effet du magnésium.",
+    "edit": "Classer cette notice dans les méthodes. Chercher séparément les résultats publiés et conserver les références des deux documents.",
+    "question": "Où ranger cette publication dans la fiche de synthèse ?",
+    "answers": [
+      "Avec les résultats d’un essai clinique",
+      "Avec les preuves d’efficacité",
+      "Avec les protocoles et les méthodes"
+    ],
+    "correct": 2,
+    "route": "/dashboard.html#actif-magnesium",
+    "scope": "Exercice de tri bibliographique. Aucune conclusion sur la supplémentation."
+  }
+}

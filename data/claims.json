@@ -1,0 +1,454 @@
+{
+ "source": "Règlement (UE) n° 432/2012, annexe, texte d'origine",
+ "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32012R0432",
+ "checked": "2026-12-20",
+ "warning": "Texte d'origine : vérifier les modifications ultérieures dans le registre de la Commission avant tout usage.",
+ "coverage": {
+  "basis": "Clé déclarée par actif dans portfolio.json. « extracted » : lignes trouvées dans le tableau de l'annexe du règlement (UE) n° 432/2012 sur EUR-Lex. « verified_absent » / « verified_botanical » : absence d'entrée pour cet ingrédient constatée à la main dans ce même tableau (docs/challenge-positionnement-2026-12-19.md, claimsNotes).",
+  "actives": {
+   "tryptophane": {
+    "claims": "none",
+    "status": "verified_absent",
+    "count": 0
+   },
+   "theanine": {
+    "claims": "none",
+    "status": "verified_absent",
+    "count": 0
+   },
+   "glycine": {
+    "claims": "none",
+    "status": "verified_absent",
+    "count": 0
+   },
+   "taurine": {
+    "claims": "none",
+    "status": "verified_absent",
+    "count": 0
+   },
+   "glutamine": {
+    "claims": "none",
+    "status": "verified_absent",
+    "count": 0
+   },
+   "nac": {
+    "claims": "none",
+    "status": "verified_absent",
+    "count": 0
+   },
+   "carnitine": {
+    "claims": "none",
+    "status": "verified_absent",
+    "count": 0
+   },
+   "creatine": {
+    "claims": "creatine",
+    "status": "extracted",
+    "count": 1
+   },
+   "magnesium": {
+    "claims": "magnesium",
+    "status": "extracted",
+    "count": 10
+   },
+   "b6": {
+    "claims": "vitamine_b6",
+    "status": "extracted",
+    "count": 10
+   },
+   "vitd": {
+    "claims": "vitamine_d",
+    "status": "extracted",
+    "count": 7
+   },
+   "zinc": {
+    "claims": "zinc",
+    "status": "extracted",
+    "count": 18
+   },
+   "selenium": {
+    "claims": "selenium",
+    "status": "extracted",
+    "count": 6
+   },
+   "melatonine": {
+    "claims": "melatonine",
+    "status": "extracted",
+    "count": 2
+   },
+   "curcumine": {
+    "claims": "botanical",
+    "status": "verified_botanical",
+    "count": 0
+   },
+   "ashwagandha": {
+    "claims": "botanical",
+    "status": "verified_botanical",
+    "count": 0
+   },
+   "riz-rouge": {
+    "claims": "monacoline_k",
+    "status": "extracted",
+    "count": 1
+   },
+   "the-vert": {
+    "claims": "botanical",
+    "status": "verified_botanical",
+    "count": 0
+   },
+   "fer": {
+    "claims": "pending",
+    "status": "unverified",
+    "count": 0
+   },
+   "iode": {
+    "claims": "pending",
+    "status": "unverified",
+    "count": 0
+   },
+   "b9": {
+    "claims": "pending",
+    "status": "unverified",
+    "count": 0
+   },
+   "b12": {
+    "claims": "pending",
+    "status": "unverified",
+    "count": 0
+   },
+   "vitc": {
+    "claims": "pending",
+    "status": "unverified",
+    "count": 0
+   },
+   "calcium": {
+    "claims": "pending",
+    "status": "unverified",
+    "count": 0
+   },
+   "k2": {
+    "claims": "pending",
+    "status": "unverified",
+    "count": 0
+   },
+   "safran": {
+    "claims": "pending",
+    "status": "unverified",
+    "count": 0
+   },
+   "valeriane": {
+    "claims": "pending",
+    "status": "unverified",
+    "count": 0
+   },
+   "omega3": {
+    "claims": "pending",
+    "status": "unverified",
+    "count": 0
+   },
+   "collagene": {
+    "claims": "pending",
+    "status": "unverified",
+    "count": 0
+   },
+   "lgg": {
+    "claims": "pending",
+    "status": "unverified",
+    "count": 0
+   }
+  }
+ },
+ "claims": {
+  "creatine": [
+   {
+    "text": "La créatine améliore les capacités physiques en cas de séries successives d’exercices très intenses de courte durée",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui garantit une consommation journalière de 3 g de créatine. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation journalière de 3 g de créatine.",
+    "restrictions": "L’allégation ne peut être utilisée que pour des denrées alimentaires réservées aux adultes effectuant des exercices physiques très intenses."
+   }
+  ],
+  "magnesium": [
+   {
+    "text": "Le magnésium contribue à réduire la fatigue",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de magnésium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le magnésium contribue à l’équilibre électrolytique",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de magnésium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le magnésium contribue à un métabolisme énergétique normal",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de magnésium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le magnésium contribue au fonctionnement normal du système nerveux",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de magnésium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le magnésium contribue à une fonction musculaire normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de magnésium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le magnésium contribue à une synthèse protéique normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de magnésium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le magnésium contribue à des fonctions psychologiques normales",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de magnésium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le magnésium contribue au maintien d’une ossature normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de magnésium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le magnésium contribue au maintien d’une dentition normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de magnésium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le magnésium joue un rôle dans le processus de division cellulaire",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de magnésium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   }
+  ],
+  "melatonine": [
+   {
+    "text": "La mélatonine contribue à atténuer les effets du décalage horaire",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire contenant au moins 0,5 mg de mélatonine par portion quantifiée. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation d’au moins 0,5 mg juste avant le coucher le premier jour du voyage et les quelques jours suivant le jour d’arrivée à destination.",
+    "restrictions": ""
+   },
+   {
+    "text": "La mélatonine contribue à réduire le temps d’endormissement",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire contenant 1 mg de mélatonine par portion quantifiée. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation de 1 mg de mélatonine avant le coucher.",
+    "restrictions": ""
+   }
+  ],
+  "monacoline_k": [
+   {
+    "text": "La monacoline K de la levure de riz rouge contribue au maintien d’une cholestérolémie normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui garantit une consommation journalière de 10 mg de monacoline K de levure de riz rouge. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation journalière de 10 mg de monacoline K provenant de préparations de levure de riz rouge fermentée.",
+    "restrictions": ""
+   }
+  ],
+  "selenium": [
+   {
+    "text": "Le sélénium contribue à une spermatogénèse normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de sélénium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le sélénium contribue au maintien de cheveux normaux",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de sélénium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le sélénium contribue au maintien d’ongles normaux",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de sélénium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le sélénium contribue au fonctionnement normal du système immunitaire",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de sélénium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le sélénium contribue à une fonction thyroïdienne normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de sélénium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le sélénium contribue à protéger les cellules contre le stress oxydatif",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de sélénium au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   }
+  ],
+  "vitamine_b6": [
+   {
+    "text": "La vitamine B6 contribue à la synthèse normale de la cystéine",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine B6 au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine B6 contribue à un métabolisme énergétique normal",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine B6 au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine B6 contribue au fonctionnement normal du système nerveux",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine B6 au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine B6 contribue au métabolisme normal de l’homocystéine",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine B6 au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine B6 contribue au métabolisme normal des protéines et du glycogène",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine B6 au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine B6 contribue à des fonctions psychologiques normales",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine B6 au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine B6 contribue à la formation normale de globules rouges",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine B6 au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine B6 contribue au fonctionnement normal du système immunitaire",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine B6 au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine B6 contribue à réduire la fatigue",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine B6 au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine B6 contribue à réguler l’activité hormonale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine B6 au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   }
+  ],
+  "vitamine_d": [
+   {
+    "text": "La vitamine D contribue à l’absorption et à l’utilisation normales du calcium et du phosphore",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine D au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine D contribue à une calcémie normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine D au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine D contribue au maintien d’une ossature normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine D au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine D contribue au maintien d’une fonction musculaire normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine D au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine D contribue au maintien d’une dentition normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine D au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine D contribue au fonctionnement normal du système immunitaire",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine D au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "La vitamine D joue un rôle dans le processus de division cellulaire",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de vitamine D au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   }
+  ],
+  "zinc": [
+   {
+    "text": "Le zinc contribue à un métabolisme acido-basique normal",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue à un métabolisme glucidique normal",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue à une fonction cognitive normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue à la synthèse normale de l’ADN",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue à une fertilité et une reproduction normales",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue au métabolisme normal des macronutriments",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue au métabolisme normal des acides gras",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue au métabolisme normal de la vitamine A",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue à une synthèse protéique normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue au maintien d’une ossature normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue au maintien de cheveux normaux",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue au maintien d’ongles normaux",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue au maintien d’une peau normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue au maintien d’un taux normal de testostérone dans le sang",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue au maintien d’une vision normale",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue au fonctionnement normal du système immunitaire",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc contribue à protéger les cellules contre le stress oxydatif",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   },
+   {
+    "text": "Le zinc joue un rôle dans le processus de division cellulaire",
+    "conditions": "L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de zinc au sens de l’allégation SOURCE DE [NOM DES VITAMINES] ET/OU [NOM DES MINÉRAUX] définie dans l’annexe du règlement (CE) no 1924/2006.",
+    "restrictions": ""
+   }
+  ]
+ }
+}

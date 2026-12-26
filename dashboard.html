@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta name="pe-showcase" content="1"><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord · Evidaxo</title>
+<meta name="description" content="Tableau de bord public de Evidaxo, huit modules, veille scientifique, copilote sourcé, académie, radar des actifs et gouvernance. Sources publiques, produits et documents fictifs signalés.">
+<meta name="theme-color" content="#f8f7fb">
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/type.css">
+<link rel="stylesheet" href="assets/app.css">
+<link rel="stylesheet" href="/assets/identite.css">
+</head>
+<body class="catalogue">
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="shell">
+  <aside class="side" id="side">
+    <a class="brand" href="index.html" aria-label="Evidaxo — retour à la page d’accueil">
+      <svg class="brandmark" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="17" height="17" rx="5.5" fill="#DDF3EF"/><rect x="12" y="10" width="17" height="17" rx="5.5" fill="url(#pe-dash-grad)"/><path d="M17.2 18.7l2.3 2.3 4.3-4.7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="pe-dash-grad" x1="12" y1="10" x2="29" y2="27" gradientUnits="userSpaceOnUse"><stop stop-color="#74CDBC"/><stop offset=".55" stop-color="#45B8AA"/><stop offset="1" stop-color="#2A9687"/></linearGradient></defs></svg>
+      <span class="brand-word">Evi<span>daxo</span></span>
+    </a>
+    <div class="space">Démonstration</div>
+    <button class="btn ghost sm menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="nav"><span data-icon="menu" data-icon-size="18"></span>Menu</button>
+    <nav class="nav" id="nav" aria-label="Modules">
+      <div class="navlabel">Démonstrations</div>
+      <a href="#pharma" data-route="pharma"><span data-icon="flask-conical" data-icon-size="18"></span>Médicaments</a>
+      <a href="#plateforme" data-route="plateforme"><span data-icon="git-fork" data-icon-size="18"></span>Modules</a>
+      <div class="navlabel">Micronutrition</div>
+      <a href="#veille" data-route="veille"><span data-icon="newspaper" data-icon-size="18"></span>Veille nutrition</a>
+      <a href="#copilote" data-route="copilote"><span data-icon="message-square-text" data-icon-size="18"></span>Copilote</a>
+      <a href="#academie" data-route="academie"><span data-icon="graduation-cap" data-icon-size="18"></span>Académie</a>
+
+      <a href="#radar" data-route="radar"><span data-icon="radar" data-icon-size="18"></span>Radar des actifs<span class="tag line" id="nav-count"></span></a>
+      <div class="navlabel">Accès et suivi</div>
+      <a href="#gouvernance" data-route="gouvernance"><span data-icon="shield-check" data-icon-size="18"></span>Gouvernance</a>
+      <a href="/securite/"><span data-icon="lock" data-icon-size="18"></span>Sécurité</a>
+      <a href="/ia/"><span data-icon="message-square-text" data-icon-size="18"></span>IA et sources</a>
+    </nav>
+    <div class="side-foot">
+      <label for="role">Profil nutrition simulé</label>
+      <select id="role"></select>
+      <p class="snapline" id="snapline">Chargement des données</p>
+      <a class="side-link" href="index.html"><span data-icon="arrow-up-right" data-icon-size="14"></span>Retour à la page d’accueil</a>
+    </div>
+  </aside>
+  <main class="main" id="main" tabindex="-1">
+    <div class="topbar">
+      <div class="topbar-left">
+        <span class="pill pill--mint"><i></i>Démo publique</span>
+        <span class="topbar-note">Dossiers fictifs · <a href="/sources/">Sources et limites ↗</a></span>
+      </div>
+      <div class="topbar-right">
+        <a class="btn sm" href="/assets/essai/parcours.html">Autres démos <span data-icon="arrow-up-right" data-icon-size="14"></span></a>
+      </div>
+    </div>
+    <div id="view"><p class="empty">Chargement des données publiques…</p></div>
+    <footer class="resources"><a href="/modules/">Modules</a><a href="/sources/">Sources</a><a href="/ia/">IA et contrôle humain</a><a href="/securite/">Sécurité</a><a href="/#tarifs">Tarifs</a></footer>
+  </main>
+</div>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
