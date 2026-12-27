@@ -11,7 +11,8 @@
   letter-spacing: normal;
   text-align: left;
 }
-#stcm-banner, #stcm-modal {
+/* Override Silktide's 50% radius on focus without hiding the keyboard outline. */
+#stcm-banner, #stcm-banner:focus, #stcm-modal {
   border-radius: 20px;
   border: 1px solid #dddde5;
   box-shadow: var(--boxShadow);
