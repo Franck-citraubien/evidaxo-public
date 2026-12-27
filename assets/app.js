@@ -9,6 +9,7 @@ import {
 
 {
   const KEY = 'pharmaevidence:v1';
+  const publicDemo = !!document.querySelector('meta[name="pe-showcase"]');
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const mark = (lvl, label) => `<span class="mkw"><span class="mk mk${lvl}" role="img" aria-label="${MAT[lvl]}" title="${MAT[lvl]}"></span>${label === undefined ? '' : esc(label)}</span>`;
@@ -26,7 +27,7 @@ import {
   };
   let traceObserver = null, pendingFocus = null, askSeq = 0;
 
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S.saved)); } catch { /* storage unavailable */ } };
+  const save = () => { if (publicDemo) return; try { localStorage.setItem(KEY, JSON.stringify(S.saved)); } catch { /* storage unavailable */ } };
   const role = () => S.M.roles[S.saved.role] || S.M.roles.dirsci;
   const log = (action, detail, signal) => { const t = now(); S.saved.audit.unshift({ at: t.iso, label: t.label, role: role().label, action, detail, signal }); S.saved.audit = S.saved.audit.slice(0, 200); save(); };
 
@@ -50,7 +51,7 @@ import {
 
   function boot(hot) {
     let stored = null;
-    try { stored = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { stored = null; }
+    if (!publicDemo) try { stored = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { stored = null; }
     const src = hot && hot.saved ? hot.saved : stored;
     if (src && typeof src === 'object') S.saved = { ...S.saved, ...src, quiz: { i: 0, picks: {}, ...(src.quiz || {}) } };
     if (hot && hot.q) S.cop.q = hot.q;
@@ -210,7 +211,7 @@ import {
     const actions = signalItem(item,true);
     return `<div class="proof-page">
       <a href="#veille">← Retour à la veille</a>
-      <div class="head"><div><h1>${esc(S.M.A[item.active].label)}</h1><p>Fiche de preuve · Décisions enregistrées dans ce navigateur.</p></div><button class="btn" type="button" data-act="print">Imprimer</button></div>
+      <div class="head"><div><h1>${esc(S.M.A[item.active].label)}</h1><p>Fiche de preuve · ${publicDemo ? 'Décisions effacées au rechargement.' : 'Décisions enregistrées dans ce navigateur.'}</p></div><button class="btn" type="button" data-act="print">Imprimer</button></div>
       <div class="proof-layout"><div>
       <section class="card pad"><h2>1. Vérifier la source</h2>
       <p class="proof-note"><strong>${item.pub?.f.correction || item.pub?.f.retract ? 'Avis éditorial' : 'Motif du signal'}</strong><br>${esc(item.why)}</p>
@@ -499,7 +500,7 @@ import {
     const mine = SUGG.filter(s => s[0] === S.saved.role), rest = SUGG.filter(s => s[0] !== S.saved.role);
     return `
     <div class="head"><div><h1>Copilote scientifique</h1>
-      <p>Posez une question sur un actif et vérifiez les sources citées. Historique local, données publiques uniquement. <a href="/ia/">Comprendre l’IA et ses limites ↗</a></p></div></div>
+      <p>Posez une question sur un actif et vérifiez les sources citées. ${publicDemo ? 'Historique temporaire, effacé au rechargement. Utilisez des exemples publics ou fictifs.' : 'Historique local, données publiques uniquement.'} <a href="/ia/">Comprendre l’IA et ses limites ↗</a></p></div></div>
     <div class="cop">
       <section class="card pad c-form">
         <form id="askform" autocomplete="off"><h2><label for="q">Votre question</label></h2>
@@ -508,8 +509,9 @@ import {
             <button type="button" data-act="fill" data-q="La taurine améliore-t-elle le sommeil ?">Sommeil</button>
             <button type="button" data-act="fill" data-q="Quelles allégations pour CAR-30 ?">Allégations</button>
           </div>
-          <textarea id="q" class="input" required rows="3" maxlength="400">${esc(S.cop.q)}</textarea>
+          <textarea id="q" spellcheck="false" class="input" required rows="3" maxlength="400">${esc(S.cop.q)}</textarea>
           <label class="online"><input type="checkbox" id="web" ${S.cop.web ? 'checked' : ''}> Inclure Europe PMC en direct</label>
+          ${publicDemo ? '<p class="note">En direct, Europe PMC reçoit votre adresse IP et les mots-clés du catalogue retenus pour la recherche. <a href="/confidentialite/#demo">Détails</a></p>' : ''}
           <div class="row"><span class="tag">${icon('user-round', 14)}&nbsp;${esc(role().label)}</span><button class="btn primary" id="ask-submit" type="submit" ${S.cop.busy ? 'disabled' : ''}>${icon('arrow-up')}Interroger</button></div>
         </form>
       </section>
@@ -565,7 +567,7 @@ import {
     const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 15000);
     try {
       const u = `https://www.ebi.ac.uk/europepmc/webservices/rest/search?${new URLSearchParams({ query, format: 'json', pageSize: size, resultType: 'core', sort: 'P_PDATE_D desc' })}`;
-      const r = await fetch(u, { signal: ctl.signal });
+      const r = await fetch(u, { signal: ctl.signal, credentials: 'omit', referrerPolicy: 'no-referrer' });
       if (!r.ok) throw new Error(String(r.status));
       return (await r.json()).resultList.result.map(livePub).filter(p => p.title && /^\d+$/.test(p.pmid) && /^\d{4}-\d{2}-\d{2}$/.test(p.date));
     } finally { clearTimeout(timer); }
@@ -647,7 +649,7 @@ import {
     ['Hébergement européen', 'Environnement de démonstration sans engagement d’hébergement', 'Non'],
     ['Cloisonnement entre laboratoires', 'Un seul espace de démonstration', 'Non'],
     ['Habilitations par rôle', '8 profils simulés, filtrage des documents et de l\'approbation', 'Non'],
-    ['Traçabilité', 'Journal des questions et décisions, stocké dans ce navigateur', 'Non'],
+    ['Traçabilité', publicDemo ? 'Journal temporaire, effacé au rechargement' : 'Journal des questions et décisions, stocké dans ce navigateur', 'Non'],
     ['Non-entraînement des modèles', 'Aucun modèle de langage utilisé', 'Sans objet'],
     ['Tiers et traceurs', 'Polices et scripts auto-hébergés, aucun traceur', 'Non'],
     ['SOC 2, ISO 27001, ISO 42001', 'Aucun contrôle audité', 'Non'],
@@ -660,7 +662,7 @@ import {
     <div class="head"><div><h1>Gouvernance</h1><p>Comparez les droits des profils simulés et les sources de la démo. Les autorisations du laboratoire sont contrôlées dans l’espace connecté.</p></div></div>
     <section class="card pad" style="margin-bottom:12px"><h2>Veille médicament</h2>
       <p class="soft">Pour chaque molécule, Europe PMC fournit jusqu’à 12 notices sur 12 mois. ClinicalTrials.gov fournit jusqu’à six essais récemment mis à jour. La sélection est partielle. Les liens vers trois dossiers EMA sont choisis manuellement.</p>
-      <p class="note">La démo affiche uniquement les dossiers publics. Les suivis de votre laboratoire se consultent dans le portefeuille après connexion. Les marques de lecture de la démo restent dans ce navigateur. Les nouvelles recherches sont limitées aux noms publics anglais d’un mot reconnus par RxNorm, avec au moins une notice et un essai.</p>
+      <p class="note">La démo affiche uniquement les dossiers publics. Les suivis de votre laboratoire se consultent dans le portefeuille après connexion. Les marques de lecture de la démo restent ${publicDemo ? 'en mémoire jusqu’au rechargement' : 'dans ce navigateur'}. Les nouvelles recherches sont limitées aux noms publics anglais d’un mot reconnus par RxNorm, avec au moins une notice et un essai.</p>
       <p class="note">Ce produit utilise les données publiques de la National Library of Medicine (NIH, États-Unis), qui n’assume aucune responsabilité et ne recommande pas ce produit. <a href="https://lhncbc.nlm.nih.gov/RxNav/TermsofService.html" target="_blank" rel="noopener">Conditions RxNorm</a></p>
     </section>
     ${runStatus()}

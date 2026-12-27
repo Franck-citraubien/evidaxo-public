@@ -38,7 +38,7 @@ export async function loadMedicines(lab=null){
   account=lab;offline=false;
   [base,report]=await Promise.all(['pharma','pharma-status'].map(f=>readJSON('/data/'+f+'.json').catch(()=>null)));
   if(!lab){
-    try { marks=JSON.parse(localStorage.getItem(storageKey)||'{}')||{}; } catch {}
+    if (!showcase()) try { marks=JSON.parse(localStorage.getItem(storageKey)||'{}')||{}; } catch {}
     return;
   }
   custom=[];
@@ -117,7 +117,7 @@ function details(d){
       <div class="cardhead"><div><h2>Revue bibliographique</h2><div id="med-count" class="sub" aria-live="polite"></div></div>
        <button class="btn" id="med-csv" type="button">Exporter en CSV ${icon('file-text',15)}</button></div>
       <div class="chips" id="med-filters" aria-label="Filtrer les références"></div>
-      <p class="note">Le CSV reprend le filtre affiché. Les marques de lecture et la sélection restent ${account||!standard?'en mémoire jusqu’au rechargement de la page ou à la déconnexion.':'dans ce navigateur.'}</p>
+      <p class="note">Le CSV reprend le filtre affiché. Les marques de lecture et la sélection restent ${showcase()?'en mémoire jusqu’au rechargement de la page.':account||!standard?'en mémoire jusqu’au rechargement de la page ou à la déconnexion.':'dans ce navigateur.'}</p>
       <ul id="med-feed"></ul>
       <p class="note">Les essais sont triés par mise à jour, toutes périodes confondues. Une substance peut servir de comparateur. Vérifiez le protocole et les résultats dans les sources avant toute conclusion.</p>
     </section>`;
@@ -202,7 +202,7 @@ document.addEventListener('click',e=>{
   const m=readMark(r);
   marks[key(r)]={...m,version:version(r),[mark]:!m[mark]};
   try{
-    if(!account&&base?.dossiers.some(d=>d.id===current.id)){
+    if(!showcase()&&!account&&base?.dossiers.some(d=>d.id===current.id)){
       const retained=Object.entries(marks).filter(([id])=>base.dossiers.some(d=>id.startsWith(d.id+':')));
       localStorage.setItem(storageKey,JSON.stringify(Object.fromEntries(retained)));
     }

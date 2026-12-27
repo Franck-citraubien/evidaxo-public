@@ -1,10 +1,35 @@
 DirectoryIndex index.html
 Require all granted
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "no-referrer"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), display-capture=(), payment=(), usb=(), accelerometer=(), gyroscope=(), magnetometer=(), serial=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Cross-Origin-Resource-Policy "same-origin"
+  Header always set X-Permitted-Cross-Domain-Policies "none"
+  Header always set Content-Security-Policy "default-src 'none'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'; form-action 'self'; script-src 'self' https://www.googletagmanager.com/gtag/js https://www.clarity.ms/tag/ https://scripts.clarity.ms; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.clarity.ms; connect-src 'self' https://www.ebi.ac.uk/europepmc/webservices/rest/search https://*.google-analytics.com https://www.googletagmanager.com https://*.clarity.ms; upgrade-insecure-requests"
+  <FilesMatch "\.(html|js|css|json|xml|txt)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+</IfModule>
+
 RewriteEngine On
-RewriteRule (^|/)\.git(/|$) - [F,L,NC]
-RewriteRule ^\.well-known/acme-challenge/ - [L]
-RewriteCond %{HTTP_HOST} ^www\.evidaxo\.com$ [NC,OR]
+# Keep certificate renewal independent from the rest of the site.
+RewriteRule ^\.well-known/acme-challenge/[A-Za-z0-9_-]+$ - [L]
+RewriteRule (^|/)\. - [F,L]
+RewriteCond %{HTTP_HOST} !^evidaxo\.com$ [NC,OR]
 RewriteCond %{HTTPS} !=on
 RewriteRule ^ https://evidaxo.com%{REQUEST_URI} [R=301,L,NE]
+# A static build accepts no uploads, forms or server-side code.
+RewriteCond %{REQUEST_METHOD} !^(GET|HEAD)$
+RewriteRule ^ - [F,L]
 RewriteRule ^e/[a-z_]+$ - [R=204,L]
-ErrorDocument 404 /404.html
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_FILENAME}/index.html !-f
+RewriteRule ^ - [F,L]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule !\.(html|css|js|json|webp|svg|jpg|mp4|woff2|txt|xml)$ - [F,L,NC]

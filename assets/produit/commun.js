@@ -95,7 +95,7 @@ export function enhance(){
    observer.unobserve(entry.target);
    if(reduce.matches||entry.boundingClientRect.top<0)continue;
    entry.target.animate([
-    {opacity:.68,translate:'0 18px'},{opacity:1,translate:'0 0'}
+    {translate:'0 14px'},{translate:'0 0'}
    ],{duration:570,easing:'cubic-bezier(.16,.76,.32,1)'});
   }
  },{rootMargin:'0px 0px -3% 0px'});

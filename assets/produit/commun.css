@@ -40,7 +40,7 @@ header .login,.brand{white-space:nowrap}
  .action:hover b,.directory-card:hover .open-label{transform:translateX(4px)}
  .login:hover svg,.mini:hover b{transform:translate(2px,-2px)}
  details[open] > :is(p,a){animation:pe-open .32s ease-out}
- @keyframes pe-open{from{opacity:.55;translate:0 -4px}to{opacity:1;translate:0 0}}
+ @keyframes pe-open{from{translate:0 -4px}to{translate:0 0}}
 }
 @media(prefers-reduced-motion:reduce){*,*::after,*::before{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 /* Navigation et bas de page communs */

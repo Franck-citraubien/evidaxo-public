@@ -20,7 +20,7 @@
 }
 #stcm-banner.stcm-pos-bottom-right { width: 454px; padding-bottom: 12px; animation: none; opacity: 1; transform: none }
 #stcm-banner strong { display: block; font-size: 19px; font-weight: 650; letter-spacing: -.025em; margin-bottom: 6px }
-#stcm-banner p, #stcm-modal p { font: 420 14px/1.55 var(--fontFamily); letter-spacing: normal; margin: 0 }
+#stcm-banner p, #stcm-modal p { opacity: 1; font: 420 14px/1.55 var(--fontFamily); letter-spacing: normal; margin: 0 }
 #stcm-banner .stcm-actions, #stcm-modal footer {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -39,12 +39,15 @@
 }
 #stcm-wrapper .stcm-button:hover { background: #00665c; color: white; border-color: #00665c }
 #stcm-wrapper .stcm-button:focus:not(:focus-visible), #stcm-wrapper #stcm-icon:focus:not(:focus-visible) { box-shadow: none }
-#stcm-banner .stcm-actions-row { grid-column: 1 / -1; min-height: 40px }
+#stcm-banner .stcm-actions-row { grid-column: 1 / -1; min-height: 40px; justify-content: center }
 #stcm-banner .stcm-preferences-button { font: 550 14px/1.5 var(--fontFamily); padding: 10px 0; text-decoration: underline; text-underline-offset: 3px }
-#stcm-banner a.stcm-logo { width: 40px; height: 40px; margin-right: -6px }
-#stcm-banner a.stcm-logo svg { width: 21px; height: 21px }
-#stcm-wrapper:has(#stcm-modal[style*="flex"]) { background-color: #17132866; pointer-events: auto }
-#stcm-modal { width: 540px; max-width: calc(100vw - 24px); overscroll-behavior: contain }
+#stcm-wrapper:has(#stcm-banner), #stcm-wrapper:has(#stcm-modal[style*="flex"]) { background-color: rgb(21 16 39 / 50%) }
+#stcm-wrapper:has(#stcm-modal[style*="flex"]) { pointer-events: auto }
+#stcm-banner a.stcm-logo, #stcm-modal footer a.stcm-credit-link { display: none }
+#stcm-banner .stcm-info { margin-top: 6px; text-underline-offset: 3px }
+#stcm-banner .stcm-info a { font-weight: 550 }
+#stcm-banner:focus-visible { outline: 2px solid #fff; outline-offset: 3px }
+#stcm-modal { animation: none; opacity: 1; transform: none; width: 540px; max-width: calc(100vw - 24px); overscroll-behavior: contain }
 #stcm-modal header, #stcm-modal footer { position: static; width: auto; background: none; padding: 0; border: 0; text-align: left; flex-shrink: 0 }
 #stcm-modal header { margin-bottom: 6px }
 #stcm-modal h1 { font: 650 22px/1.2 var(--fontFamily); letter-spacing: -.035em; text-align: left }
@@ -54,9 +57,11 @@
 #stcm-modal .stcm-consent-row { clear: both; gap: 14px }
 #stcm-modal .stcm-consent-description { font-size: 14px; color: #514960 }
 #stcm-modal .stcm-toggle-off, #stcm-modal .stcm-toggle-on { font: 600 12px/18px var(--fontFamily); text-transform: none; color: #fff }
-#stcm-modal footer a.stcm-credit-link { grid-column: 1/-1; margin: 6px auto 0; font-size: 12px }
-#stcm-icon { width: 42px; height: 42px; border: 1px solid #cfe7e0; box-shadow: 0 4px 15px #211d341f }
-#stcm-icon svg { width: 26px; height: 26px }
+/* The footer button stays available without covering the page. */
+body #stcm-wrapper #stcm-icon { display: none !important }
+
+#stcm-modal .stcm-toggle input:disabled + .stcm-toggle-track { opacity: 1 }
+body [data-cookie-settings][hidden] { display: none !important }
 body footer[data-mega] [data-cookie-settings] {
   margin: 0; padding: 0; color: #514960; font: inherit; line-height: 1.35;
   min-height: 30px; background: none; border: none; cursor: pointer; text-align: left;
