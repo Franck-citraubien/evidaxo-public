@@ -112,6 +112,7 @@ input:focus,textarea:focus,select:focus{outline:0;border-color:var(--accent-stro
 .empty p{max-width:475px}
 .notice{align-items:flex-start;background:var(--accent-pale);color:var(--accent-deep);padding:13px 15px;border-radius:12px;font-size:13px}
 .notice span{flex:1}
+.notice[role=alert] > span{flex:1 1 11rem}
 .notice svg{margin-top:1px}
 .notice.warning{color:#78450a;background:#fcf1de}
 .notice[role=alert]{color:#972c22;background:#fcece9}
@@ -200,6 +201,8 @@ dialog::backdrop{background:#07190d61;backdrop-filter:blur(3px)}
 fieldset.choices{display:flex;flex-direction:column;gap:11px;padding:0;border:none}
 .choices legend{margin-bottom:10px;font-weight:610;width:100%;white-space:normal;overflow-wrap:anywhere;padding:0}
 .choice{display:flex;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:12px;cursor:pointer}
+.choice > small{overflow-wrap:normal}
+#quiz-result{display:grid;gap:8px;scroll-margin-block:82px 24px;border-radius:12px}
 .choice:hover,.choice:has(input:checked){background:var(--accent-pale);border-color:#7eb9ad}
 
 /* Relations are laid out on the same grid as their SVG edges. */

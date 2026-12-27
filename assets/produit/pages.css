@@ -221,6 +221,20 @@
  .post .compact-table .cell-key{display:block;color:var(--green);font-size:13px;font-weight:600;line-height:1.36;margin-bottom:3px}
 }
 .post a,.post code{overflow-wrap:anywhere}
+.post-head .ink-link{margin-top:18px;display:inline-block}
+.practice-link{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline;margin:26px calc(var(--edge) + 8px);padding:24px 0;border-block:1px solid var(--line);line-height:1.55}
+.practice-link strong{font-size:15px;color:#514a63;font-weight:560}
+.practice-link a{max-width:100%;overflow-wrap:anywhere}
+.post-card p{color:#554b65;font-size:16px;line-height:1.45;margin:-6px 0 20px}
+.model-files:not([hidden]){display:flex;flex-wrap:wrap;gap:12px}
+.model-files button{color:white;background:#066c60;border:1px solid #066c60;cursor:pointer;border-radius:32px;padding:13px 20px;font:580 16px/1.45 Inter,Arial,sans-serif;white-space:normal}
+.model-files button+button{color:#075b50;background:white}
+.model-files button:hover{text-decoration:underline;text-underline-offset:4px}
+.post pre code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px}
+@media(min-width:941px){
+ .practical-list:has(>.post-card:nth-child(5):last-child):not(:has([hidden])) .post-card:nth-child(-n+2){grid-column:span 3}
+ .practical-list:has(>.post-card:nth-child(5):last-child):not(:has([hidden])) .post-card:nth-child(-n+2) img{aspect-ratio:2.55;max-height:250px}
+}
 .discovery main article .post{padding-block:clamp(12px,2.1vw,36px) 68px}
 @media(max-width:940px){
  .post-head{grid-template-columns:1fr}

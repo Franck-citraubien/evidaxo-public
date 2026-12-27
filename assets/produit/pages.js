@@ -9,12 +9,32 @@ const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().tr
 function select(btn){
  for(const el of btn.parentElement.querySelectorAll('button'))el.setAttribute('aria-pressed',String(el===btn));
 }
+const model=$('#template-table');
+if(model){
+ // The table is the only source of the example. Exclude visual mobile headers.
+ const csvCell=cell=>{
+  const text=cell.lastChild.textContent.trim().replaceAll('\u00a0',' ');
+  const safe=/^[=+@-]/.test(text)?"'"+text:text;
+  return '"'+safe.replaceAll('"','""')+'"';
+ };
+ const rows=[...model.rows].map(row=>[...row.cells].map(csvCell).join(';'));
+ for(const button of all('[data-model]')){
+  button.addEventListener('click',()=>{
+   const type=button.dataset.model;
+   const contents=type==='vierge'?[rows[0]]:rows;
+   saveFile('evidaxo-'+document.body.dataset.entry+'-'+type+'.csv','text/csv;charset=utf-8','\ufeff'+contents.join('\r\n')+'\r\n');
+  });
+ }
+ $('.model-files').hidden=false;
+}
 const guides=$('.guide-search');
 if(guides){
+ const localOnly=guides.hasAttribute('data-private-filter');
  const box=guides.querySelector('[type=search]'), count=guides.querySelector('[role=status]');
  const role=guides.elements.namedItem('role'),sector=guides.elements.namedItem('sector');
  const toggle=guides.querySelector('.toggle-guides');
  const storeFilters=()=>{
+  if(localOnly)return;
   const filters=[box.value.slice(0,200),role?.value||'',sector?.value||''];
   try{history.replaceState({...history.state,guideFilters:filters},'')}catch{/* Back still works without filter persistence. */}
  };
@@ -30,7 +50,7 @@ if(guides){
   }
   const selected=[role?.value,sector?.value].filter(Boolean).length;
   toggle.textContent=selected?'Filtres ('+selected+')':'Filtres';
-  count.textContent=total+' guide'+(total>1?'s':'');
+  count.textContent=total+(localOnly?' article':' guide')+(total>1?'s':'');
   $('.empty-guides').hidden=total>0;
   guides.querySelector('[type=reset]').hidden=!(box.value||role?.value||sector?.value);
  }
@@ -47,7 +67,7 @@ if(guides){
  guides.addEventListener('submit',ev=>{ev.preventDefault();$('.post-card:not([hidden])')?.focus()});
  window.addEventListener('pageshow',filterGuides);
  guides.hidden=false;
- const previous=history.state?.guideFilters;
+ const previous=!localOnly&&history.state?.guideFilters;
  if(Array.isArray(previous)){
   box.value=previous[0]||'';
   if(role)role.value=previous[1]||'';

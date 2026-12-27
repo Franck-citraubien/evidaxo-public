@@ -215,6 +215,10 @@ async function mutate(op,d={}){
  if(op==='course'||op==='course/edit')lastQuiz=null;
  if(['document','document/status','remove','plan'].includes(op))lastAnswer=null;
  await render(!['ask'].includes(op));
+ if(op==='quiz'){
+  const result=$('#quiz-result');
+  if(result){result.focus();return;}
+ }
  if(op==='claim/extract'){
   const target=$$('[data-claim-doc]').find(el=>el.dataset.claimDoc===d.id&&!el.hasAttribute('data-outdated'));
   if(ret.candidates&&target){target.focus({preventScroll:true});target.scrollIntoView({block:'center'});}
@@ -1257,7 +1261,10 @@ function academy(){
  ${approved?`<details class="flash"><summary>Fiche mémoire · Quelles limites conserver ?</summary><blockquote>${e(c.lesson)}</blockquote></details>`:`<blockquote>${e(c.lesson)}</blockquote>`}
   ${c.refresh?statusLine('Une nouvelle version de cette leçon vous attend. Reprenez le quiz pour actualiser vos acquis.'):''}
   ${approved&&s.user.role!=='auditor'?form('quiz',hidden('id',c.id)+hidden('version',c.version)+`<fieldset class="choices"><legend>${e(c.question)}</legend>${c.options.map((o,i)=>`<label class="choice"><input type="radio" name="choice" value="${i}" required ${feedback?.choice===i?'checked':''}>${e(o)}${feedback?.choice===i?'<small>Votre réponse</small>':''}</label>`).join('')}</fieldset>
-  ${feedback?statusLine((feedback.correct?'Bonne réponse. ':'À revoir. ')+feedback.explanation,feedback.correct?'':'warning'):''}
+  ${feedback?`<div id="quiz-result" tabindex="-1" role="group" aria-labelledby="quiz-explanation quiz-due">
+   <div id="quiz-explanation">${statusLine((feedback.correct?'Bonne réponse. ':'À revoir. ')+feedback.explanation,feedback.correct?'':'warning')}</div>
+   <small id="quiz-due">Prochaine révision le ${day(feedback.due)}</small>
+  </div>`:''}
   ${c.score===null?'':`<small>Dernier résultat · ${e(c.score)} / 1</small>`}`,'Vérifier ma réponse'):`<p>${e(c.question)}</p>`}
   ${c.editor?`<details><summary>Vérifier et adapter la question</summary>${form('course/edit',hidden('id',c.id)+hidden('version',c.version)+
   area('question','Question sur la fiche',c.question,'required maxlength="400"')+
