@@ -118,6 +118,9 @@
   manager.init({
     namespace, consentTypes: types, prompt: { position: 'bottomRight' },
     autoShow: !privatePage,
+    // WebKit can retain the backdrop when :has() watches an inline display change.
+    onPreferencesOpen() { document.getElementById('stcm-wrapper')?.classList.add('evi-preferences-open'); },
+    onPreferencesClose() { document.getElementById('stcm-wrapper')?.classList.remove('evi-preferences-open'); },
     text: {
       prompt: {
         accessibleLabel: 'Choix des cookies',

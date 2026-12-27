@@ -41,8 +41,8 @@
 #stcm-wrapper .stcm-button:focus:not(:focus-visible), #stcm-wrapper #stcm-icon:focus:not(:focus-visible) { box-shadow: none }
 #stcm-banner .stcm-actions-row { grid-column: 1 / -1; min-height: 40px; justify-content: center }
 #stcm-banner .stcm-preferences-button { font: 550 14px/1.5 var(--fontFamily); padding: 10px 0; text-decoration: underline; text-underline-offset: 3px }
-#stcm-wrapper:has(#stcm-banner), #stcm-wrapper:has(#stcm-modal[style*="flex"]) { background-color: rgb(21 16 39 / 50%) }
-#stcm-wrapper:has(#stcm-modal[style*="flex"]) { pointer-events: auto }
+#stcm-wrapper:has(#stcm-banner), #stcm-wrapper.evi-preferences-open { background-color: rgb(21 16 39 / 50%) }
+#stcm-wrapper.evi-preferences-open { pointer-events: auto }
 #stcm-banner a.stcm-logo, #stcm-modal footer a.stcm-credit-link { display: none }
 #stcm-banner .stcm-info { margin-top: 6px; text-underline-offset: 3px }
 #stcm-banner .stcm-info a { font-weight: 550 }
