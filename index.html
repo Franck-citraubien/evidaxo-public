@@ -25,6 +25,8 @@
 <link rel="stylesheet" href="/assets/produit/commun.css">
 <link rel="stylesheet" href="/assets/produit/scenes.css">
 <link rel="stylesheet" href="/assets/essai/accueil-v2.css">
+<link rel="stylesheet" href="/assets/essai/source-map.css">
+<script type="module" src="/assets/essai/source-map.js"></script>
 <script type="module" src="/assets/essai/essai.js"></script>
 <link rel="stylesheet" href="/assets/consent/silktide-consent-manager.css"><link rel="stylesheet" href="/assets/consent/evidaxo.css"><script defer src="/assets/consent/silktide-consent-manager.js"></script><script defer data-ga="G-B7XPEJWT6K" data-clarity="zzbpxxjjar" src="/assets/consent/evidaxo.js"></script></head>
 <body data-page="index" id="top">
@@ -74,13 +76,162 @@
 <section class="band" id="promesse" aria-labelledby="promesse-title">
  <div class="head"><h2 id="promesse-title">Sachez quelles études touchent vos actifs, <em>et quels documents revoir</em></h2>
  <p>Configurez votre veille sur PubMed, Europe PMC et ClinicalTrials.gov. La carte des impacts propose des liens entre les références et vos documents. Un relecteur vérifie chaque lien avant de décider quoi réviser. Carte des impacts disponible avec l’offre Équipe, en bêta.</p></div>
- <figure class="wide"><img src="/assets/produit/captures/carte.webp" width="1200" height="1014" loading="lazy" alt="Écran de la démo créatine : la publication PMID 43050022 est reliée à la substance, à la formule C-04, à la fiche de l’équipe scientifique et à la formation associée."></figure>
- <p class="source-strip">
-  <span class="source-brand pubmed"><img src="/assets/sources/pub.svg" width="100" height="34" alt="PubMed"></span>
-  <span class="source-brand epmc"><img src="/assets/sources/europe-pmc.webp" width="32" height="32" alt="">Europe PMC</span>
-  <span class="source-brand"><img src="/assets/sources/clinical.svg" width="194" height="29" alt="ClinicalTrials.gov"></span>
-  <a href="/sources/">Sources et couverture →</a>
- </p>
+ <div id="sources-veille" class="source-map" role="group" aria-labelledby="sources-titre">
+ <div class="source-layout">
+  <svg class="source-wires" aria-hidden="true"></svg>
+  <div class="source-intro">
+   <h3 id="sources-titre">13 sources, <em>une seule veille.</em></h3>
+   <p>Evidaxo croise les sources chaque jour pour repérer les doublons et les rétractations.</p>
+  </div>
+  <div class="source-hub">
+   <div class="source-brand">
+    <img src="/assets/essai/evidaxo-verre.svg" alt="" width="290" height="290" loading="lazy">
+    <strong>Evi<em>daxo</em></strong>
+   </div>
+   <svg class="source-arrow" viewBox="0 0 120 22" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M120 11H3" stroke="#90b5ad"/>
+    <path class="source-pulse" pathLength="100" d="M120 11H3"/>
+    <path d="M14 3 2 11l12 8" stroke="currentColor" stroke-width="2.5" fill="none"/>
+   </svg>
+   <div class="source-team">
+    <svg viewBox="-40 -40 80 80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round">
+     <circle cx="-7" cy="-10" r="10" fill="#c5f5e5"/>
+     <path d="M-26 20v-3c0-15 38-15 38 0v3" fill="#c5f5e5"/>
+     <path d="M11-19a10 10 0 0 1 0 19m9 7q8 3 8 11"/>
+    </svg>
+    Votre équipe
+   </div>
+  </div>
+  <ul class="source-families">
+
+   <li>
+    <strong>Publications</strong>
+    <div class="source-tiles">
+
+     <a class="source-tile" href="https://pubmed.ncbi.nlm.nih.gov/" aria-label="PubMed" data-description="Evidaxo vérifie les identifiants PMID et suit une sélection de publications en dermocosmétique." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/pub.svg" width="100" height="34" loading="lazy" alt="PubMed">
+
+     </a>
+
+     <a class="source-tile" href="https://europepmc.org/" aria-label="Europe PMC" data-description="Evidaxo repère des articles et des revues sur les substances suivies. L’accès au texte intégral dépend de chaque publication." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/europe-pmc.webp" width="26" height="26" loading="lazy" alt="">Europe PMC
+
+     </a>
+
+    </div>
+   </li>
+
+   <li>
+    <strong>Essais cliniques</strong>
+    <div class="source-tiles">
+
+     <a class="source-tile" href="https://clinicaltrials.gov/" aria-label="ClinicalTrials.gov" data-description="Le numéro NCT permet de retrouver le protocole et le statut d’un essai. Son inscription au registre ne préjuge pas de ses résultats." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/clinical.svg" width="194" height="29" loading="lazy" alt="ClinicalTrials.gov">
+
+     </a>
+
+    </div>
+   </li>
+
+   <li>
+    <strong>Médicaments</strong>
+    <div class="source-tiles">
+
+     <a class="source-tile" href="https://base-donnees-publique.medicaments.gouv.fr/" aria-label="ANSM via BDPM" data-description="La Base de données publique des médicaments donne accès aux fiches françaises et aux informations officielles des spécialités suivies." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/ansm.sante.fr.webp" width="44" height="44" loading="lazy" alt="ANSM">via BDPM
+
+     </a>
+
+     <a class="source-tile" href="https://www.ema.europa.eu/en/medicines" aria-label="EMA" data-description="Evidaxo suit les dossiers et les révisions de trois spécialités européennes auprès de l’Agence européenne des médicaments." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/ema.europa.eu.webp" width="26" height="26" loading="lazy" alt="">EMA
+
+     </a>
+
+     <a class="source-tile" href="https://open.fda.gov/apis/drug/label/" aria-label="openFDA" data-description="Evidaxo consulte l’étiquetage américain d’une sélection de médicaments. Ces informations concernent les États-Unis." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/fda.webp" width="26" height="26" loading="lazy" alt="">openFDA
+
+     </a>
+
+    </div>
+   </li>
+
+   <li>
+    <strong>Avis scientifiques</strong>
+    <div class="source-tiles">
+
+     <a class="source-tile" href="https://www.efsa.europa.eu/" aria-label="EFSA Journal" data-description="Evidaxo repère via Europe PMC des avis scientifiques sur une sélection de sujets nutritionnels. Un avis ne vaut pas décision réglementaire." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/efsa.europa.eu.webp" width="26" height="26" loading="lazy" alt="">EFSA Journal
+
+     </a>
+
+    </div>
+   </li>
+
+   <li>
+    <strong>Droit européen</strong>
+    <div class="source-tiles">
+
+     <a class="source-tile" href="https://eur-lex.europa.eu/" aria-label="EUR-Lex" data-description="Evidaxo suit six textes européens à partir de leur identifiant CELEX. Le lien officiel permet de vérifier la version en vigueur." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/eur-lex.europa.eu.webp" width="26" height="26" loading="lazy" alt="">EUR-Lex
+
+     </a>
+
+    </div>
+   </li>
+
+   <li>
+    <strong>Références et DOI</strong>
+    <div class="source-tiles">
+
+     <a class="source-tile" href="https://www.crossref.org/" aria-label="Crossref" data-description="Evidaxo utilise le DOI, l’identifiant numérique d’une publication, pour vérifier ses métadonnées et repérer les corrections ou rétractations." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/crossref.org.webp" width="26" height="26" loading="lazy" alt="">Crossref
+
+     </a>
+
+     <a class="source-tile" href="https://openalex.org/" aria-label="OpenAlex" data-description="Evidaxo compare les identifiants de publication avec ceux de Crossref pour repérer les écarts et les rétractations éventuelles." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/openalex.org.webp" width="26" height="26" loading="lazy" alt="">OpenAlex
+
+     </a>
+
+    </div>
+   </li>
+
+   <li>
+    <strong>Substances</strong>
+    <div class="source-tiles">
+
+     <a class="source-tile" href="https://meshb.nlm.nih.gov/" aria-label="MeSH" data-description="Ce vocabulaire de référence aide à retrouver un sujet sous un terme commun. Evidaxo vérifie le descripteur associé à la créatine." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/meshb.nlm.nih.gov.webp" width="26" height="26" loading="lazy" alt="">MeSH
+
+     </a>
+
+     <a class="source-tile" href="https://pubchem.ncbi.nlm.nih.gov/" aria-label="PubChem" data-description="Evidaxo vérifie l’identifiant chimique de l’apixaban dans PubChem. Ce contrôle ne permet pas de comparer deux formulations." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/pubchem.ncbi.nlm.nih.gov.webp" width="26" height="26" loading="lazy" alt="">PubChem
+
+     </a>
+
+     <a class="source-tile" href="https://www.ebi.ac.uk/chembl/" aria-label="ChEMBL" data-description="Evidaxo vérifie l’identifiant moléculaire de l’apixaban à partir de son nom dans ChEMBL." target="_blank" rel="noopener noreferrer">
+      <img src="/assets/sources/chem.webp" width="26" height="26" loading="lazy" alt="">ChEMBL
+
+     </a>
+
+    </div>
+   </li>
+
+  </ul>
+ </div>
+ <div class="source-controls">
+  <a href="/sources/">Sources et couverture <span aria-hidden="true">→</span></a>
+  <button type="button" hidden>Pause</button>
+ </div>
+ <dialog aria-labelledby="source-name" aria-describedby="source-detail">
+  <button type="button" aria-label="Fermer" autofocus>×</button>
+  <h4 id="source-name"></h4>
+  <p id="source-detail"></p>
+  <a target="_blank" rel="noopener noreferrer">Consulter la source ↗</a>
+ </dialog>
+</div>
+
  <p class="proof" id="preuve"><strong>2 règlements et 1 avis de l’EFSA</strong> (levure de riz rouge, thé vert, vitamine B6) précédés d’un signal pertinent, 17 à 33 mois avant. Seuls 13 signaux sur 24 étaient pertinents (35 signaux avant trois corrections réglées sur ces mêmes cas). Test rejoué avec les règles du démonstrateur public, pas avec celles de l’espace connecté. <a href="#methode">Méthode et limites</a></p>
  <div class="promise-actions"><a class="action" href="#contact">Demander un échange <b aria-hidden="true">→</b></a><a class="plain" data-event="demo_start" href="/espace/?demo=nutrition&amp;visite=1">Voir le cas créatine</a></div>
 </section>

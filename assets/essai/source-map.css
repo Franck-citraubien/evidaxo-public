@@ -1,0 +1,155 @@
+.source-map{
+ container-type:inline-size;position:relative;isolation:isolate;
+ margin:32px auto;border-radius:28px;scroll-margin-top:16px;
+ background:radial-gradient(ellipse 32% 42% at 27% 68%,#c5f5e5bb,transparent),
+ radial-gradient(ellipse 53% 56% at 4% 103%,#ffdec9c9,transparent),
+ linear-gradient(122deg,#eeeafa,#faf9fc 54%,#f2f0f9);
+}
+.source-map::before{
+ content:"";position:absolute;inset:0;z-index:-1;
+ background:radial-gradient(#655e7636 1px,transparent 1.2px) center/21px 21px;
+ mask-image:radial-gradient(ellipse,#000 14%,transparent 86%);
+}
+.source-layout{
+ --vertical:0;position:relative;display:grid;grid-template-columns:50% 50%;
+ grid-template-rows:auto 1fr;align-items:center;padding:2cqw 0 1cqw;
+}
+.source-intro{padding:3cqw 0 0 4cqw;width:42cqw}
+.source-intro h3{font-size:5.35cqw;line-height:1.04;font-weight:430;letter-spacing:-.06em}
+.source-intro h3 em{display:block;font-weight:560}
+.source-intro p{margin-top:2cqw;font-size:max(16px,1.58cqw);line-height:1.46;color:#504b62;letter-spacing:-.023em;max-width:35cqw}
+.source-hub{
+ grid-row:2;display:grid;grid-template-columns:12cqw 7cqw 18cqw;
+ align-items:center;justify-items:center;position:relative;margin:2.5cqw 0 1cqw 3cqw;
+}
+.source-brand,.source-team{display:grid;justify-items:center;align-items:center;grid-template-rows:18cqw 3cqw}
+.source-brand{grid-column:3;grid-row:1}
+.source-brand img{display:block;width:18cqw;height:auto}
+.source-brand strong{font-size:2.7cqw;font-weight:620;letter-spacing:-.05em}
+.source-team{grid-column:1;grid-row:1;font-size:1.45cqw;font-weight:530;letter-spacing:-.03em}
+.source-team svg{
+ width:7.6cqw;height:7.6cqw;padding:1.1cqw;color:var(--green);
+ border-radius:50%;background:white;box-shadow:0 6px 20px #25163e12;
+}
+.source-arrow{grid-area:1/2;width:125%;height:1.65cqw;margin-bottom:3cqw;color:var(--green)}
+.source-wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:#c6c4d2;stroke-width:1.5}
+.source-pulse{stroke:currentColor;stroke-width:3.4;stroke-linecap:round;stroke-dasharray:6 94;stroke-dashoffset:-26}
+/* The shared reduced-motion rule is overridden only on explicit playback. */
+.source-map .source-pulse{animation:source-travel 4s linear infinite paused}
+.source-map.flowing .source-pulse{animation-play-state:running}
+@media (prefers-reduced-motion:reduce){
+ .source-map.flowing .source-pulse{animation:source-travel 4s linear infinite!important}
+}
+@keyframes source-travel{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
+
+.source-families{grid-area:1/2/3/3;margin:0;padding:0;list-style:none}
+.source-families li{display:flex;align-items:center;min-height:7.35cqw;--flow:#557fe1}
+.source-families li:nth-child(2){--flow:#9870d7}
+.source-families li:nth-child(3){--flow:#1a9c8b}
+.source-families li:nth-child(4){--flow:#df8550}
+.source-families li:nth-child(5){--flow:#5475bd}
+.source-families li:nth-child(6){--flow:#cb6398}
+.source-families li:nth-child(7){--flow:#28a3b1}
+.source-families strong{
+ display:flex;align-items:center;gap:1.2cqw;flex:0 0 17.2cqw;
+ font-size:1.55cqw;line-height:1.25;font-weight:550;letter-spacing:-.035em;
+}
+.source-families strong::before{
+ content:"";width:.85cqw;height:.85cqw;border-radius:32%;background:var(--flow);
+ box-shadow:0 0 0 .42cqw color-mix(in srgb,var(--flow) 16%,transparent);
+}
+.source-tiles{display:flex;gap:.7cqw;align-items:center;flex-wrap:wrap}
+.source-tile{
+ display:flex;align-items:center;justify-content:center;gap:.52cqw;padding:0 .9cqw;
+ height:max(44px,4cqw);border-radius:1.05cqw;font-size:max(13px,1.16cqw);white-space:nowrap;
+ font-weight:530;letter-spacing:-.024em;background:white;box-shadow:0 1px 3px #25163e0e,0 6px 14px #25163e0e;
+ outline:1px solid #25163e0a;outline-offset:0;
+}
+.source-tile:is(:hover,:focus-visible){outline:2px solid var(--green);outline-offset:2px}
+.source-tile img{width:1.85cqw;height:auto;object-fit:contain}
+.source-tile[aria-label="PubMed"]{background:#205786;color:white}
+.source-tile[aria-label="PubMed"] img{width:6.3cqw}
+.source-tile[aria-label="ClinicalTrials.gov"] img{width:12.45cqw}
+.source-tile[aria-label="ANSM via BDPM"] img{width:3.1cqw}
+
+.source-controls{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:0 4cqw 2cqw}
+.source-controls a,.source-controls button{display:inline-flex;align-items:center;min-height:44px;color:var(--green);font-size:15px;font-weight:550;gap:10px}
+.source-controls a:hover{text-decoration:underline;text-underline-offset:4px}
+.source-controls button{border-radius:24px;padding:0 18px;box-shadow:0 1px 4px #25163e0d}
+.source-controls button::before{content:"";border-left:9px solid;border-block:6px solid transparent}
+.source-map.playing .source-controls button::before{width:4px;height:12px;border-block:0;border-inline:3px solid}
+.source-controls button:hover{background:#eafaf5}
+.source-map dialog{
+ margin:auto;background:white;border:none;width:min(460px,92vw);max-width:94vw;border-radius:26px;
+ padding:30px;color:var(--ink);box-shadow:0 20px 70px #221c3433;
+}
+.source-map dialog::backdrop{background:#221c344d;backdrop-filter:blur(4px)}
+.source-map dialog h4{font-size:clamp(22px,5vw,32px);font-weight:550;letter-spacing:-.045em;margin:0 30px 0 0;overflow-wrap:anywhere}
+.source-map dialog button{position:absolute;right:14px;top:17px;border-radius:50%;font-size:26px;line-height:1;width:44px;height:44px;background:#f7f6fa}
+.source-map dialog p{margin:17px 0 24px;color:#504b62;font-size:17px}
+.source-map dialog a{display:inline-block;border-radius:26px;background:#08786c;color:white;font-size:15px;font-weight:550;padding:11px 20px}
+.source-map dialog a:hover{background:#005e55}
+
+@container (max-width:1120px){
+ .source-layout{grid-template-rows:1fr 1fr;padding-block:28px}
+ .source-families{display:grid;gap:18px}
+ .source-families li{display:grid;gap:8px}
+ .source-families strong{font-size:18px;gap:14px}
+ .source-families strong::before{width:10px;height:10px;box-shadow:0 0 0 5px color-mix(in srgb,var(--flow) 16%,transparent)}
+ .source-tiles{margin-left:24px;gap:7px}
+ .source-tile{padding:0 10px;gap:6px;font-size:14px;border-radius:12px}
+ .source-tile img{width:22px}
+ .source-tile[aria-label="PubMed"] img{width:75px}
+ .source-tile[aria-label="ClinicalTrials.gov"] img{width:151px}
+ .source-tile[aria-label="ANSM via BDPM"] img{width:39px}
+ .source-team{font-size:15px}
+}
+@container (max-width:820px){
+ .source-layout{--vertical:1;display:block;padding:28px 0}
+ .source-intro{padding:0 6cqw;width:auto}
+ .source-intro h3{font-size:clamp(32px,10.4cqw,52px)}
+ .source-intro p{font-size:clamp(15px,4.2cqw,18px);max-width:44ch;margin-top:16px}
+ .source-hub{margin:18px auto 28px;grid-template-columns:38% 24% 38%;width:82%;max-width:490px}
+ .source-brand,.source-team{grid-template-rows:min(35cqw,174px) 28px}
+ .source-brand{grid-column:1}
+ .source-brand img{width:min(35cqw,174px)}
+ .source-brand strong{font-size:clamp(20px,6.2cqw,28px)}
+ .source-arrow{transform:scaleX(-1);height:14px;width:98%;margin-bottom:28px}
+ .source-team{grid-column:3;font-size:clamp(13px,3.8cqw,18px);white-space:nowrap}
+ .source-team svg{width:min(18cqw,86px);height:min(18cqw,86px);padding:min(2.4cqw,12px)}
+ .source-families{padding:0 12px 0 42px;gap:22px}
+ .source-families li{gap:11px}
+ .source-families strong{font-size:17px;gap:10px}
+ .source-tiles{margin-left:19px}
+ .source-controls{padding:0 4cqw 20px;justify-content:space-around}
+ .source-controls a,.source-controls button{font-size:14px}
+}
+@media (max-width:620px){
+ .source-map{margin-inline:calc(0px - var(--pad));border-radius:22px}
+}
+@container (max-width:440px){
+ .source-families{padding-left:34px;padding-right:8px}
+ .source-tiles{margin-left:0;gap:6px}
+ .source-tile{padding:0 7px;gap:4px;font-size:13px}
+ .source-tile img{width:18px}
+ .source-tile[aria-label="ANSM via BDPM"] img{width:32px}
+ .source-controls{flex-direction:column}
+ .source-map dialog{padding:24px 18px}
+}
+@container (min-width:615px) and (max-width:820px){
+ .source-families li{display:flex;gap:0}
+ .source-families strong{flex-basis:190px}
+ .source-tiles{margin-left:0}
+ .source-hub{margin:12px auto 20px}
+ .source-intro h3{font-size:6.25cqw}
+ .source-intro h3 em{display:inline}
+}
+@container (min-width:352px) and (max-width:440px){
+ .source-tiles{margin-left:14px}
+ .source-tile{padding:0 9px;gap:5px;font-size:14px}
+ .source-tile img{width:20px}
+}
+@container (max-width:325px){
+ .source-tile{padding-inline:5px;gap:3px}
+ .source-tiles{gap:4px}
+}

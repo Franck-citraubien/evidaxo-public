@@ -13,9 +13,7 @@
 .intro .copy{width:58%}
 .intro .copy h1{font-size:clamp(46px,min(7.2vw,11.5vh),128px);max-width:11ch}
 
-/* Promesse : carte des impacts, chiffres et preuve */
-.wide{margin:0;border-radius:28px;background:linear-gradient(124deg,#edf6fa,#ebf5fb 52%,#c2dbe9);padding:clamp(16px,5vw,64px) clamp(12px,12vw,200px) 0;overflow:hidden}
-.wide img{display:block;width:100%;height:auto;border-radius:18px 18px 0 0;box-shadow:0 24px 56px -16px #18383f40}
+/* Actions sous le schéma des sources */
 .promise-actions{display:flex;flex-wrap:wrap;gap:14px 26px;margin-top:32px}
 
 /* Irritants : aplats de couleur et objets en grand */
@@ -67,7 +65,7 @@
 /* Mouvement lié au défilement, sans JavaScript */
 @media(prefers-reduced-motion:no-preference){
  @supports (animation-timeline:view()){
-  .wide,.bento article,.journey{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+  .bento article,.journey{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
   @keyframes rise{from{translate:0 24px}to{translate:0 0}}
  }
 }
@@ -103,8 +101,6 @@
 
 .intro .copy p.kicker{max-width:none;margin:0 0 12px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .intro .copy p.trust{max-width:none;margin:18px 0 0;font-size:13px}
-.source-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin:32px auto;text-align:center}
-.source-strip a{font-weight:600}
 
 /* Radar et secteurs */
 .signals{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
@@ -130,19 +126,6 @@
  #secteurs .sectors>a img{width:64px;height:64px;right:8px;bottom:0}
 }
 
-#promesse .source-strip{align-items:center;gap:22px clamp(24px,4vw,64px);padding:24px;background:white;border-radius:22px}
-.source-strip .source-brand{display:inline-flex;align-items:center;gap:9px}
-.source-strip .source-brand img{display:block;object-fit:contain}
-.source-strip .pubmed{background:#205786;border-radius:8px;padding:6px 12px}
-.source-strip .epmc{font:600 22px/1.2 Arial,sans-serif;letter-spacing:-.7px;color:#374554}
-#promesse .source-strip a{color:var(--green);font-size:16px}
-@media(max-width:700px){
- #promesse .source-strip{padding:20px 10px;gap:18px 22px}
- .source-strip .pubmed img{width:78px;height:27px}
- .source-strip .epmc{font-size:18px;gap:5px}
- .source-strip .epmc img{width:24px;height:24px}
- #promesse .source-strip a{flex-basis:100%}
-}
 
 /* Accueil · lumière froide sur la photo et teintes des supports */
 [data-page=index] .frame{background:linear-gradient(124deg,#fff 3%,#ebf5fb 48%,#c2dbe9)}
@@ -150,7 +133,7 @@
 [data-page=index] .frame:after{background:linear-gradient(180deg,#f4fbff9c,transparent 17%,transparent 56%,#dceef9da 89%,#e0eff8)}
 .intro .copy h1 span,[data-page=index] main .band h2 em{color:#496d7c}
 .intro .copy>p,.intro .kicker,.intro .trust{color:#364e55}
-.wide,.immersive,.bento .c6{background:linear-gradient(120deg,#edf6fa,#d5e8f4 56%,#cce2e5)}
+.immersive,.bento .c6{background:linear-gradient(120deg,#edf6fa,#d5e8f4 56%,#cce2e5)}
 .bento .c1,.versus article:first-child{background:#dcecf7}
 .bento .c2{background:#203f46}
 .bento .c5{background:#d6ede7}
