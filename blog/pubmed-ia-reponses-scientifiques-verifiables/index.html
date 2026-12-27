@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <link rel="canonical" href="https://evidaxo.com/blog/pubmed-ia-reponses-scientifiques-verifiables/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Evidaxo">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="PubMed et IA : vérifier les références et les résultats · Evidaxo">
+  <meta property="og:description" content="Une référence PubMed existe, mais soutient-elle la réponse de l’IA ? Rejouez la requête et comparez la population, la dose et le résultat au texte source.">
+  <meta property="og:url" content="https://evidaxo.com/blog/pubmed-ia-reponses-scientifiques-verifiables/">
+  <meta property="og:image" content="https://evidaxo.com/blog/pubmed-ia-reponses-scientifiques-verifiables/linkedin.webp">
+  <meta property="og:image:alt" content="Ordinateur portable, revues scientifiques fermées et loupe sur un bureau de laboratoire (illustration générée par IA)">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://evidaxo.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://evidaxo.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "PubMed et IA : vérifier les références et les résultats", "item": "https://evidaxo.com/blog/pubmed-ia-reponses-scientifiques-verifiables/"}]}, {"@type": "Article", "headline": "PubMed et IA : comment vérifier une réponse scientifique, phrase par phrase ?", "description": "Une référence PubMed existe, mais soutient-elle la réponse de l’IA ? Rejouez la requête et comparez la population, la dose et le résultat au texte source.", "mainEntityOfPage": "https://evidaxo.com/blog/pubmed-ia-reponses-scientifiques-verifiables/", "publisher": {"@type": "Organization", "name": "Evidaxo"}, "image": "https://evidaxo.com/blog/pubmed-ia-reponses-scientifiques-verifiables/hero.webp", "inLanguage": "fr", "articleSection": "Méthode scientifique", "author": {"@type": "Organization", "name": "Équipe Evidaxo", "url": "https://evidaxo.com/"}, "datePublished": "2026-12-27", "citation": ["https://pubmed.ncbi.nlm.nih.gov/help/", "https://www.nlm.nih.gov/bsd/policy/errata.html", "https://pmc.ncbi.nlm.nih.gov/about/copyright/", "https://doi.org/10.1038/s41598-023-41032-5", "https://doi.org/10.2196/53164", "https://doi.org/10.1098/rsos.241776", "https://doi.org/10.3389/fnut.2024.1424972", "https://doi.org/10.2903/j.efsa.2024.9100", "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/", "https://doi.org/10.3389/fnut.2026.1716285", "https://pubmed.ncbi.nlm.nih.gov/disclaimer/"], "dateModified": "2026-12-27"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Que faire si le PMID est exact mais que la conclusion de l’IA est trop large ?", "acceptedAnswer": {"@type": "Answer", "text": "Conservez la référence et réduisez la phrase à ce que l’étude mesure. Par exemple, si un essai porte sur un mélange, attribuez le résultat au mélange étudié. Signalez séparément que l’effet d’un ingrédient isolé reste à établir."}}, {"@type": "Question", "name": "Un PMID garantit-il que l'étude est fiable ?", "acceptedAnswer": {"@type": "Answer", "text": "Le PMID identifie une notice PubMed. Pour apprécier la fiabilité d’un résultat, examinez le protocole, les limites de l’étude et les éventuelles corrections signalées sur la notice."}}, {"@type": "Question", "name": "L'IA peut-elle remplacer la requête PubMed ?", "acceptedAnswer": {"@type": "Answer", "text": "Elle peut proposer des synonymes et des termes. La requête finale, les filtres et la date doivent rester écrits et rejouables."}}, {"@type": "Question", "name": "Que faire si la référence citée est introuvable ?", "acceptedAnswer": {"@type": "Answer", "text": "La traiter comme non vérifiée, retirer l'affirmation et chercher une source par une requête écrite. Ne pas « réparer » la référence de mémoire."}}, {"@type": "Question", "name": "Peut-on citer une étude dont on n'a lu que le résumé ?", "acceptedAnswer": {"@type": "Answer", "text": "En le signalant, pour orienter un travail. Pas pour fonder seule une décision sur une dose ou une population."}}], "@id": "https://evidaxo.com/blog/pubmed-ia-reponses-scientifiques-verifiables/#questions-frequentes"}]}</script>
+  <meta name="pe-showcase" content="1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PubMed et IA : vérifier les références et les résultats · Evidaxo</title>
+  <meta name="description" content="Une référence PubMed existe, mais soutient-elle la réponse de l’IA ? Rejouez la requête et comparez la population, la dose et le résultat au texte source.">
+  <meta name="theme-color" content="#f7f5fb">
+  <link rel="icon" href="/assets/favicon.svg">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/type.css">
+<link rel="stylesheet" href="/assets/essai/style.css">
+  <link rel="stylesheet" href="/assets/produit/commun.css">
+  <link rel="stylesheet" href="/assets/produit/scenes.css">
+  <link rel="stylesheet" href="/assets/produit/pages.css">
+  <script type="module" src="/assets/produit/pages.js"></script>
+<link rel="stylesheet" href="/assets/consent/silktide-consent-manager.css"><link rel="stylesheet" href="/assets/consent/evidaxo.css"><script defer src="/assets/consent/silktide-consent-manager.js"></script><script defer data-ga="G-B7XPEJWT6K" data-clarity="zzbpxxjjar" src="/assets/consent/evidaxo.js"></script></head>
+<body id="top" class="discovery" data-group="blog" data-entry="pubmed-ia-reponses-scientifiques-verifiables">
+<a class="skip" href="#principal">Aller au contenu</a>
+<main>
+<div class="frame opening short">
+<header class="product-header">
+ <a class="brand" href="/" aria-label="Evidaxo, accueil"><img src="/assets/favicon.svg" width="32" height="32" alt="">Evi<span>daxo</span></a>
+ <nav id="links" aria-label="Navigation principale">
+
+  <div class="nav-section">
+   <a href="/secteurs/">Secteurs</a>
+   <button type="button" class="disclosure" hidden aria-label="Sous-menu Secteurs" aria-controls="nav-secteurs" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+   <div id="nav-secteurs" class="flyout" hidden>
+    <a href="/secteurs/micronutrition/"><img src="/assets/produit/pictos/nutrition.svg" alt="" width="32" height="32">Micronutrition</a><a href="/secteurs/pharmaceutique/"><img src="/assets/produit/pictos/pharma.svg" alt="" width="32" height="32">Pharmaceutique</a><a href="/secteurs/dermocosmetique/"><img src="/assets/produit/pictos/dermo.svg" alt="" width="32" height="32">Dermocosmétique</a><a href="/secteurs/ingredients/"><img src="/assets/produit/pictos/ingredients.svg" alt="" width="32" height="32">Fabricants d’ingrédients</a><a href="/secteurs/recherche-scientifique/"><img src="/assets/produit/pictos/innovation.svg" alt="" width="32" height="32">Recherche scientifique</a>
+    <a class="nav-all" href="/secteurs/">Tous les secteurs <span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+
+  <div class="nav-section">
+   <a href="/modules/">Fonctionnalités</a>
+   <button type="button" class="disclosure" hidden aria-label="Sous-menu Fonctionnalités" aria-controls="nav-modules" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+   <div id="nav-modules" class="flyout" hidden>
+    <a href="/modules/veille-scientifique/"><img src="/assets/produit/pictos/veille.svg" alt="" width="32" height="32">Veille scientifique</a><a href="/modules/copilote/"><img src="/assets/produit/pictos/copilote.svg" alt="" width="32" height="32">Copilote</a><a href="/modules/revue-scientifique/"><img src="/assets/produit/pictos/revue.svg" alt="" width="32" height="32">Revue scientifique</a><a href="/modules/academie/"><img src="/assets/produit/pictos/academie.svg" alt="" width="32" height="32">Académie</a><a href="/modules/radar-et-impacts/"><img src="/assets/produit/pictos/radar.svg" alt="" width="32" height="32">Radar et impacts</a><a href="/modules/gouvernance/"><img src="/assets/produit/pictos/gouvernance.svg" alt="" width="32" height="32">Gouvernance</a><a href="/modules/bibliotheque/"><img src="/assets/produit/pictos/bibliotheque.svg" alt="" width="32" height="32">Bibliothèque</a><a href="/modules/veille-innovation/"><img src="/assets/produit/pictos/innovation.svg" alt="" width="32" height="32">Veille innovation</a>
+    <a class="nav-all" href="/modules/">Toutes les fonctionnalités <span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+
+  <a href="/#tarifs">Tarifs</a>
+  <a href="/blog/" aria-current="true">Blog</a>
+
+ </nav>
+ <a href="mailto:contact@evidaxo.com?subject=Evidaxo%20%E2%80%94%20d%C3%A9mo%20de%2020%20minutes" class="login" data-event="booking_click">Demander une démo <span data-glyph="arrow-up-right" aria-hidden="true">↗</span></a>
+ <button type="button" aria-controls="links" aria-expanded="false" aria-label="Menu" class="menu"><span data-glyph="menu">☰</span></button>
+</header>
+
+<div class="opening-in" id="principal">
+<div class="crumb"><a href="/">Accueil</a> / <a href="/blog/">Blog</a><span> / PubMed et IA : vérifier les références et les résultats</span></div>
+
+<div class="post-head">
+ <div>
+  <small class="proof-label">Méthode scientifique · 11 min de lecture</small>
+  <h1>PubMed et IA : comment vérifier une réponse scientifique, phrase par phrase ?</h1>
+  <p class="post-lead">Une référence PubMed existe, mais soutient-elle la réponse de l’IA ? Rejouez la requête et comparez la population, la dose et le résultat au texte source.</p>
+
+  <p class="byline">Par Équipe Evidaxo · Relu par Équipe Evidaxo<br>Rédaction assistée par IA · Publié le <time datetime="2026-12-27">27 décembre 2026</time></p>
+
+ </div>
+ <figure class="cover"><img src="/blog/pubmed-ia-reponses-scientifiques-verifiables/hero.webp" alt="Ordinateur portable, revues scientifiques fermées et loupe sur un bureau de laboratoire (illustration générée par IA)" width="1024" height="576" fetchpriority="high"><figcaption>Illustration générée par IA</figcaption></figure>
+</div>
+
+</div>
+</div>
+
+<article aria-label="PubMed et IA : comment vérifier une réponse scientifique, phrase par phrase ?">
+
+<div class="plate post">
+<div style="overflow-wrap:anywhere"><p>Pour vérifier une réponse d’IA avec PubMed, choisissez une affirmation et retrouvez sa notice par PMID ou DOI. Ouvrez la publication et repérez le résultat cité. Comparez la population, l’intervention, le comparateur et le critère mesuré avec ceux de la réponse. Conservez la requête et le passage qui justifie votre correction.</p>
+
+<blockquote>
+<p><strong>Les points essentiels</strong></p>
+<ul>
+<li>PubMed contient des notices et des résumés. La National Library of Medicine (NLM) précise que les résultats n'incluent pas le texte intégral des articles.</li>
+<li>Une référence générée par un modèle de langage peut être inventée ou fausse : ouvrez chaque PMID.</li>
+<li>Conservez la requête, les filtres, la date et le nombre de résultats.</li>
+<li>Un résumé ne suffit pas pour valider une dose, une population ou un résultat secondaire.</li>
+<li>Contrôlez les rétractations et les corrections avant toute diffusion.</li>
+</ul>
+</blockquote>
+<h2 id="sommaire">Sommaire</h2>
+<ol>
+<li><a href="#que-permet-de-verifier-une-notice-pubmed">Que permet de vérifier une notice PubMed ?</a></li>
+<li><a href="#recherche-classique-et-recherche-assistee-par-ia">Recherche classique et recherche assistée par IA</a></li>
+<li><a href="#ecrire-une-requete-reproductible">Écrire une requête reproductible</a></li>
+<li><a href="#filtres-gains-et-pertes">Filtres : gains et pertes</a></li>
+<li><a href="#citations-pmid-et-doi">Citations, PMID et DOI</a></li>
+<li><a href="#hallucinations-et-generalisations">Hallucinations et généralisations</a></li>
+<li><a href="#resume-et-texte-integral">Résumé et texte intégral</a></li>
+<li><a href="#valider-une-reponse-en-sept-controles">Valider une réponse en sept contrôles</a></li>
+<li><a href="#creatine-et-memoire-verifier-la-portee-dune-meta-analyse">Créatine et mémoire : vérifier la portée d’une méta-analyse</a></li>
+<li><a href="#limites-et-incertitudes">Limites et incertitudes</a></li>
+<li><a href="#comment-le-copilote-evidaxo-cite-t-il-ses-sources">Comment le copilote Evidaxo cite-t-il ses sources ?</a></li>
+<li><a href="#questions-frequentes">Questions fréquentes</a></li>
+<li><a href="#faire-verifier-trois-resultats-par-un-second-lecteur">Faire vérifier trois résultats par un second lecteur</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+<h2 id="que-permet-de-verifier-une-notice-pubmed">Que permet de vérifier une notice PubMed ?</h2>
+<p>Selon l’<a href="https://pubmed.ncbi.nlm.nih.gov/help/">aide de la National Library of Medicine</a>, PubMed contient des citations et des résumés de la littérature biomédicale et donne accès à MEDLINE, à PubMed Central (PMC) et à NCBI Bookshelf. PMC, lui, est une archive en texte intégral.</p>
+<p>Deux conséquences. Une notice peut n'avoir aucun résumé : la NLM signale que la plupart des articles publiés avant 1975 n'en comportent pas. Et la présence d'un article ne vaut pas jugement de qualité. Dans son <a href="https://pubmed.ncbi.nlm.nih.gov/disclaimer/">avertissement</a>, la NLM indique ne pas évaluer la qualité des articles un par un. Elle s'en remet au processus de publication scientifique, avec ses corrections et rétractations.</p>
+<h2 id="recherche-classique-et-recherche-assistee-par-ia">Recherche classique et recherche assistée par IA</h2>
+<p><img style="max-width:100%;height:auto" src="infographic-01.webp" alt="Comparaison entre une requête écrite dans PubMed et une question posée à un assistant d&#x27;IA : entrée, sortie, reproductibilité, risques et contrôle" width="1200" height="900" loading="lazy"></p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Critère</th>
+<th scope="col" role="columnheader">Requête écrite dans PubMed</th>
+<th scope="col" role="columnheader">Question posée à un assistant d'IA</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Critère</span>Entrée</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Requête écrite dans PubMed</span>Termes, champs, opérateurs, filtres</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Question posée à un assistant d&#x27;IA</span>Phrase en langage courant</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Critère</span>Sortie</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Requête écrite dans PubMed</span>Liste de notices</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Question posée à un assistant d&#x27;IA</span>Texte rédigé, avec ou sans références</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Critère</span>Ce qui est rejouable</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Requête écrite dans PubMed</span>Requête et filtres</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Question posée à un assistant d&#x27;IA</span>Souvent peu : la formulation, la version du modèle et le corpus peuvent changer</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Critère</span>Erreur typique</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Requête écrite dans PubMed</span>Termes trop étroits, filtre trop sévère</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Question posée à un assistant d&#x27;IA</span>Référence inventée, conclusion élargie</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Critère</span>Contrôle</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Requête écrite dans PubMed</span>Lire les notices</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Question posée à un assistant d&#x27;IA</span>Lire les notices, et vérifier chaque phrase</td>
+</tr>
+</tbody>
+</table></div>
+<p>Trois approches sont possibles.</p>
+<ol>
+<li><strong>Requête manuelle seule.</strong> Traçable, mais lente sur un sujet large et dépendante de la maîtrise de la syntaxe.</li>
+<li><strong>Question à un assistant généraliste.</strong> Rapide pour s'orienter. Elle ne convient pas comme preuve : la couverture et l'origine des phrases ne sont pas garanties.</li>
+<li><strong>Requête écrite, puis assistance bornée aux notices retrouvées (recommandée).</strong> La recherche reste rejouable, l'IA travaille sur un corpus que vous avez défini, et le contrôle porte sur une liste finie. C'est la recommandation de cet article, pas une règle officielle.</li>
+</ol>
+<h2 id="ecrire-une-requete-reproductible">Écrire une requête reproductible</h2>
+<p>PubMed applique un <code>AND</code> entre les concepts et attend les opérateurs <code>AND</code>, <code>OR</code>, <code>NOT</code> en majuscules. Les parenthèses groupent les synonymes. Les étiquettes de champ précisent où chercher : <code>[tiab]</code> pour le titre et le résumé, <code>[pt]</code> pour le type de publication, <code>[pmid]</code>, <code>[aid]</code> pour un identifiant d'article tel que le DOI.</p>
+<p>Sans étiquette, PubMed applique une correspondance automatique des termes (ATM) qui ajoute des synonymes et des descripteurs MeSH. Des guillemets ou un astérisque la désactivent. La page « Search Details » de la recherche avancée montre la requête réellement exécutée : relisez-la.</p>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code class="language-text">PubMed, exécutée le 23/12/2026
+(creatine[tiab]) AND (cognition[tiab] OR memory[tiab])
+→ 586 résultats
+
+... AND randomized controlled trial[pt]
+→ 35 résultats
+
+... AND systematic[sb]
+→ 20 résultats
+</code></pre>
+<p>Ces nombres sont un instantané. Ils changent avec les ajouts à la base.</p>
+<p>Pour automatiser le même relevé, l'API E-utilities du NCBI renvoie le total et les PMID :</p>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code class="language-bash">curl -G &quot;https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi&quot; \
+  --data-urlencode &quot;db=pubmed&quot; \
+  --data-urlencode &quot;retmode=json&quot; \
+  --data-urlencode &quot;term=(creatine[tiab]) AND (cognition[tiab] OR memory[tiab])&quot;
+</code></pre>
+<h2 id="filtres-gains-et-pertes">Filtres : gains et pertes</h2>
+<p>Les filtres réduisent le bruit et peuvent écarter des articles pertinents.</p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Filtre</th>
+<th scope="col" role="columnheader">Ce que dit l'aide PubMed</th>
+<th scope="col" role="columnheader">Précaution</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Filtre</span>Type d'article</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ce que dit l&#x27;aide PubMed</span>S'appuie surtout sur le type de publication, qui peut manquer tant que l'indexation MEDLINE n'est pas terminée</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Précaution</span>Refaire la recherche sans filtre sur les derniers mois</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Filtre</span>Systematic Review</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ce que dit l&#x27;aide PubMed</span>Combine une stratégie de recherche et le type de publication</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Précaution</span><code>systematic review[pt]</code> seul est plus restrictif</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Filtre</span>Âge, espèce, sexe</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ce que dit l&#x27;aide PubMed</span>Reposent en partie sur des descripteurs MeSH attribués à l'indexation</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Précaution</span>Les articles non indexés peuvent disparaître</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Filtre</span>Free full text</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ce que dit l&#x27;aide PubMed</span>Ne garde que les textes accessibles gratuitement</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Précaution</span>À éviter pour une revue : il trie selon l'accès, pas selon la preuve</td>
+</tr>
+</tbody>
+</table></div>
+<p>Pour exclure les prépublications, l'aide propose <code>NOT preprint[pt]</code>. Décidez-le avant la recherche et écrivez-le.</p>
+<h2 id="citations-pmid-et-doi">Citations, PMID et DOI</h2>
+<p>Le PMID identifie une notice PubMed. Le DOI identifie le document chez l'éditeur. Les deux permettent de retrouver une référence sans ambiguïté, à condition de les ouvrir.</p>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code class="language-text">39070254[pmid]
+&quot;10.3389/fnut.2024.1424972&quot;[aid]
+39070254[pmid] AND haserratumin
+39070254[pmid] AND hascommentin
+</code></pre>
+<p>Les deux dernières lignes cherchent un erratum et un commentaire liés. Le 23/12/2026, chacune renvoie la notice. La méta-analyse sur la créatine et la cognition a un corrigendum (2025). Il reformule des passages sur les scores d'attention et de vitesse de traitement ; les auteurs déclarent que leurs conclusions ne changent pas. Elle a aussi un commentaire de 2026 (PMID 42039906) qui signale un double comptage : des tests corrélés des mêmes participants sont traités comme indépendants. Un contrôle limité aux errata aurait manqué ce point.</p>
+<p>Pour les rétractations, la NLM lie les notices aux avis et attribue le type « Retracted Publication » à l'article rétracté. Crossref expose de son côté les mises à jour d'un DOI, avec la base Retraction Watch.</p>
+<p><img style="max-width:100%;height:auto" src="infographic-02.webp" alt="Chaîne de traçabilité en sept étapes : question, requête datée, notices, statut, lecture, affirmation, décision" width="1200" height="900" loading="lazy"></p>
+<h2 id="hallucinations-et-generalisations">Hallucinations et généralisations</h2>
+<p>Des travaux publiés ont mesuré des références inventées. Chacun porte sur des modèles et des tâches précis : ne transposez pas leurs taux à l'outil que vous utilisez.</p>
+<ul>
+<li>Walters et Wilder (Scientific Reports, 2023) : dans des revues courtes générées sur 42 sujets, 55 % des citations de GPT-3.5 et 18 % de celles de GPT-4 étaient fabriquées.</li>
+<li>Chelli et coll. (JMIR, 2024) : en tentant de reproduire les références de revues systématiques sur la coiffe des rotateurs, les taux d'hallucination rapportés étaient de 39,6 % (GPT-3.5), 28,6 % (GPT-4) et 91,4 % (Bard).</li>
+</ul>
+<p>Une référence réelle ne suffit pas. Peters et Chin-Yee (Royal Society Open Science, 2025) ont comparé 4 900 résumés produits par dix modèles aux textes d'origine. Plusieurs modèles élargissaient la portée des conclusions, y compris quand la consigne demandait de la précision. Vérifiez donc la phrase, pas seulement le lien.</p>
+<h2 id="resume-et-texte-integral">Résumé et texte intégral</h2>
+<p>Le résumé condense. La posologie exacte, les critères d'exclusion, les analyses en sous-groupes, les événements indésirables et le financement se lisent dans le texte intégral.</p>
+<p>Pour l'obtenir, l'aide PubMed cite plusieurs voies : les liens « Full Text Links » de la notice (gratuits ou payants selon l'éditeur), PubMed Central, et la bibliothèque de votre établissement. Un accès gratuit n'autorise pas toute réutilisation. PMC rappelle qu'en l'absence de mention contraire, la protection du droit d'auteur s'applique. Il interdit aussi le téléchargement systématique par des procédés automatisés autres que ses services prévus à cet effet. Ne chargez donc pas des articles dans un outil externe sans avoir vérifié la licence et l'accord interne.</p>
+<p>Si le texte intégral n'est pas disponible, écrivez « résumé seul » à côté de l'affirmation.</p>
+<h2 id="valider-une-reponse-en-sept-controles">Valider une réponse en sept contrôles</h2>
+<ol>
+<li><strong>Existence.</strong> Ouvrir chaque PMID ou DOI.</li>
+<li><strong>Concordance.</strong> Comparer titre, auteurs, revue et année.</li>
+<li><strong>Statut.</strong> Chercher rétractation, expression de préoccupation, erratum et commentaires publiés.</li>
+<li><strong>Fidélité.</strong> Retrouver dans la source la phrase qui soutient chaque affirmation.</li>
+<li><strong>Portée.</strong> Vérifier population, forme de la substance, dose, durée et comparateur.</li>
+<li><strong>Complétude.</strong> Rejouer la requête et chercher les résultats contraires ou nuls.</li>
+<li><strong>Signature.</strong> Noter qui a vérifié, quand, et ce qui reste non vérifié.</li>
+</ol>
+<p>Un gabarit de trace suffit :</p>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code class="language-yaml">question: &quot;Creatine and memory in healthy adults?&quot;
+database: PubMed
+query: &quot;(creatine[tiab]) AND (cognition[tiab] OR memory[tiab])&quot;
+filters: []
+run_date: 2026-12-23
+records: 586
+ai_tool: {name: &quot;&lt;tool&gt;&quot;, version: &quot;&lt;version&gt;&quot;, task: &quot;screening support&quot;}
+claims:
+  - text: &quot;&lt;claim&gt;&quot;
+    pmid: &quot;&lt;pmid&gt;&quot;
+    read: abstract_only   # abstract_only | full_text
+    status_checked: 2026-12-23   # retraction, concern, erratum, comments
+    verified_by: &quot;&lt;role&gt;&quot;
+</code></pre>
+<h2 id="creatine-et-memoire-verifier-la-portee-dune-meta-analyse">Créatine et mémoire : vérifier la portée d’une méta-analyse</h2>
+<p>La réponse de l’assistant est fictive. La méta-analyse citée est réelle.</p>
+<p>Réponse reçue : « La créatine améliore la mémoire (PMID 39070254). »</p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Contrôle</th>
+<th scope="col" role="columnheader">Constat</th>
+<th scope="col" role="columnheader">Correction</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Contrôle</span>Existence</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Constat</span>La notice existe</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Correction</span>Aucune</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Contrôle</span>Statut</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Constat</span>Un corrigendum (PMID 40034739) et un commentaire critique (PMID 42039906) sont liés</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Correction</span>Lire les deux</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Contrôle</span>Portée</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Constat</span>Le résumé porte sur des adultes sains et malades, avec la créatine monohydrate</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Correction</span>Préciser la population et la forme</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Contrôle</span>Force</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Constat</span>Le résumé annonce une certitude modérée pour la mémoire, mais l'EFSA estime qu'aucune conclusion pour étayer l'allégation ne peut être tirée de cette méta-analyse (double comptage)</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Correction</span>Ne reprendre ni son effet ni sa certitude</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Contrôle</span>Autorité</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Constat</span>L'EFSA a conclu en 2024 qu'une relation de cause à effet n'était pas établie entre la créatine et l'amélioration d'une fonction cognitive</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Correction</span>Ne pas en tirer d'allégation</td>
+</tr>
+</tbody>
+</table></div>
+<p>Formulation défendable en interne : « Une méta-analyse de 2024 (PMID 39070254) annonce un effet sur la mémoire, mais l'EFSA estime qu'on ne peut en tirer aucune conclusion pour étayer l'allégation (double comptage). L'EFSA juge la relation de cause à effet non établie. »</p>
+<h2 id="limites-et-incertitudes">Limites et incertitudes</h2>
+<ul>
+<li>Cet article ne compare pas les outils d'IA et ne mesure pas leurs performances.</li>
+<li>Les études citées sur les hallucinations portent sur des versions anciennes de modèles.</li>
+<li>PubMed ne couvre pas toute la littérature : selon la question, d'autres bases et les registres d'essais sont nécessaires.</li>
+<li>Pour l'exemple, le corrigendum, le commentaire et les passages pertinents de l'avis ont été lus ; les essais inclus dans la méta-analyse n'ont pas été réanalysés.</li>
+<li>Aucune information ne remplace l'analyse d'un produit par les fonctions scientifiques et réglementaires.</li>
+</ul>
+<h2 id="comment-le-copilote-evidaxo-cite-t-il-ses-sources">Comment le copilote Evidaxo cite-t-il ses sources ?</h2>
+<p>Dans les essais sur données fictives, le copilote d’Evidaxo assemble des extraits du corpus autorisé avec leurs citations. Il s’abstient si la question ne nomme aucune substance. L’équipe peut relier les notices PubMed aux produits et consigner sa décision.</p>
+<p>Il ne lit pas le texte intégral à votre place et ne juge pas la qualité d'une étude. Le classement qu'il propose est un repère à vérifier.</p>
+<p>Pour refaire le contrôle après une correction de l’article, utilisez la méthode pour <a href="https://evidaxo.com/blog/erratum-retrouver-fiches-concernees/">retrouver les fiches touchées par un erratum</a>.</p>
+<h2 id="questions-frequentes">Questions fréquentes</h2>
+<h3 id="que-faire-si-le-pmid-est-exact-mais-que-la-conclusion-de-lia-est-trop-large">Que faire si le PMID est exact mais que la conclusion de l’IA est trop large ?</h3>
+<p>Conservez la référence et réduisez la phrase à ce que l’étude mesure. Par exemple, si un essai porte sur un mélange, attribuez le résultat au mélange étudié. Signalez séparément que l’effet d’un ingrédient isolé reste à établir.</p>
+<h3 id="un-pmid-garantit-il-que-letude-est-fiable">Un PMID garantit-il que l'étude est fiable ?</h3>
+<p>Le PMID identifie une notice PubMed. Pour apprécier la fiabilité d’un résultat, examinez le protocole, les limites de l’étude et les éventuelles corrections signalées sur la notice.</p>
+<h3 id="lia-peut-elle-remplacer-la-requete-pubmed">L'IA peut-elle remplacer la requête PubMed ?</h3>
+<p>Elle peut proposer des synonymes et des termes. La requête finale, les filtres et la date doivent rester écrits et rejouables.</p>
+<h3 id="que-faire-si-la-reference-citee-est-introuvable">Que faire si la référence citée est introuvable ?</h3>
+<p>La traiter comme non vérifiée, retirer l'affirmation et chercher une source par une requête écrite. Ne pas « réparer » la référence de mémoire.</p>
+<h3 id="peut-on-citer-une-etude-dont-on-na-lu-que-le-resume">Peut-on citer une étude dont on n'a lu que le résumé ?</h3>
+<p>En le signalant, pour orienter un travail. Pas pour fonder seule une décision sur une dose ou une population.</p>
+<h2 id="faire-verifier-trois-resultats-par-un-second-lecteur">Faire vérifier trois résultats par un second lecteur</h2>
+<p><strong>Prochaine action.</strong> Choisissez trois phrases d’une synthèse et demandez à un collègue de retrouver chaque résultat à partir de la requête et du PMID. Notez les écarts dans le gabarit proposé.</p>
+<p><strong>Guides associés</strong></p>
+<ul>
+<li><a href="/blog/exploiter-500-etudes-scientifiques-sans-perdre-information/">exploiter un grand nombre d'études</a></li>
+<li><a href="/blog/ia-veille-scientifique-7-erreurs-decision-rd/">les sept erreurs d'une veille par IA</a></li>
+</ul>
+<p>Révision éditoriale du <time datetime="2026-12-27">27.12.2026</time>.</p>
+<h2 id="sources">Sources</h2>
+<p>Consultées le 23 décembre 2026.</p>
+<ol>
+<li>National Library of Medicine, <a href="https://pubmed.ncbi.nlm.nih.gov/help/">PubMed User Guide</a>.</li>
+<li>National Library of Medicine, <a href="https://www.nlm.nih.gov/bsd/policy/errata.html">Errata, Retractions, and Other Linked Citations in PubMed</a>.</li>
+<li>PMC, <a href="https://pmc.ncbi.nlm.nih.gov/about/copyright/">Copyright Notice</a>.</li>
+<li>Walters WH, Wilder EI. Sci Rep. 2023;13:14045. PMID 37679503. <a href="https://doi.org/10.1038/s41598-023-41032-5">DOI</a></li>
+<li>Chelli M et al. J Med Internet Res. 2024;26:e53164. PMID 38776130. <a href="https://doi.org/10.2196/53164">DOI</a></li>
+<li>Peters U, Chin-Yee B. R Soc Open Sci. 2025;12:241776. PMID 40309181. <a href="https://doi.org/10.1098/rsos.241776">DOI</a></li>
+<li>Xu C et al. Front Nutr. 2024;11:1424972. PMID 39070254. <a href="https://doi.org/10.3389/fnut.2024.1424972">DOI</a>. Corrigendum : PMID 40034739.</li>
+<li>EFSA NDA Panel, avis sur la créatine et la fonction cognitive, 2024. PMID 39564533. <a href="https://doi.org/10.2903/j.efsa.2024.9100">DOI</a></li>
+<li>Crossref, <a href="https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/">Retraction Watch</a>.</li>
+<li>Citherlet T. Front Nutr. 2026;13:1716285. PMID 42039906. <a href="https://doi.org/10.3389/fnut.2026.1716285">DOI</a></li>
+<li>National Library of Medicine, <a href="https://pubmed.ncbi.nlm.nih.gov/disclaimer/">PubMed Disclaimer</a>.</li>
+</ol>
+<p><em>Dernière vérification : 23 décembre 2026.</em></p></div>
+
+<nav class="guide-return" aria-label="Après ce guide"><a href="/blog/">Tous les guides</a><a href="#top">Haut de page ↑</a></nav>
+</div>
+</article>
+
+
+
+
+<section class="plate on-teal next">
+
+ <h2>Découvrez un exemple <em>de veille</em></h2>
+ <div><p>Créatine · Publication réelle, dossier fictif. Sans inscription.</p>
+
+ <a class="action" href="/espace/?demo=nutrition&amp;visite=1">Lancer la démo <i aria-hidden="true">↑</i></a></div>
+</section>
+</main>
+<footer class="site-footer" data-mega>
+ <div class="mega-top" id="contact">
+  <div class="mega-cta"><h2 id="contact-title">Parlons de <em>votre prochaine revue</em></h2>
+   <p>Vingt minutes pour tester Evidaxo sur une question de votre équipe, à partir de sources publiques.</p>
+   <div class="actions"><a class="action" href="mailto:contact@evidaxo.com?subject=Evidaxo%20%E2%80%94%20d%C3%A9mo%20de%2020%20minutes" data-event="booking_click">Demander une démo de 20 min <b aria-hidden="true">→</b></a><a class="plain" href="/assets/essai/parcours.html">Voir toutes les démos</a></div>
+  </div>
+  <nav class="mega-links" aria-label="Plan du site">
+   <div><a class="mega-title" href="/modules/">Plateforme</a><a href="/modules/veille-scientifique/">Veille scientifique</a><a href="/modules/copilote/">Copilote</a><a href="/modules/revue-scientifique/">Revue scientifique</a><a href="/modules/academie/">Académie</a><a href="/modules/radar-et-impacts/">Radar et impacts</a><a href="/modules/gouvernance/">Gouvernance</a><a href="/modules/bibliotheque/">Bibliothèque</a><a href="/modules/veille-innovation/">Veille innovation</a><a href="/dashboard.html?visite=1#plateforme">Tableau de bord</a><a href="/#tarifs">Tarifs</a></div>
+   <div><a class="mega-title" href="/secteurs/">Solutions</a><a href="/secteurs/micronutrition/">Micronutrition</a><a href="/secteurs/pharmaceutique/">Pharmaceutique</a><a href="/secteurs/dermocosmetique/">Dermocosmétique</a><a href="/secteurs/ingredients/">Fabricants d’ingrédients</a><a href="/secteurs/recherche-scientifique/">Recherche scientifique</a><a href="/besoins/">Cas d’usage</a></div>
+   <div><strong class="mega-title">Ressources</strong><a href="/roi/">Simulateur ROI</a><a href="/assets/essai/pilote.html">Évaluer un pilote</a><a href="/blog/">Blog</a><a href="/sources/">Sources scientifiques</a><a href="/#faq">Questions fréquentes</a></div>
+   <div><strong class="mega-title">Entreprise</strong><a href="/">Evidaxo</a><a href="/contact/">Contact</a><a href="https://www.linkedin.com/company/evidaxo/" rel="noopener noreferrer">LinkedIn</a><a href="/conditions-utilisation/">Conditions d’utilisation</a></div>
+   <div><strong class="mega-title">Confiance et sécurité</strong><a href="/ia/">IA et contrôle humain</a><a href="/securite/">Sécurité</a><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Données personnelles</a><a href="/cookies/">Cookies et traceurs</a><button type="button" data-cookie-settings hidden>Gérer mes cookies</button></div>
+  </nav>
+ </div>
+ <div class="mega-contact"><a class="access-score" href="/accessibilite/#mesure">Accessibilité de l’accueil <span>Lighthouse · 100/100</span></a><a href="#top">Haut de page ↑</a></div>
+ <span class="wordmark" aria-hidden="true">Evidaxo</span>
+</footer>
+<script type="module" src="/assets/produit/mesure.js"></script>
+
+</body></html>

@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <link rel="canonical" href="https://evidaxo.com/blog/structurer-base-connaissances-scientifiques-laboratoire/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Evidaxo">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Base de connaissances scientifiques : versions et sources · Evidaxo">
+  <meta property="og:description" content="Quelle version citer et qui peut la lire ? Organisez les fiches, les droits et les mises à jour avant de connecter un moteur de recherche ou une IA.">
+  <meta property="og:url" content="https://evidaxo.com/blog/structurer-base-connaissances-scientifiques-laboratoire/">
+  <meta property="og:image" content="https://evidaxo.com/blog/structurer-base-connaissances-scientifiques-laboratoire/linkedin.webp">
+  <meta property="og:image:alt" content="Classeurs sans étiquette, documents et ordinateur portable sur une table de laboratoire (illustration générée par IA)">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://evidaxo.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://evidaxo.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Base de connaissances scientifiques : versions et sources", "item": "https://evidaxo.com/blog/structurer-base-connaissances-scientifiques-laboratoire/"}]}, {"@type": "Article", "headline": "Comment structurer une base de connaissances scientifiques en laboratoire ?", "description": "Quelle version citer et qui peut la lire ? Organisez les fiches, les droits et les mises à jour avant de connecter un moteur de recherche ou une IA.", "mainEntityOfPage": "https://evidaxo.com/blog/structurer-base-connaissances-scientifiques-laboratoire/", "publisher": {"@type": "Organization", "name": "Evidaxo"}, "image": "https://evidaxo.com/blog/structurer-base-connaissances-scientifiques-laboratoire/hero.webp", "inLanguage": "fr", "articleSection": "Organisation de la connaissance", "author": {"@type": "Organization", "name": "Équipe Evidaxo", "url": "https://evidaxo.com/"}, "datePublished": "2026-12-27", "citation": ["https://doi.org/10.1038/sdata.2016.18", "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/", "https://www.w3.org/TR/prov-overview/", "https://arxiv.org/abs/2005.11401", "https://doi.org/10.1111/jels.12413", "https://genai.owasp.org/llm-top-10/", "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/"], "dateModified": "2026-12-27"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Comment conserver une ancienne version sans qu’une IA la cite comme actuelle ?", "acceptedAnswer": {"@type": "Answer", "text": "Marquez la version remplacée, datez son retrait et reliez-la à la version en vigueur. Limitez les réponses courantes aux documents actifs et accessibles au lecteur. Testez une recherche historique séparée pour retrouver la preuve utilisée lors de la décision initiale."}}, {"@type": "Question", "name": "Faut-il une base vectorielle pour démarrer ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Sur un périmètre étroit, une recherche lexicale avec synonymes contrôlés permet déjà de tester vos règles. Ajoutez les vecteurs quand des questions correctes restent sans résultat."}}, {"@type": "Question", "name": "Un RAG supprime-t-il les hallucinations ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Il fournit des passages au modèle, qui peut encore les déformer. Affichez les passages, permettez l'abstention et contrôlez un échantillon de réponses."}}, {"@type": "Question", "name": "Qui doit être propriétaire de la base ?", "acceptedAnswer": {"@type": "Answer", "text": "La direction scientifique pour le contenu, la DSI pour les accès, l'hébergement et la sauvegarde. Sans propriétaire scientifique nommé, les statuts cessent d'être tenus."}}, {"@type": "Question", "name": "Que faire d'une étude rétractée ?", "acceptedAnswer": {"@type": "Answer", "text": "La marquer, la retirer de la recherche courante, lister les documents et formations qui la citent, puis faire décider pour chacun. Ne la supprimez pas : la trace sert à l'audit."}}], "@id": "https://evidaxo.com/blog/structurer-base-connaissances-scientifiques-laboratoire/#questions-frequentes"}]}</script>
+  <meta name="pe-showcase" content="1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Base de connaissances scientifiques : versions et sources · Evidaxo</title>
+  <meta name="description" content="Quelle version citer et qui peut la lire ? Organisez les fiches, les droits et les mises à jour avant de connecter un moteur de recherche ou une IA.">
+  <meta name="theme-color" content="#f7f5fb">
+  <link rel="icon" href="/assets/favicon.svg">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/type.css">
+<link rel="stylesheet" href="/assets/essai/style.css">
+  <link rel="stylesheet" href="/assets/produit/commun.css">
+  <link rel="stylesheet" href="/assets/produit/scenes.css">
+  <link rel="stylesheet" href="/assets/produit/pages.css">
+  <script type="module" src="/assets/produit/pages.js"></script>
+<link rel="stylesheet" href="/assets/consent/silktide-consent-manager.css"><link rel="stylesheet" href="/assets/consent/evidaxo.css"><script defer src="/assets/consent/silktide-consent-manager.js"></script><script defer data-ga="G-B7XPEJWT6K" data-clarity="zzbpxxjjar" src="/assets/consent/evidaxo.js"></script></head>
+<body id="top" class="discovery" data-group="blog" data-entry="structurer-base-connaissances-scientifiques-laboratoire">
+<a class="skip" href="#principal">Aller au contenu</a>
+<main>
+<div class="frame opening short">
+<header class="product-header">
+ <a class="brand" href="/" aria-label="Evidaxo, accueil"><img src="/assets/favicon.svg" width="32" height="32" alt="">Evi<span>daxo</span></a>
+ <nav id="links" aria-label="Navigation principale">
+
+  <div class="nav-section">
+   <a href="/secteurs/">Secteurs</a>
+   <button type="button" class="disclosure" hidden aria-label="Sous-menu Secteurs" aria-controls="nav-secteurs" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+   <div id="nav-secteurs" class="flyout" hidden>
+    <a href="/secteurs/micronutrition/"><img src="/assets/produit/pictos/nutrition.svg" alt="" width="32" height="32">Micronutrition</a><a href="/secteurs/pharmaceutique/"><img src="/assets/produit/pictos/pharma.svg" alt="" width="32" height="32">Pharmaceutique</a><a href="/secteurs/dermocosmetique/"><img src="/assets/produit/pictos/dermo.svg" alt="" width="32" height="32">Dermocosmétique</a><a href="/secteurs/ingredients/"><img src="/assets/produit/pictos/ingredients.svg" alt="" width="32" height="32">Fabricants d’ingrédients</a><a href="/secteurs/recherche-scientifique/"><img src="/assets/produit/pictos/innovation.svg" alt="" width="32" height="32">Recherche scientifique</a>
+    <a class="nav-all" href="/secteurs/">Tous les secteurs <span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+
+  <div class="nav-section">
+   <a href="/modules/">Fonctionnalités</a>
+   <button type="button" class="disclosure" hidden aria-label="Sous-menu Fonctionnalités" aria-controls="nav-modules" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+   <div id="nav-modules" class="flyout" hidden>
+    <a href="/modules/veille-scientifique/"><img src="/assets/produit/pictos/veille.svg" alt="" width="32" height="32">Veille scientifique</a><a href="/modules/copilote/"><img src="/assets/produit/pictos/copilote.svg" alt="" width="32" height="32">Copilote</a><a href="/modules/revue-scientifique/"><img src="/assets/produit/pictos/revue.svg" alt="" width="32" height="32">Revue scientifique</a><a href="/modules/academie/"><img src="/assets/produit/pictos/academie.svg" alt="" width="32" height="32">Académie</a><a href="/modules/radar-et-impacts/"><img src="/assets/produit/pictos/radar.svg" alt="" width="32" height="32">Radar et impacts</a><a href="/modules/gouvernance/"><img src="/assets/produit/pictos/gouvernance.svg" alt="" width="32" height="32">Gouvernance</a><a href="/modules/bibliotheque/"><img src="/assets/produit/pictos/bibliotheque.svg" alt="" width="32" height="32">Bibliothèque</a><a href="/modules/veille-innovation/"><img src="/assets/produit/pictos/innovation.svg" alt="" width="32" height="32">Veille innovation</a>
+    <a class="nav-all" href="/modules/">Toutes les fonctionnalités <span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+
+  <a href="/#tarifs">Tarifs</a>
+  <a href="/blog/" aria-current="true">Blog</a>
+
+ </nav>
+ <a href="mailto:contact@evidaxo.com?subject=Evidaxo%20%E2%80%94%20d%C3%A9mo%20de%2020%20minutes" class="login" data-event="booking_click">Demander une démo <span data-glyph="arrow-up-right" aria-hidden="true">↗</span></a>
+ <button type="button" aria-controls="links" aria-expanded="false" aria-label="Menu" class="menu"><span data-glyph="menu">☰</span></button>
+</header>
+
+<div class="opening-in" id="principal">
+<div class="crumb"><a href="/">Accueil</a> / <a href="/blog/">Blog</a><span> / Base de connaissances scientifiques : versions et sources</span></div>
+
+<div class="post-head">
+ <div>
+  <small class="proof-label">Organisation de la connaissance · 11 min de lecture</small>
+  <h1>Comment structurer une base de connaissances scientifiques en laboratoire ?</h1>
+  <p class="post-lead">Quelle version citer et qui peut la lire ? Organisez les fiches, les droits et les mises à jour avant de connecter un moteur de recherche ou une IA.</p>
+
+  <p class="byline">Par Équipe Evidaxo · Relu par Équipe Evidaxo<br>Rédaction assistée par IA · Publié le <time datetime="2026-12-27">27 décembre 2026</time></p>
+
+ </div>
+ <figure class="cover"><img src="/blog/structurer-base-connaissances-scientifiques-laboratoire/hero.webp" alt="Classeurs sans étiquette, documents et ordinateur portable sur une table de laboratoire (illustration générée par IA)" width="1024" height="576" fetchpriority="high"><figcaption>Illustration générée par IA</figcaption></figure>
+</div>
+
+</div>
+</div>
+
+<article aria-label="Comment structurer une base de connaissances scientifiques en laboratoire ?">
+
+<div class="plate post">
+<div style="overflow-wrap:anywhere"><p>Une base de connaissances scientifiques doit permettre de retrouver la version exacte du document qui a servi à une décision. Pour chaque fiche, conservez l’identifiant de la source, sa version, son statut, les droits de lecture et les décisions associées. Testez ensuite la recherche sur un document corrigé et sur un document à accès restreint.</p>
+
+<blockquote>
+<p><strong>Les points essentiels</strong></p>
+<ul>
+<li>Un document de référence a un propriétaire, un statut, une version et une date de revue.</li>
+<li>Limitez-vous à une quinzaine de champs de métadonnées, dont une partie remplie automatiquement : au-delà, le remplissage risque de se dégrader (avis pratique).</li>
+<li>Les droits d'accès se vérifient avant la recherche, pas après la génération de la réponse.</li>
+<li>Un RAG réduit certains risques d'invention sans les supprimer : la citation doit rester vérifiable.</li>
+<li>Une rétractation, une correction ou une nouvelle version doit rouvrir ce qui en dépendait.</li>
+</ul>
+</blockquote>
+<h2 id="sommaire">Sommaire</h2>
+<ol>
+<li><a href="#pourquoi-la-derniere-version-dun-fichier-ne-suffit-elle-pas">Pourquoi la dernière version d’un fichier ne suffit-elle pas ?</a></li>
+<li><a href="#ce-que-disent-les-sources">Ce que disent les sources</a></li>
+<li><a href="#larchitecture-documentaire-en-couches">L'architecture documentaire en couches</a></li>
+<li><a href="#metadonnees-et-vocabulaire">Métadonnées et vocabulaire</a></li>
+<li><a href="#versions-statuts-et-revue">Versions, statuts et revue</a></li>
+<li><a href="#droits-dacces-et-confidentialite">Droits d'accès et confidentialité</a></li>
+<li><a href="#recherche-lexicale-semantique-et-rag">Recherche lexicale, sémantique et RAG</a></li>
+<li><a href="#tracabilite">Traçabilité</a></li>
+<li><a href="#methode-de-mise-en-place">Méthode de mise en place</a></li>
+<li><a href="#organiser-les-documents-sur-la-melatonine">Organiser les documents sur la mélatonine</a></li>
+<li><a href="#limites-et-incertitudes">Limites et incertitudes</a></li>
+<li><a href="#comment-evidaxo-teste-les-acces-et-les-versions">Comment Evidaxo teste les accès et les versions</a></li>
+<li><a href="#questions-frequentes">Questions fréquentes</a></li>
+<li><a href="#verifier-la-recherche-apres-un-erratum">Vérifier la recherche après un erratum</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+<h2 id="pourquoi-la-derniere-version-dun-fichier-ne-suffit-elle-pas">Pourquoi la dernière version d’un fichier ne suffit-elle pas ?</h2>
+<p>Dans un laboratoire de compléments alimentaires ou pharmaceutique, la connaissance scientifique se disperse entre publications PDF, notes de synthèse, dossiers de justification, comptes rendus, tableurs de formulation et messageries. Quatre questions deviennent alors coûteuses :</p>
+<ul>
+<li>Quelle version de la note est la bonne ?</li>
+<li>Sur quelles études repose telle phrase d'un dossier ?</li>
+<li>L'une de ces études a-t-elle été corrigée depuis ?</li>
+<li>Qui avait le droit de la voir ?</li>
+</ul>
+<p>Une arborescence de dossiers répond mal à ces questions, parce qu'elle ne porte ni statut, ni lien entre un document et ses sources, ni échéance de revue.</p>
+<h2 id="ce-que-disent-les-sources">Ce que disent les sources</h2>
+<p>Les <a href="https://doi.org/10.1038/sdata.2016.18">principes FAIR</a>, publiés en 2016 dans <em>Scientific Data</em>, demandent que les données scientifiques soient faciles à trouver, accessibles, interopérables et réutilisables. Les auteurs insistent sur la capacité des machines, et pas seulement des personnes, à trouver et utiliser les données. Ce texte vise la réutilisation de données de recherche : c'est un guide de conception, pas une obligation pour votre base interne.</p>
+<p>Pour la description des documents, la Dublin Core Metadata Initiative publie un vocabulaire de propriétés réutilisables, dont <code>title</code>, <code>creator</code>, <code>modified</code>, <code>isReplacedBy</code>, <code>accessRights</code> et <code>provenance</code>. Pour la traçabilité, le W3C définit la provenance, dans PROV-Overview, comme l'information sur les entités, les activités et les personnes qui ont contribué à produire une donnée, utilisable pour juger de sa qualité et de sa fiabilité.</p>
+<p>Côté IA, l'article de Lewis et de ses coauteurs (2020) a décrit le RAG : un modèle génératif s'appuie sur des passages récupérés dans un index au lieu de compter sur sa seule mémoire. Les auteurs rappellent que fournir la provenance d'une réponse reste un problème ouvert pour les modèles qui n'ont pas ce mécanisme.</p>
+<p>La récupération ne garantit pas l'exactitude. Une évaluation d'outils de recherche juridique fondés sur le RAG (Magesh et coauteurs, <em>Journal of Empirical Legal Studies</em>, 2025) a mesuré des taux d'hallucination compris entre 17 % et 33 % sur les produits testés. Le domaine est le droit américain, pas la science : ces chiffres ne se transposent pas à un laboratoire. Ils montrent en revanche qu'une promesse « sans hallucination » doit être testée sur vos propres questions.</p>
+<h2 id="larchitecture-documentaire-en-couches">L'architecture documentaire en couches</h2>
+<p>Séparez ce qui vient de l'extérieur, ce que vous produisez et ce qui est décidé.</p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Couche</th>
+<th scope="col" role="columnheader">Contenu</th>
+<th scope="col" role="columnheader">Règle principale</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Couche</span>1. Sources externes</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contenu</span>Publications, avis d'agences, textes officiels, registres d'essais</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Règle principale</span>Identifiant stable (PMID, DOI, CELEX, NCT), jamais modifiées</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Couche</span>2. Documents internes</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contenu</span>Notes de lecture, synthèses, protocoles, dossiers</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Règle principale</span>Version, statut, propriétaire</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Couche</span>3. Connaissances validées</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contenu</span>Conclusions relues, allégations et messages approuvés</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Règle principale</span>Lien vers les sources et la personne qui valide</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Couche</span>4. Usages</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contenu</span>Formations, fiches produit, argumentaires, réponses</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Règle principale</span>Se rouvrent quand une couche amont change</td>
+</tr>
+</tbody>
+</table></div>
+<p><img style="max-width:100%;height:auto" src="infographic-01.webp" alt="Architecture en quatre couches : sources externes, documents internes, connaissances validées, usages, avec règles transversales" width="1200" height="900" loading="lazy"></p>
+<p>La couche 3 est celle qui manque le plus souvent. Sans elle, chaque nouveau collaborateur relit les mêmes études et refait la même conclusion, parfois différemment.</p>
+<p>Trois approches sont possibles pour héberger ces couches.</p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Approche</th>
+<th scope="col" role="columnheader">Pour</th>
+<th scope="col" role="columnheader">Contre</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Approche</span>A. Bibliothèque documentaire existante (SharePoint, Drive, GED) avec colonnes et flux de validation</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Pour</span>Déjà en place, droits connus</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contre</span>Liens entre document et source à construire</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Approche</span>B. Gestionnaire de références (type Zotero) plus notes partagées</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Pour</span>Rapide pour la bibliographie</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contre</span>Gouvernance et statuts limités</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Approche</span>C. Plateforme spécialisée reliant sources, produits et décisions</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Pour</span>Chaîne de révision intégrée</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contre</span>Coût, migration, dépendance à un éditeur</td>
+</tr>
+</tbody>
+</table></div>
+<p>Pour un premier périmètre, l'approche A est recommandée : elle permet de stabiliser les règles sur un sujet avant d'acheter. L'approche C se justifie quand le volume de revues à rouvrir dépasse ce qu'une personne suit à la main.</p>
+<h2 id="metadonnees-et-vocabulaire">Métadonnées et vocabulaire</h2>
+<p>Voici un jeu minimal. L'exemple est fictif.</p>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code class="language-yaml">id: NOTE-0042
+title: &quot;Synthèse sur l’ingrédient X et la qualité du sommeil&quot;
+type: evidence_note
+topics: [&quot;ingrédient X&quot;, &quot;sommeil&quot;]
+products: [&quot;PRODUCT-A&quot;]
+owner: &quot;scientific.lead&quot;
+status: approved          # draft | in_review | approved | obsolete
+version: 3
+sources: [&quot;PMID:00000000&quot;, &quot;DOI:10.0000/example&quot;]
+access: team              # team | experts | restricted
+approved_by: &quot;scientific.reviewer&quot;
+approved_on: 2027-01-15
+source_versions: {&quot;PMID:00000000&quot;: &quot;2027-01-10&quot;}
+review_due: 2027-06-30
+supersedes: &quot;NOTE-0042@2&quot;
+</code></pre>
+<p>Les identifiants ci-dessus sont volontairement factices. Pour les sources réelles, enregistrez le PMID ou le DOI, jamais une simple citation recopiée.</p>
+<p>Le vocabulaire conditionne la recherche. « Vitamine D3 », « cholécalciférol » et « vitamin D » doivent mener au même dossier, mais deux sels ou deux souches ne sont pas équivalents. Tenez une liste de synonymes validée par une personne qualifiée, avec les exclusions explicites.</p>
+<h2 id="versions-statuts-et-revue">Versions, statuts et revue</h2>
+<p>Quatre règles suffisent pour démarrer.</p>
+<ol>
+<li>Une version approuvée ne se modifie pas : on crée la suivante.</li>
+<li>Une seule version courante par document.</li>
+<li>Un document obsolète reste consultable pour l'audit, mais sort de la recherche courante.</li>
+<li>Toute approbation porte un nom, une date et la version des sources lues.</li>
+</ol>
+<p>Ajoutez deux déclencheurs de revue. Le premier est calendaire. Le second est événementiel : correction, rétractation, nouvel avis d'agence, texte modifié. Crossref met à disposition publiquement la base Retraction Watch, mise à jour chaque jour ouvré selon sa documentation. La même page précise que les autres types de mise à jour, comme les corrections, y sont moins complets. Un contrôle automatique aide, il ne remplace pas la veille.</p>
+<h2 id="droits-dacces-et-confidentialite">Droits d'accès et confidentialité</h2>
+<p>Cadrez aussi <a href="/blog/rgpd-confidentialite-ia-documentation-scientifique-laboratoire/">la protection de la documentation au regard du RGPD</a>. Définissez les profils avant d'importer : lecteur, contributeur, relecteur, administrateur, auditeur. Deux principes comptent particulièrement avec la recherche assistée :</p>
+<ul>
+<li>le filtrage des droits s'applique <strong>avant</strong> la récupération, sinon un passage confidentiel peut alimenter une réponse ;</li>
+<li>les réponses enregistrées qui citent un document restreint ou supprimé doivent être purgées.</li>
+</ul>
+<p>Le projet OWASP sur la sécurité des applications à base de modèles de langage liste en 2025, parmi ses dix risques, <code>LLM01: Prompt Injection</code>, <code>LLM02: Sensitive Information Disclosure</code> et <code>LLM08: Vector and Embedding Weaknesses</code>. Un document importé peut contenir des instructions cachées : traitez son contenu comme une donnée, jamais comme une consigne.</p>
+<h2 id="recherche-lexicale-semantique-et-rag">Recherche lexicale, sémantique et RAG</h2>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Méthode</th>
+<th scope="col" role="columnheader">Ce qu'elle fait bien</th>
+<th scope="col" role="columnheader">Ce qu'elle rate</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Méthode</span>Lexicale (mots exacts, BM25)</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ce qu&#x27;elle fait bien</span>Références, noms de molécules, numéros de lot</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ce qu&#x27;elle rate</span>Synonymes et reformulations</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Méthode</span>Sémantique (vecteurs)</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ce qu&#x27;elle fait bien</span>Questions en langage courant, bilingues</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ce qu&#x27;elle rate</span>Négations, doses, nuances chimiques</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Méthode</span>Hybride avec reclassement</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ce qu&#x27;elle fait bien</span>Compromis pour un fonds scientifique</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ce qu&#x27;elle rate</span>Demande des essais et des réglages</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Méthode</span>RAG génératif</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ce qu&#x27;elle fait bien</span>Rédige une réponse à partir de passages</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ce qu&#x27;elle rate</span>Peut déformer ou sur-généraliser</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nous recommandons une recherche hybride, avec synonymes contrôlés, puis une réponse qui <strong>affiche les passages</strong>. Ajoutez la génération libre seulement après évaluation, et laissez le système répondre « je ne sais pas ».</p>
+<p><img style="max-width:100%;height:auto" src="infographic-02.webp" alt="Flux RAG : question, filtre des droits, recherche hybride, contrôle des passages, réponse citée, trace, abstention" width="1200" height="900" loading="lazy"></p>
+<p>Testez avec un jeu fixe d'au moins quelques dizaines de questions dont vous connaissez la réponse, y compris des questions sans réponse dans le fonds, des documents interdits au profil testé et une étude rétractée. Rejouez ce jeu à chaque changement de modèle, d'index ou de découpage.</p>
+<h2 id="tracabilite">Traçabilité</h2>
+<p>Pour chaque réponse conservée, gardez : la question, la personne, les documents et versions cités, la méthode de recherche, le modèle éventuel et la date. Cette trace permet de retrouver quelles décisions reposaient sur une étude devenue invalide. Fixez une durée de conservation : un journal de questions peut contenir des données personnelles et des projets confidentiels.</p>
+<h2 id="methode-de-mise-en-place">Méthode de mise en place</h2>
+<ol>
+<li><strong>Choisir un périmètre étroit</strong> : un ingrédient ou une famille de produits.</li>
+<li><strong>Nommer trois rôles</strong> : propriétaire scientifique, relecteur, administrateur.</li>
+<li><strong>Inventorier</strong> les documents existants et archiver les doublons sans les supprimer.</li>
+<li><strong>Décrire</strong> avec le jeu minimal de métadonnées.</li>
+<li><strong>Valider</strong> les synonymes et les exclusions.</li>
+<li><strong>Configurer les droits</strong> et les tester avec un compte non autorisé.</li>
+<li><strong>Activer la recherche</strong>, puis évaluer avec le jeu de questions.</li>
+<li><strong>Programmer la revue</strong> : mensuelle pour les signaux, annuelle pour les règles.</li>
+</ol>
+<p>Mesurez trois indicateurs simples au départ : part des documents avec propriétaire et date de revue, délai pour retrouver les sources d'une phrase, nombre de documents en retard de revue.</p>
+<h2 id="organiser-les-documents-sur-la-melatonine">Organiser les documents sur la mélatonine</h2>
+<p>Un laboratoire fictif, Laboratoire Alpha, choisit la mélatonine comme périmètre pilote. Il réunit des publications, trois notes internes aux conclusions différentes et deux argumentaires. Il attribue un propriétaire, désigne une note comme version courante et marque les deux autres obsolètes. Chaque phrase de l'argumentaire est reliée à une source ou signalée « sans source ». Le résultat attendu est la liste des phrases à corriger, avec le nom de la personne qui décide.</p>
+<h2 id="limites-et-incertitudes">Limites et incertitudes</h2>
+<ul>
+<li>La norme ISO 15489 (gestion des documents d'activité) n'a pas été consultée pour cet article.</li>
+<li>Les exigences de bonnes pratiques propres au médicament (GxP, systèmes informatisés) ne sont pas traitées ; faites-les qualifier par votre assurance qualité.</li>
+<li>Les taux d'erreur publiés pour un outil ou un domaine ne prédisent pas ceux du vôtre.</li>
+<li>Le droit d'auteur des publications importées dans un index doit être vérifié avec les licences souscrites.</li>
+</ul>
+<h2 id="comment-evidaxo-teste-les-acces-et-les-versions">Comment Evidaxo teste les accès et les versions</h2>
+<p>La bibliothèque documentaire expérimentale d’Evidaxo permet de tester les versions, les statuts de validation et les droits d’accès sur des documents fictifs uniquement. La recette comprend aussi des liens entre publications PubMed (métadonnées publiques) et produits, des décisions humaines tracées et un copilote extractif limité au corpus autorisé. Ce copilote combine un classement lexical BM25 et une similarité TF-IDF sur des concepts bilingues : ce n'est pas un index d'embeddings, et il ne rédige pas de texte libre à partir d'un modèle distant.</p>
+<p>L'import documentaire hors bac à sable reste suspendu tant qu'une analyse antivirale n'est pas configurée. La connexion à une GED existante est envisagée, non disponible.</p>
+<h2 id="questions-frequentes">Questions fréquentes</h2>
+<h3 id="comment-conserver-une-ancienne-version-sans-quune-ia-la-cite-comme-actuelle">Comment conserver une ancienne version sans qu’une IA la cite comme actuelle ?</h3>
+<p>Marquez la version remplacée, datez son retrait et reliez-la à la version en vigueur. Limitez les réponses courantes aux documents actifs et accessibles au lecteur. Testez une recherche historique séparée pour retrouver la preuve utilisée lors de la décision initiale.</p>
+<h3 id="faut-il-une-base-vectorielle-pour-demarrer">Faut-il une base vectorielle pour démarrer ?</h3>
+<p>Non. Sur un périmètre étroit, une recherche lexicale avec synonymes contrôlés permet déjà de tester vos règles. Ajoutez les vecteurs quand des questions correctes restent sans résultat.</p>
+<h3 id="un-rag-supprime-t-il-les-hallucinations">Un RAG supprime-t-il les hallucinations ?</h3>
+<p>Non. Il fournit des passages au modèle, qui peut encore les déformer. Affichez les passages, permettez l'abstention et contrôlez un échantillon de réponses.</p>
+<h3 id="qui-doit-etre-proprietaire-de-la-base">Qui doit être propriétaire de la base ?</h3>
+<p>La direction scientifique pour le contenu, la DSI pour les accès, l'hébergement et la sauvegarde. Sans propriétaire scientifique nommé, les statuts cessent d'être tenus.</p>
+<h3 id="que-faire-dune-etude-retractee">Que faire d'une étude rétractée ?</h3>
+<p>La marquer, la retirer de la recherche courante, lister les documents et formations qui la citent, puis faire décider pour chacun. Ne la supprimez pas : la trace sert à l'audit.</p>
+<h2 id="verifier-la-recherche-apres-un-erratum">Vérifier la recherche après un erratum</h2>
+<p><strong>Prochaine action.</strong> Choisissez une publication corrigée et <a href="https://evidaxo.com/blog/erratum-retrouver-fiches-concernees/">retrouvez les fiches concernées par l’erratum</a>. Vérifiez ensuite quelle version la recherche renvoie à chaque profil.</p>
+<p><strong>Guides associés</strong></p>
+<ul>
+<li><a href="/blog/exploiter-500-etudes-scientifiques-sans-perdre-information/">exploiter 500 études sans perdre l'information</a></li>
+</ul>
+<p>Révision éditoriale du <time datetime="2026-12-27">27.12.2026</time>.</p>
+<h2 id="sources">Sources</h2>
+<p>Consultées le 23 décembre 2026.</p>
+<ol>
+<li>Wilkinson M. D. et al. (2016), The FAIR Guiding Principles for scientific data management and stewardship, <em>Scientific Data</em>, PMID 26978244. <a href="https://doi.org/10.1038/sdata.2016.18">DOI 10.1038/sdata.2016.18</a></li>
+<li>Dublin Core Metadata Initiative, DCMI Metadata Terms. <a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/">Spécification</a></li>
+<li>W3C, PROV-Overview, note du 30 avril 2013. <a href="https://www.w3.org/TR/prov-overview/">Texte</a></li>
+<li>Lewis P. et al. (2020), Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. <a href="https://arxiv.org/abs/2005.11401">arXiv 2005.11401</a></li>
+<li>Magesh V. et al. (2025), Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools, <em>Journal of Empirical Legal Studies</em>. <a href="https://doi.org/10.1111/jels.12413">DOI 10.1111/jels.12413</a></li>
+<li>OWASP Gen AI Security Project, Top 10 for LLM Applications 2025. <a href="https://genai.owasp.org/llm-top-10/">Liste</a></li>
+<li>Crossref, documentation Retraction Watch. <a href="https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/">Page</a></li>
+</ol>
+<p><em>Dernière vérification : 23 décembre 2026.</em></p></div>
+
+<nav class="guide-return" aria-label="Après ce guide"><a href="/blog/">Tous les guides</a><a href="#top">Haut de page ↑</a></nav>
+</div>
+</article>
+
+
+
+
+<section class="plate on-teal next">
+
+ <h2>Découvrez un exemple <em>de veille</em></h2>
+ <div><p>Créatine · Publication réelle, dossier fictif. Sans inscription.</p>
+
+ <a class="action" href="/espace/?demo=nutrition&amp;visite=1">Lancer la démo <i aria-hidden="true">↑</i></a></div>
+</section>
+</main>
+<footer class="site-footer" data-mega>
+ <div class="mega-top" id="contact">
+  <div class="mega-cta"><h2 id="contact-title">Parlons de <em>votre prochaine revue</em></h2>
+   <p>Vingt minutes pour tester Evidaxo sur une question de votre équipe, à partir de sources publiques.</p>
+   <div class="actions"><a class="action" href="mailto:contact@evidaxo.com?subject=Evidaxo%20%E2%80%94%20d%C3%A9mo%20de%2020%20minutes" data-event="booking_click">Demander une démo de 20 min <b aria-hidden="true">→</b></a><a class="plain" href="/assets/essai/parcours.html">Voir toutes les démos</a></div>
+  </div>
+  <nav class="mega-links" aria-label="Plan du site">
+   <div><a class="mega-title" href="/modules/">Plateforme</a><a href="/modules/veille-scientifique/">Veille scientifique</a><a href="/modules/copilote/">Copilote</a><a href="/modules/revue-scientifique/">Revue scientifique</a><a href="/modules/academie/">Académie</a><a href="/modules/radar-et-impacts/">Radar et impacts</a><a href="/modules/gouvernance/">Gouvernance</a><a href="/modules/bibliotheque/">Bibliothèque</a><a href="/modules/veille-innovation/">Veille innovation</a><a href="/dashboard.html?visite=1#plateforme">Tableau de bord</a><a href="/#tarifs">Tarifs</a></div>
+   <div><a class="mega-title" href="/secteurs/">Solutions</a><a href="/secteurs/micronutrition/">Micronutrition</a><a href="/secteurs/pharmaceutique/">Pharmaceutique</a><a href="/secteurs/dermocosmetique/">Dermocosmétique</a><a href="/secteurs/ingredients/">Fabricants d’ingrédients</a><a href="/secteurs/recherche-scientifique/">Recherche scientifique</a><a href="/besoins/">Cas d’usage</a></div>
+   <div><strong class="mega-title">Ressources</strong><a href="/roi/">Simulateur ROI</a><a href="/assets/essai/pilote.html">Évaluer un pilote</a><a href="/blog/">Blog</a><a href="/sources/">Sources scientifiques</a><a href="/#faq">Questions fréquentes</a></div>
+   <div><strong class="mega-title">Entreprise</strong><a href="/">Evidaxo</a><a href="/contact/">Contact</a><a href="https://www.linkedin.com/company/evidaxo/" rel="noopener noreferrer">LinkedIn</a><a href="/conditions-utilisation/">Conditions d’utilisation</a></div>
+   <div><strong class="mega-title">Confiance et sécurité</strong><a href="/ia/">IA et contrôle humain</a><a href="/securite/">Sécurité</a><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Données personnelles</a><a href="/cookies/">Cookies et traceurs</a><button type="button" data-cookie-settings hidden>Gérer mes cookies</button></div>
+  </nav>
+ </div>
+ <div class="mega-contact"><a class="access-score" href="/accessibilite/#mesure">Accessibilité de l’accueil <span>Lighthouse · 100/100</span></a><a href="#top">Haut de page ↑</a></div>
+ <span class="wordmark" aria-hidden="true">Evidaxo</span>
+</footer>
+<script type="module" src="/assets/produit/mesure.js"></script>
+
+</body></html>

@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <link rel="canonical" href="https://evidaxo.com/blog/calculer-roi-plateforme-veille-scientifique-reglementaire/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Evidaxo">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="ROI d’une plateforme de veille : calcul et modèle Excel · Evidaxo">
+  <meta property="og:description" content="Estimez le retour sur investissement de votre veille scientifique. Comparez le temps réemployé, les coûts complets et le seuil de rentabilité dans Excel.">
+  <meta property="og:url" content="https://evidaxo.com/blog/calculer-roi-plateforme-veille-scientifique-reglementaire/">
+  <meta property="og:image" content="https://evidaxo.com/blog/calculer-roi-plateforme-veille-scientifique-reglementaire/linkedin.webp">
+  <meta property="og:image:alt" content="Calculatrice, carnet vierge et ordinateur sur une paillasse de laboratoire (illustration générée par IA)">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://evidaxo.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://evidaxo.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "ROI d’une plateforme de veille : calcul et modèle Excel", "item": "https://evidaxo.com/blog/calculer-roi-plateforme-veille-scientifique-reglementaire/"}]}, {"@type": "Article", "headline": "Comment calculer le ROI d’une plateforme de veille scientifique et réglementaire ?", "description": "Estimez le retour sur investissement de votre veille scientifique. Comparez le temps réemployé, les coûts complets et le seuil de rentabilité dans Excel.", "mainEntityOfPage": "https://evidaxo.com/blog/calculer-roi-plateforme-veille-scientifique-reglementaire/", "publisher": {"@type": "Organization", "name": "Evidaxo"}, "image": "https://evidaxo.com/blog/calculer-roi-plateforme-veille-scientifique-reglementaire/hero.webp", "inLanguage": "fr", "articleSection": "Choix d'outils", "author": {"@type": "Organization", "name": "Équipe Evidaxo", "url": "https://evidaxo.com/"}, "datePublished": "2026-12-27", "citation": ["https://doi.org/10.1136/bmjopen-2016-012545"], "dateModified": "2026-12-27"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Comment interpréter un ROI positif sans baisse de dépenses ?", "acceptedAnswer": {"@type": "Answer", "text": "Exemple fictif sur un an : 12 000 € de temps réemployé pour 10 000 € de coût complet donnent un ROI estimé à 20 %. Si les salaires et les abonnements restent identiques, ce gain représente une capacité de travail supplémentaire. Documentez les tâches réalisées grâce aux heures libérées."}}, {"@type": "Question", "name": "Quel ROI attendre d'une plateforme de veille ?", "acceptedAnswer": {"@type": "Answer", "text": "Aucun chiffre général fiable ne vous est proposé ici. Le vôtre dépend de vos tâches, de l'adoption et du temps de vérification."}}, {"@type": "Question", "name": "Peut-on compter le temps libéré comme une économie ?", "acceptedAnswer": {"@type": "Answer", "text": "Seulement s'il évite une dépense, par exemple une prestation externe. Sinon, c'est de la capacité : valorisez-la avec un taux de réemploi et dites à quoi elle servira."}}, {"@type": "Question", "name": "Faut-il inclure le risque évité ?", "acceptedAnswer": {"@type": "Answer", "text": "Présentez le risque évité sur une ligne distincte du ROI principal. Documentez le scénario, les probabilités avant et après le projet et la personne qui a estimé le coût de l’incident."}}, {"@type": "Question", "name": "Sur combien d'années calculer ?", "acceptedAnswer": {"@type": "Answer", "text": "Trois ans dans l'exemple, pour absorber les coûts initiaux. Alignez l'horizon sur la durée d'engagement et la règle de votre direction financière."}}], "@id": "https://evidaxo.com/blog/calculer-roi-plateforme-veille-scientifique-reglementaire/#questions-frequentes"}]}</script>
+  <meta name="pe-showcase" content="1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROI d’une plateforme de veille : calcul et modèle Excel · Evidaxo</title>
+  <meta name="description" content="Estimez le retour sur investissement de votre veille scientifique. Comparez le temps réemployé, les coûts complets et le seuil de rentabilité dans Excel.">
+  <meta name="theme-color" content="#f7f5fb">
+  <link rel="icon" href="/assets/favicon.svg">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/type.css">
+<link rel="stylesheet" href="/assets/essai/style.css">
+  <link rel="stylesheet" href="/assets/produit/commun.css">
+  <link rel="stylesheet" href="/assets/produit/scenes.css">
+  <link rel="stylesheet" href="/assets/produit/pages.css">
+  <script type="module" src="/assets/produit/pages.js"></script>
+<link rel="stylesheet" href="/assets/consent/silktide-consent-manager.css"><link rel="stylesheet" href="/assets/consent/evidaxo.css"><script defer src="/assets/consent/silktide-consent-manager.js"></script><script defer data-ga="G-B7XPEJWT6K" data-clarity="zzbpxxjjar" src="/assets/consent/evidaxo.js"></script></head>
+<body id="top" class="discovery" data-group="blog" data-entry="calculer-roi-plateforme-veille-scientifique-reglementaire">
+<a class="skip" href="#principal">Aller au contenu</a>
+<main>
+<div class="frame opening short">
+<header class="product-header">
+ <a class="brand" href="/" aria-label="Evidaxo, accueil"><img src="/assets/favicon.svg" width="32" height="32" alt="">Evi<span>daxo</span></a>
+ <nav id="links" aria-label="Navigation principale">
+
+  <div class="nav-section">
+   <a href="/secteurs/">Secteurs</a>
+   <button type="button" class="disclosure" hidden aria-label="Sous-menu Secteurs" aria-controls="nav-secteurs" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+   <div id="nav-secteurs" class="flyout" hidden>
+    <a href="/secteurs/micronutrition/"><img src="/assets/produit/pictos/nutrition.svg" alt="" width="32" height="32">Micronutrition</a><a href="/secteurs/pharmaceutique/"><img src="/assets/produit/pictos/pharma.svg" alt="" width="32" height="32">Pharmaceutique</a><a href="/secteurs/dermocosmetique/"><img src="/assets/produit/pictos/dermo.svg" alt="" width="32" height="32">Dermocosmétique</a><a href="/secteurs/ingredients/"><img src="/assets/produit/pictos/ingredients.svg" alt="" width="32" height="32">Fabricants d’ingrédients</a><a href="/secteurs/recherche-scientifique/"><img src="/assets/produit/pictos/innovation.svg" alt="" width="32" height="32">Recherche scientifique</a>
+    <a class="nav-all" href="/secteurs/">Tous les secteurs <span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+
+  <div class="nav-section">
+   <a href="/modules/">Fonctionnalités</a>
+   <button type="button" class="disclosure" hidden aria-label="Sous-menu Fonctionnalités" aria-controls="nav-modules" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+   <div id="nav-modules" class="flyout" hidden>
+    <a href="/modules/veille-scientifique/"><img src="/assets/produit/pictos/veille.svg" alt="" width="32" height="32">Veille scientifique</a><a href="/modules/copilote/"><img src="/assets/produit/pictos/copilote.svg" alt="" width="32" height="32">Copilote</a><a href="/modules/revue-scientifique/"><img src="/assets/produit/pictos/revue.svg" alt="" width="32" height="32">Revue scientifique</a><a href="/modules/academie/"><img src="/assets/produit/pictos/academie.svg" alt="" width="32" height="32">Académie</a><a href="/modules/radar-et-impacts/"><img src="/assets/produit/pictos/radar.svg" alt="" width="32" height="32">Radar et impacts</a><a href="/modules/gouvernance/"><img src="/assets/produit/pictos/gouvernance.svg" alt="" width="32" height="32">Gouvernance</a><a href="/modules/bibliotheque/"><img src="/assets/produit/pictos/bibliotheque.svg" alt="" width="32" height="32">Bibliothèque</a><a href="/modules/veille-innovation/"><img src="/assets/produit/pictos/innovation.svg" alt="" width="32" height="32">Veille innovation</a>
+    <a class="nav-all" href="/modules/">Toutes les fonctionnalités <span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+
+  <a href="/#tarifs">Tarifs</a>
+  <a href="/blog/" aria-current="true">Blog</a>
+
+ </nav>
+ <a href="mailto:contact@evidaxo.com?subject=Evidaxo%20%E2%80%94%20d%C3%A9mo%20de%2020%20minutes" class="login" data-event="booking_click">Demander une démo <span data-glyph="arrow-up-right" aria-hidden="true">↗</span></a>
+ <button type="button" aria-controls="links" aria-expanded="false" aria-label="Menu" class="menu"><span data-glyph="menu">☰</span></button>
+</header>
+
+<div class="opening-in" id="principal">
+<div class="crumb"><a href="/">Accueil</a> / <a href="/blog/">Blog</a><span> / ROI d’une plateforme de veille : calcul et modèle Excel</span></div>
+
+<div class="post-head">
+ <div>
+  <small class="proof-label">Choix d&#x27;outils · 10 min de lecture</small>
+  <h1>Comment calculer le ROI d’une plateforme de veille scientifique et réglementaire ?</h1>
+  <p class="post-lead">Estimez le retour sur investissement de votre veille scientifique. Comparez le temps réemployé, les coûts complets et le seuil de rentabilité dans Excel.</p>
+
+  <p class="byline">Par Équipe Evidaxo · Relu par Équipe Evidaxo<br>Rédaction assistée par IA · Publié le <time datetime="2026-12-27">27 décembre 2026</time></p>
+
+ </div>
+ <figure class="cover"><img src="/blog/calculer-roi-plateforme-veille-scientifique-reglementaire/hero.webp" alt="Calculatrice, carnet vierge et ordinateur sur une paillasse de laboratoire (illustration générée par IA)" width="1024" height="576" fetchpriority="high"><figcaption>Illustration générée par IA</figcaption></figure>
+</div>
+
+</div>
+</div>
+
+<article aria-label="Comment calculer le ROI d’une plateforme de veille scientifique et réglementaire ?">
+
+<div class="plate post">
+<div style="overflow-wrap:anywhere"><p>Le retour sur investissement (ROI) d’une plateforme de veille se calcule sur une même période. Soustrayez les coûts complets des gains estimés, divisez la différence par les coûts et multipliez par 100. Séparez les économies de trésorerie, la valeur du temps réemployé et les risques évités pour rendre les hypothèses visibles.</p>
+
+<blockquote>
+<p><strong>Les points essentiels</strong></p>
+<ul>
+<li>Tous les chiffres de cet article sont des <strong>hypothèses d'exemple</strong>, ni des données de marché ni des tarifs.</li>
+<li>Une heure libérée n'est pas un euro économisé : appliquez un taux de réemploi.</li>
+<li>Trois scénarios valent mieux qu'un chiffre unique.</li>
+<li>Le point mort, c'est-à-dire le temps à économiser pour un ROI nul, est l'indicateur à discuter.</li>
+<li>Le classeur Excel joint contient les formules.</li>
+</ul>
+</blockquote>
+<h2 id="sommaire">Sommaire</h2>
+<ol>
+<li><a href="#quels-gains-peut-on-attribuer-a-la-plateforme-de-veille">Quels gains peut-on attribuer à la plateforme de veille ?</a></li>
+<li><a href="#quelles-donnees-reunir-avant-le-calcul">Quelles données réunir avant le calcul ?</a></li>
+<li><a href="#comment-calculer-le-roi-et-le-delai-de-retour">Comment calculer le ROI et le délai de retour ?</a></li>
+<li><a href="#structure-des-couts">Structure des coûts</a></li>
+<li><a href="#trois-scenarios">Trois scénarios</a></li>
+<li><a href="#le-calcul-central-pas-a-pas">Le calcul central, pas à pas</a></li>
+<li><a href="#tester-la-sensibilite">Tester la sensibilité</a></li>
+<li><a href="#le-point-mort">Le point mort</a></li>
+<li><a href="#impacts-au-dela-du-chiffre">Impacts au-delà du chiffre</a></li>
+<li><a href="#mesurer-avant-de-calculer">Mesurer avant de calculer</a></li>
+<li><a href="#presenter-a-la-direction">Présenter à la direction</a></li>
+<li><a href="#limites">Limites</a></li>
+<li><a href="#quels-gains-peut-on-attribuer-a-evidaxo">Quels gains peut-on attribuer à Evidaxo ?</a></li>
+<li><a href="#questions-frequentes">Questions fréquentes</a></li>
+<li><a href="#tester-le-calcul-avec-et-sans-reemploi-du-temps">Tester le calcul avec et sans réemploi du temps</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+<h2 id="quels-gains-peut-on-attribuer-a-la-plateforme-de-veille">Quels gains peut-on attribuer à la plateforme de veille ?</h2>
+<p>La veille scientifique et réglementaire (<a href="/blog/veille-scientifique-reglementaire-laboratoire/">méthode pour l'organiser</a>) est rarement un poste budgétaire identifié. Elle se répartit entre la direction scientifique, les affaires réglementaires, la qualité et le marketing. Un calcul de retour sur investissement rend ce temps visible, puis oblige à dire ce que l'équipe fera du temps gagné.</p>
+<p>Trois approches sont possibles.</p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Approche</th>
+<th scope="col" role="columnheader">Pour</th>
+<th scope="col" role="columnheader">Contre</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Approche</span>A. ROI par le temps seul</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Pour</span>Simple, mesurable</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contre</span>Ignore la qualité et le risque</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Approche</span>B. ROI par le temps et les abonnements, risque présenté à part</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Pour</span>Prudent et discutable en comité</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contre</span>Demande une mesure initiale</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Approche</span>C. ROI fondé surtout sur le risque évité</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Pour</span>Parle à la direction</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contre</span>Probabilités souvent invérifiables</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nous recommandons B : le résultat principal repose sur des grandeurs que vous pouvez observer, et le risque reste visible sans porter la décision.</p>
+<h2 id="quelles-donnees-reunir-avant-le-calcul">Quelles données réunir avant le calcul ?</h2>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Entrée</th>
+<th scope="col" role="columnheader">Comment l'obtenir</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Entrée</span>Personnes concernées</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Comment l&#x27;obtenir</span>Liste nominative des rôles</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Entrée</span>Heures de recherche et de veille par semaine</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Comment l&#x27;obtenir</span>Relevé sur deux semaines</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Entrée</span>Coût chargé annuel</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Comment l&#x27;obtenir</span>Contrôle de gestion</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Entrée</span>Temps économisé avec l'outil</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Comment l&#x27;obtenir</span>Essai chronométré sur vos tâches</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Entrée</span>Taux d'adoption</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Comment l&#x27;obtenir</span>Hypothèse, puis usage constaté</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Entrée</span>Taux de réemploi</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Comment l&#x27;obtenir</span>Décision de management : que fera-t-on du temps ?</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Entrée</span>Abonnements supprimés</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Comment l&#x27;obtenir</span>Contrats réellement résiliables et leurs préavis</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Entrée</span>Licence</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Comment l&#x27;obtenir</span>Devis de l'éditeur</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Entrée</span>Exploitation interne</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Comment l&#x27;obtenir</span>Heures d'administration et de relecture</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Entrée</span>Intégration et formation</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Comment l&#x27;obtenir</span>Estimation DSI (SSO, import, reprise)</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Entrée</span>Incident évité</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Comment l&#x27;obtenir</span>Scénario rédigé avec la qualité et les affaires réglementaires</td>
+</tr>
+</tbody>
+</table></div>
+<p>Les scénarios d'incident peuvent être : un support publicitaire non mis à jour après un changement de texte, un lot à retirer, une étude rétractée restée dans un dossier. Décrivez-les, sans leur attribuer une statistique que vous n'avez pas.</p>
+<h2 id="comment-calculer-le-roi-et-le-delai-de-retour">Comment calculer le ROI et le délai de retour ?</h2>
+<p>Sur une même période, le <strong>ROI en pourcentage</strong> se calcule ainsi : 100 × (gains cumulés − coûts complets) ÷ coûts complets. Le calcul suppose des coûts strictement positifs.</p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Indicateur</th>
+<th scope="col" role="columnheader">Calcul</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Indicateur</span>Coût horaire</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Calcul</span>Coût annuel chargé ÷ heures travaillées par an</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Indicateur</span>Heures libérées par an</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Calcul</span>Effectif × heures de veille par semaine et par personne × semaines travaillées × part du temps gagné × taux d’adoption</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Indicateur</span>Valeur du temps réemployé</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Calcul</span>Heures libérées × coût horaire × taux de réemploi</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Indicateur</span>Gains annuels</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Calcul</span>Valeur du temps réemployé + économies annuelles sur les abonnements supprimés</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Indicateur</span>Coûts annuels</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Calcul</span>Licence + heures d’exploitation interne × coût horaire</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Indicateur</span>Coûts initiaux</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Calcul</span>Intégration + formation</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Indicateur</span>Coûts complets</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Calcul</span>Coûts initiaux + coûts annuels × nombre d’années</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Indicateur</span>Délai de retour en mois</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Calcul</span>Coûts initiaux ÷ ((gains annuels − coûts annuels) ÷ 12)</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Indicateur</span>Risque évité, à présenter séparément</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Calcul</span>(Probabilité avant − probabilité après) × coût d’un incident</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le délai de retour n'existe que si le gain annuel dépasse le coût annuel. Le risque évité est une valeur espérée : une moyenne théorique, pas une somme encaissée.</p>
+<h2 id="structure-des-couts">Structure des coûts</h2>
+<p>Dans le scénario central, le coût sur trois ans atteint 63 000 € : 36 000 € de licence, 15 000 € d'exploitation interne, 8 000 € d'intégration et 4 000 € de formation. Ces montants sont des hypothèses. La licence ne représente qu'un peu plus de la moitié : un devis seul sous-estime la dépense.</p>
+<p><img style="max-width:100%;height:auto" src="infographic-01.webp" alt="Coût hypothétique sur trois ans : licence, exploitation interne, intégration et formation" width="1200" height="900" loading="lazy"></p>
+<p>Pensez aussi à la reprise des données, à la revue de sécurité, au temps juridique et à la sortie (export et migration).</p>
+<h2 id="trois-scenarios">Trois scénarios</h2>
+<p>Hypothèses communes, fictives :</p>
+<ul>
+<li>8 personnes, 5 heures de veille par semaine et par personne, 45 semaines par an ;</li>
+<li>coût chargé de 80 000 € pour 1 600 heures ;</li>
+<li>licence de 12 000 € par an, horizon de trois ans ;</li>
+<li>incident à 40 000 €, avec 10 % de probabilité annuelle sans outil.</li>
+</ul>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Hypothèse ou résultat</th>
+<th style="text-align: right;">Prudent</th>
+<th style="text-align: right;">Central</th>
+<th style="text-align: right;">Ambitieux</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>Temps économisé</td>
+<td style="text-align: right;">15 %</td>
+<td style="text-align: right;">30 %</td>
+<td style="text-align: right;">45 %</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>Adoption</td>
+<td style="text-align: right;">50 %</td>
+<td style="text-align: right;">70 %</td>
+<td style="text-align: right;">85 %</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>Réemploi</td>
+<td style="text-align: right;">50 %</td>
+<td style="text-align: right;">70 %</td>
+<td style="text-align: right;">80 %</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>Abonnements supprimés par an</td>
+<td style="text-align: right;">0 €</td>
+<td style="text-align: right;">3 000 €</td>
+<td style="text-align: right;">6 000 €</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>Exploitation interne (heures par an)</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">80</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>Intégration et formation</td>
+<td style="text-align: right;">15 000 €</td>
+<td style="text-align: right;">12 000 €</td>
+<td style="text-align: right;">9 000 €</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>Probabilité d'incident avec l'outil</td>
+<td style="text-align: right;">10 %</td>
+<td style="text-align: right;">8 %</td>
+<td style="text-align: right;">6 %</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>Heures libérées par an</td>
+<td style="text-align: right;">135</td>
+<td style="text-align: right;">378</td>
+<td style="text-align: right;">689</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>Gain annuel hors risque</td>
+<td style="text-align: right;">3 375 €</td>
+<td style="text-align: right;">16 230 €</td>
+<td style="text-align: right;">33 540 €</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>Coût annuel récurrent</td>
+<td style="text-align: right;">19 500 €</td>
+<td style="text-align: right;">17 000 €</td>
+<td style="text-align: right;">16 000 €</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>Coût total sur trois ans</td>
+<td style="text-align: right;">73 500 €</td>
+<td style="text-align: right;">63 000 €</td>
+<td style="text-align: right;">57 000 €</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span><strong>ROI sur trois ans, hors risque</strong></td>
+<td style="text-align: right;"><strong>-86 %</strong></td>
+<td style="text-align: right;"><strong>-23 %</strong></td>
+<td style="text-align: right;"><strong>+77 %</strong></td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>ROI avec risque évité</td>
+<td style="text-align: right;">-86 %</td>
+<td style="text-align: right;">-19 %</td>
+<td style="text-align: right;">+85 %</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Hypothèse ou résultat</span>Retour sur les coûts initiaux</td>
+<td style="text-align: right;">jamais</td>
+<td style="text-align: right;">jamais</td>
+<td style="text-align: right;">environ 6 mois</td>
+</tr>
+</tbody>
+</table></div>
+<p><img style="max-width:100%;height:auto" src="infographic-02.webp" alt="Gains et coûts hypothétiques sur trois ans pour les scénarios prudent, central et ambitieux" width="1200" height="900" loading="lazy"></p>
+<p>Avec la même licence et la même équipe, le résultat change de signe selon les hypothèses d'usage, de coûts internes et d'abonnements supprimés. Cet exemple ne dit donc pas si une plateforme est rentable pour vous.</p>
+<h2 id="le-calcul-central-pas-a-pas">Le calcul central, pas à pas</h2>
+<p>Le scénario central retient huit personnes et un taux d’adoption de 70 %.</p>
+<ol>
+<li>Coût horaire chargé : 80 000 € divisés par 1 600 heures, soit 50 €.</li>
+<li>Heures libérées : 8 personnes × 5 heures × 45 semaines × 30 % × 70 %, soit 378 heures par an.</li>
+<li>Valeur du temps réemployé : 378 heures × 50 € × 70 %, soit 13 230 €.</li>
+<li>Gain annuel : 13 230 € plus 3 000 € d'abonnements supprimés, soit 16 230 €.</li>
+<li>Coût annuel : 12 000 € de licence plus 100 heures × 50 €, soit 17 000 €.</li>
+<li>Sur trois ans : 48 690 € de gains pour 63 000 € de coûts, soit un ROI de -23 %.</li>
+</ol>
+<p>Le gain annuel est inférieur au coût annuel : les coûts initiaux ne sont jamais remboursés.</p>
+<h2 id="tester-la-sensibilite">Tester la sensibilité</h2>
+<p>Faites varier une seule entrée à la fois à partir du scénario central.</p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Variation</th>
+<th style="text-align: right;">ROI sur trois ans, hors risque</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Variation</span>Scénario central</td>
+<td style="text-align: right;">-23 %</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Variation</span>Temps économisé porté à 40 %</td>
+<td style="text-align: right;">-2 %</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Variation</span>Licence ramenée à 9 000 €</td>
+<td style="text-align: right;">-10 %</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Variation</span>Réemploi porté à 90 %</td>
+<td style="text-align: right;">-5 %</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Variation</span>12 personnes au lieu de 8, même licence</td>
+<td style="text-align: right;">+9 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Dans les variations testées, qui ne sont pas de même ampleur, le nombre d'utilisateurs, à prix constant, et le temps économisé déplacent davantage le résultat qu'une remise sur la licence. Cette conclusion dépend entièrement des hypothèses : une licence facturée par utilisateur l'inverserait en partie.</p>
+<h2 id="le-point-mort">Le point mort</h2>
+<p>Le classeur calcule la part du temps à économiser pour que le ROI hors risque soit nul, à adoption et réemploi constants.</p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Scénario</th>
+<th style="text-align: right;">Temps à économiser</th>
+<th scope="col" role="columnheader">Lecture</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Scénario</span>Prudent</td>
+<td style="text-align: right;">109 %</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Lecture</span>Impossible : avec ces hypothèses, aucun gain de temps ne suffit</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Scénario</span>Central</td>
+<td style="text-align: right;">41 %</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Lecture</span>Supérieur aux 30 % supposés</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Scénario</span>Ambitieux</td>
+<td style="text-align: right;">21 %</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Lecture</span>Inférieur aux 45 % supposés</td>
+</tr>
+</tbody>
+</table></div>
+<p>En comité, posez la question ainsi : « Croyons-nous pouvoir économiser au moins 41 % du temps de veille ? » Elle se vérifie par un essai, contrairement à un ROI annoncé.</p>
+<h2 id="impacts-au-dela-du-chiffre">Impacts au-delà du chiffre</h2>
+<p>Certains effets ne se convertissent pas proprement en euros : traçabilité d'une décision, délai de réponse à un contrôle, continuité quand une personne part, qualité des formations. Listez-les à côté du calcul, avec un indicateur quand il existe, sans les monétiser de force.</p>
+<h2 id="mesurer-avant-de-calculer">Mesurer avant de calculer</h2>
+<ol>
+<li>Choisir cinq tâches récurrentes.</li>
+<li>Chronométrer chacune pendant deux semaines avec la méthode actuelle.</li>
+<li>Refaire les mêmes tâches avec l'outil, avec au moins deux personnes.</li>
+<li>Noter les références manquées et le temps de vérification des réponses.</li>
+<li>Saisir les valeurs dans le classeur et conserver leur source.</li>
+<li>Recalculer à trois mois avec l'usage constaté.</li>
+</ol>
+<p>Le temps de vérification compte : un outil rapide dont il faut tout recontrôler peut ne rien libérer.</p>
+<h2 id="presenter-a-la-direction">Présenter à la direction</h2>
+<p>Avant l'essai, <a href="/blog/causaly-foodchain-id-quel-outil-de-veille-choisir/">comparez les outils selon la tâche</a>. Une page suffit : la décision demandée, les trois scénarios, le point mort, les trois hypothèses les plus sensibles, le plan d'essai et la condition d'arrêt. Exemple fictif de condition : « si après trois mois le temps économisé mesuré est inférieur à 30 %, nous ne renouvelons pas ».</p>
+<h2 id="limites">Limites</h2>
+<ul>
+<li>Aucune donnée de marché sur les gains de temps n'est utilisée ici.</li>
+<li>Ni actualisation, ni inflation, ni fiscalité, ni hausse de licence.</li>
+<li>Les gains sont supposés pleins dès la première année, ce qui est favorable à l'outil.</li>
+<li>Une probabilité d'incident est un jugement : faites-la argumenter et testez des valeurs plus basses.</li>
+<li>Les durées publiées pour une revue systématique ne mesurent pas la veille d'un laboratoire. À titre de repère de contexte, <a href="https://doi.org/10.1136/bmjopen-2016-012545">Borah et ses coauteurs (BMJ Open, 2017)</a> ont estimé à 67,3 semaines en moyenne le délai entre l'enregistrement d'une revue systématique dans PROSPERO et sa publication ; ce chiffre n'alimente pas le calculateur.</li>
+</ul>
+<h2 id="quels-gains-peut-on-attribuer-a-evidaxo">Quels gains peut-on attribuer à Evidaxo ?</h2>
+<p>Aucun gain de temps n’a été mesuré chez des clients d’Evidaxo. Pour préparer un essai sur données fictives, chronométrez le suivi d’une substance, le rapprochement des publications avec les produits et la consignation d’une décision. Le classeur permet de comparer ces tâches avec n’importe quel outil.</p>
+<h2 id="questions-frequentes">Questions fréquentes</h2>
+<h3 id="comment-interpreter-un-roi-positif-sans-baisse-de-depenses">Comment interpréter un ROI positif sans baisse de dépenses ?</h3>
+<p>Exemple fictif sur un an : 12 000 € de temps réemployé pour 10 000 € de coût complet donnent un ROI estimé à 20 %. Si les salaires et les abonnements restent identiques, ce gain représente une capacité de travail supplémentaire. Documentez les tâches réalisées grâce aux heures libérées.</p>
+<h3 id="quel-roi-attendre-dune-plateforme-de-veille">Quel ROI attendre d'une plateforme de veille ?</h3>
+<p>Aucun chiffre général fiable ne vous est proposé ici. Le vôtre dépend de vos tâches, de l'adoption et du temps de vérification.</p>
+<h3 id="peut-on-compter-le-temps-libere-comme-une-economie">Peut-on compter le temps libéré comme une économie ?</h3>
+<p>Seulement s'il évite une dépense, par exemple une prestation externe. Sinon, c'est de la capacité : valorisez-la avec un taux de réemploi et dites à quoi elle servira.</p>
+<h3 id="faut-il-inclure-le-risque-evite">Faut-il inclure le risque évité ?</h3>
+<p>Présentez le risque évité sur une ligne distincte du ROI principal. Documentez le scénario, les probabilités avant et après le projet et la personne qui a estimé le coût de l’incident.</p>
+<h3 id="sur-combien-dannees-calculer">Sur combien d'années calculer ?</h3>
+<p>Trois ans dans l'exemple, pour absorber les coûts initiaux. Alignez l'horizon sur la durée d'engagement et la règle de votre direction financière.</p>
+<h2 id="tester-le-calcul-avec-et-sans-reemploi-du-temps">Tester le calcul avec et sans réemploi du temps</h2>
+<p><strong>Prochaine action.</strong> Dans le <a href="calculateur-roi.xlsx">calculateur de ROI</a>, testez d’abord un taux de réemploi nul, puis le taux observé pendant le pilote. Comparez les résultats avant d’ajouter une hypothèse de risque évité.</p>
+<p>Révision éditoriale du <time datetime="2026-12-27">27.12.2026</time>.</p>
+<h2 id="sources">Sources</h2>
+<p>Consultées le 23 décembre 2026.</p>
+<ol>
+<li>Borah R. et al. (2017), Analysis of the time and workers needed to conduct systematic reviews of medical interventions using data from the PROSPERO registry, <em>BMJ Open</em>, PMID 28242767. <a href="https://doi.org/10.1136/bmjopen-2016-012545">DOI 10.1136/bmjopen-2016-012545</a></li>
+</ol>
+<p>Les autres chiffres sont des hypothèses construites pour l'exemple.</p>
+<p><em>Dernière vérification : 23 décembre 2026.</em></p></div>
+
+<nav class="guide-return" aria-label="Après ce guide"><a href="/blog/">Tous les guides</a><a href="#top">Haut de page ↑</a></nav>
+</div>
+</article>
+
+
+
+
+<section class="plate on-teal next">
+
+ <h2>Découvrez un exemple <em>de veille</em></h2>
+ <div><p>Créatine · Publication réelle, dossier fictif. Sans inscription.</p>
+
+ <a class="action" href="/espace/?demo=nutrition&amp;visite=1">Lancer la démo <i aria-hidden="true">↑</i></a></div>
+</section>
+</main>
+<footer class="site-footer" data-mega>
+ <div class="mega-top" id="contact">
+  <div class="mega-cta"><h2 id="contact-title">Parlons de <em>votre prochaine revue</em></h2>
+   <p>Vingt minutes pour tester Evidaxo sur une question de votre équipe, à partir de sources publiques.</p>
+   <div class="actions"><a class="action" href="mailto:contact@evidaxo.com?subject=Evidaxo%20%E2%80%94%20d%C3%A9mo%20de%2020%20minutes" data-event="booking_click">Demander une démo de 20 min <b aria-hidden="true">→</b></a><a class="plain" href="/assets/essai/parcours.html">Voir toutes les démos</a></div>
+  </div>
+  <nav class="mega-links" aria-label="Plan du site">
+   <div><a class="mega-title" href="/modules/">Plateforme</a><a href="/modules/veille-scientifique/">Veille scientifique</a><a href="/modules/copilote/">Copilote</a><a href="/modules/revue-scientifique/">Revue scientifique</a><a href="/modules/academie/">Académie</a><a href="/modules/radar-et-impacts/">Radar et impacts</a><a href="/modules/gouvernance/">Gouvernance</a><a href="/modules/bibliotheque/">Bibliothèque</a><a href="/modules/veille-innovation/">Veille innovation</a><a href="/dashboard.html?visite=1#plateforme">Tableau de bord</a><a href="/#tarifs">Tarifs</a></div>
+   <div><a class="mega-title" href="/secteurs/">Solutions</a><a href="/secteurs/micronutrition/">Micronutrition</a><a href="/secteurs/pharmaceutique/">Pharmaceutique</a><a href="/secteurs/dermocosmetique/">Dermocosmétique</a><a href="/secteurs/ingredients/">Fabricants d’ingrédients</a><a href="/secteurs/recherche-scientifique/">Recherche scientifique</a><a href="/besoins/">Cas d’usage</a></div>
+   <div><strong class="mega-title">Ressources</strong><a href="/roi/">Simulateur ROI</a><a href="/assets/essai/pilote.html">Évaluer un pilote</a><a href="/blog/">Blog</a><a href="/sources/">Sources scientifiques</a><a href="/#faq">Questions fréquentes</a></div>
+   <div><strong class="mega-title">Entreprise</strong><a href="/">Evidaxo</a><a href="/contact/">Contact</a><a href="https://www.linkedin.com/company/evidaxo/" rel="noopener noreferrer">LinkedIn</a><a href="/conditions-utilisation/">Conditions d’utilisation</a></div>
+   <div><strong class="mega-title">Confiance et sécurité</strong><a href="/ia/">IA et contrôle humain</a><a href="/securite/">Sécurité</a><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Données personnelles</a><a href="/cookies/">Cookies et traceurs</a><button type="button" data-cookie-settings hidden>Gérer mes cookies</button></div>
+  </nav>
+ </div>
+ <div class="mega-contact"><a class="access-score" href="/accessibilite/#mesure">Accessibilité de l’accueil <span>Lighthouse · 100/100</span></a><a href="#top">Haut de page ↑</a></div>
+ <span class="wordmark" aria-hidden="true">Evidaxo</span>
+</footer>
+<script type="module" src="/assets/produit/mesure.js"></script>
+
+</body></html>

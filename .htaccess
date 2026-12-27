@@ -34,5 +34,13 @@ RewriteRule ^e/[a-z_]+$ - [R=204,L]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteCond %{REQUEST_FILENAME}/index.html !-f
 RewriteRule ^ - [F,L]
+# Only the seven reviewed attachments for the launch guides.
+RewriteRule ^blog/allegations-botaniques-2027-arret-cjue-c-386-23/checklist-audit-allegations-botaniques\.pdf$ - [L]
+RewriteRule ^blog/veille-scientifique-reglementaire-laboratoire/modele-plan-veille\.pdf$ - [L]
+RewriteRule ^blog/veille-scientifique-reglementaire-laboratoire/modele-plan-veille\.xlsx$ - [L]
+RewriteRule ^blog/identifier-ingredients-risque-scientifique-reglementaire/matrice-risques-ingredients\.xlsx$ - [L]
+RewriteRule ^blog/ia-veille-scientifique-7-erreurs-decision-rd/checklist-validation-reponse-ia\.pdf$ - [L]
+RewriteRule ^blog/ia-veille-scientifique-7-erreurs-decision-rd/checklist-validation-reponse-ia\.xlsx$ - [L]
+RewriteRule ^blog/calculer-roi-plateforme-veille-scientifique-reglementaire/calculateur-roi\.xlsx$ - [L]
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule !\.(html|css|js|json|webp|svg|jpg|mp4|woff2|txt|xml)$ - [F,L,NC]

@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <link rel="canonical" href="https://evidaxo.com/blog/surveiller-100-ingredients-pubmed-efsa/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Evidaxo">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Surveiller 100 ingrédients avec PubMed et l’EFSA · Evidaxo">
+  <meta property="og:description" content="Construisez vos alertes par ingrédient, repérez les doublons et testez les requêtes sur des publications connues avant d’étendre la veille.">
+  <meta property="og:url" content="https://evidaxo.com/blog/surveiller-100-ingredients-pubmed-efsa/">
+  <meta property="og:image" content="https://evidaxo.com/blog/surveiller-100-ingredients-pubmed-efsa/linkedin.webp">
+  <meta property="og:image:alt" content="Rangées de petits bocaux d&#x27;ingrédients et un carnet sur une paillasse de laboratoire (illustration générée par IA)">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://evidaxo.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://evidaxo.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Surveiller 100 ingrédients avec PubMed et l’EFSA", "item": "https://evidaxo.com/blog/surveiller-100-ingredients-pubmed-efsa/"}]}, {"@type": "Article", "headline": "Comment surveiller 100 ingrédients avec PubMed et l’EFSA ?", "description": "Construisez vos alertes par ingrédient, repérez les doublons et testez les requêtes sur des publications connues avant d’étendre la veille.", "mainEntityOfPage": "https://evidaxo.com/blog/surveiller-100-ingredients-pubmed-efsa/", "publisher": {"@type": "Organization", "name": "Evidaxo"}, "image": "https://evidaxo.com/blog/surveiller-100-ingredients-pubmed-efsa/hero.webp", "inLanguage": "fr", "articleSection": "Veille et méthode", "author": {"@type": "Organization", "name": "Équipe Evidaxo", "url": "https://evidaxo.com/"}, "datePublished": "2026-12-27", "citation": ["https://pubmed.ncbi.nlm.nih.gov/help/", "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=0&term=curcumin+OR+turmeric+OR+%22Curcuma+longa%22", "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=0&term=%22Retracted+Publication%22%5Bpt%5D+AND+curcumin", "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/", "http://data.europa.eu/eli/reg/2022/860/oj", "https://connect.efsa.europa.eu/RM/sfc/servlet.shepherd/document/download/069Tk00000K6q6rIAB"], "dateModified": "2026-12-27"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Comment reprendre la veille quand un ingrédient change de nom ?", "acceptedAnswer": {"@type": "Answer", "text": "Conservez l’ancien nom et sa période d’usage. Comparez les résultats de l’ancienne requête et de la nouvelle sur la même période. Examinez les références présentes dans une seule liste avant de modifier l’alerte."}}, {"@type": "Question", "name": "Faut-il surveiller les 100 ingrédients au même rythme ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Suivez chaque semaine les ingrédients exposés ou sensibles, et les autres chaque mois. La collecte automatique peut rester hebdomadaire pour tous."}}, {"@type": "Question", "name": "Les alertes PubMed suffisent-elles ?", "acceptedAnswer": {"@type": "Answer", "text": "Elles couvrent une partie de la littérature. Elles ne couvrent ni le droit, ni les alertes de sécurité, ni les consultations."}}, {"@type": "Question", "name": "Comment savoir si une requête oublie des articles ?", "acceptedAnswer": {"@type": "Answer", "text": "Constituez un jeu de références connues et vérifiez qu'elle les retrouve. Refaites le test après chaque modification."}}, {"@type": "Question", "name": "Une IA peut-elle remplacer la lecture ?", "acceptedAnswer": {"@type": "Answer", "text": "Elle peut aider à trier et à résumer avec renvoi à la source. La qualification d'un signal et la décision restent humaines."}}], "@id": "https://evidaxo.com/blog/surveiller-100-ingredients-pubmed-efsa/#questions-frequentes"}]}</script>
+  <meta name="pe-showcase" content="1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Surveiller 100 ingrédients avec PubMed et l’EFSA · Evidaxo</title>
+  <meta name="description" content="Construisez vos alertes par ingrédient, repérez les doublons et testez les requêtes sur des publications connues avant d’étendre la veille.">
+  <meta name="theme-color" content="#f7f5fb">
+  <link rel="icon" href="/assets/favicon.svg">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/type.css">
+<link rel="stylesheet" href="/assets/essai/style.css">
+  <link rel="stylesheet" href="/assets/produit/commun.css">
+  <link rel="stylesheet" href="/assets/produit/scenes.css">
+  <link rel="stylesheet" href="/assets/produit/pages.css">
+  <script type="module" src="/assets/produit/pages.js"></script>
+<link rel="stylesheet" href="/assets/consent/silktide-consent-manager.css"><link rel="stylesheet" href="/assets/consent/evidaxo.css"><script defer src="/assets/consent/silktide-consent-manager.js"></script><script defer data-ga="G-B7XPEJWT6K" data-clarity="zzbpxxjjar" src="/assets/consent/evidaxo.js"></script></head>
+<body id="top" class="discovery" data-group="blog" data-entry="surveiller-100-ingredients-pubmed-efsa">
+<a class="skip" href="#principal">Aller au contenu</a>
+<main>
+<div class="frame opening short">
+<header class="product-header">
+ <a class="brand" href="/" aria-label="Evidaxo, accueil"><img src="/assets/favicon.svg" width="32" height="32" alt="">Evi<span>daxo</span></a>
+ <nav id="links" aria-label="Navigation principale">
+
+  <div class="nav-section">
+   <a href="/secteurs/">Secteurs</a>
+   <button type="button" class="disclosure" hidden aria-label="Sous-menu Secteurs" aria-controls="nav-secteurs" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+   <div id="nav-secteurs" class="flyout" hidden>
+    <a href="/secteurs/micronutrition/"><img src="/assets/produit/pictos/nutrition.svg" alt="" width="32" height="32">Micronutrition</a><a href="/secteurs/pharmaceutique/"><img src="/assets/produit/pictos/pharma.svg" alt="" width="32" height="32">Pharmaceutique</a><a href="/secteurs/dermocosmetique/"><img src="/assets/produit/pictos/dermo.svg" alt="" width="32" height="32">Dermocosmétique</a><a href="/secteurs/ingredients/"><img src="/assets/produit/pictos/ingredients.svg" alt="" width="32" height="32">Fabricants d’ingrédients</a><a href="/secteurs/recherche-scientifique/"><img src="/assets/produit/pictos/innovation.svg" alt="" width="32" height="32">Recherche scientifique</a>
+    <a class="nav-all" href="/secteurs/">Tous les secteurs <span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+
+  <div class="nav-section">
+   <a href="/modules/">Fonctionnalités</a>
+   <button type="button" class="disclosure" hidden aria-label="Sous-menu Fonctionnalités" aria-controls="nav-modules" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+   <div id="nav-modules" class="flyout" hidden>
+    <a href="/modules/veille-scientifique/"><img src="/assets/produit/pictos/veille.svg" alt="" width="32" height="32">Veille scientifique</a><a href="/modules/copilote/"><img src="/assets/produit/pictos/copilote.svg" alt="" width="32" height="32">Copilote</a><a href="/modules/revue-scientifique/"><img src="/assets/produit/pictos/revue.svg" alt="" width="32" height="32">Revue scientifique</a><a href="/modules/academie/"><img src="/assets/produit/pictos/academie.svg" alt="" width="32" height="32">Académie</a><a href="/modules/radar-et-impacts/"><img src="/assets/produit/pictos/radar.svg" alt="" width="32" height="32">Radar et impacts</a><a href="/modules/gouvernance/"><img src="/assets/produit/pictos/gouvernance.svg" alt="" width="32" height="32">Gouvernance</a><a href="/modules/bibliotheque/"><img src="/assets/produit/pictos/bibliotheque.svg" alt="" width="32" height="32">Bibliothèque</a><a href="/modules/veille-innovation/"><img src="/assets/produit/pictos/innovation.svg" alt="" width="32" height="32">Veille innovation</a>
+    <a class="nav-all" href="/modules/">Toutes les fonctionnalités <span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+
+  <a href="/#tarifs">Tarifs</a>
+  <a href="/blog/" aria-current="true">Blog</a>
+
+ </nav>
+ <a href="mailto:contact@evidaxo.com?subject=Evidaxo%20%E2%80%94%20d%C3%A9mo%20de%2020%20minutes" class="login" data-event="booking_click">Demander une démo <span data-glyph="arrow-up-right" aria-hidden="true">↗</span></a>
+ <button type="button" aria-controls="links" aria-expanded="false" aria-label="Menu" class="menu"><span data-glyph="menu">☰</span></button>
+</header>
+
+<div class="opening-in" id="principal">
+<div class="crumb"><a href="/">Accueil</a> / <a href="/blog/">Blog</a><span> / Surveiller 100 ingrédients avec PubMed et l’EFSA</span></div>
+
+<div class="post-head">
+ <div>
+  <small class="proof-label">Veille et méthode · 10 min de lecture</small>
+  <h1>Comment surveiller 100 ingrédients avec PubMed et l’EFSA ?</h1>
+  <p class="post-lead">Construisez vos alertes par ingrédient, repérez les doublons et testez les requêtes sur des publications connues avant d’étendre la veille.</p>
+
+  <p class="byline">Par Équipe Evidaxo · Relu par Équipe Evidaxo<br>Rédaction assistée par IA · Publié le <time datetime="2026-12-27">27 décembre 2026</time></p>
+
+ </div>
+ <figure class="cover"><img src="/blog/surveiller-100-ingredients-pubmed-efsa/hero.webp" alt="Rangées de petits bocaux d&#x27;ingrédients et un carnet sur une paillasse de laboratoire (illustration générée par IA)" width="1024" height="576" fetchpriority="high"><figcaption>Illustration générée par IA</figcaption></figure>
+</div>
+
+</div>
+</div>
+
+<article aria-label="Comment surveiller 100 ingrédients avec PubMed et l’EFSA ?">
+
+<div class="plate post">
+<div style="overflow-wrap:anywhere"><p>Pour surveiller 100 ingrédients, créez une fiche par substance avec ses synonymes, ses formes et les produits concernés. Testez les requêtes PubMed sur des références déjà connues. Suivez séparément les avis de l’EFSA, puis regroupez les résultats par ingrédient pour décider quels signaux méritent une lecture approfondie.</p>
+
+<blockquote>
+<p><strong>Les points essentiels</strong></p>
+<ul>
+<li>Un ingrédient a plusieurs noms : la liste des synonymes conditionne tout le reste.</li>
+<li>Le dédoublonnage repose d'abord sur les identifiants (PMID, DOI, numéro d'acte).</li>
+<li>Le type d'étude oriente la lecture, sans suffire à juger la qualité.</li>
+<li>Deux résultats opposés se comparent avant de se trancher.</li>
+<li>La priorité dépend du signal <strong>et</strong> de l'exposition du portefeuille.</li>
+</ul>
+</blockquote>
+<h2 id="sommaire">Sommaire</h2>
+<ol>
+<li><a href="#combien-de-temps-prend-une-surveillance-manuelle">Combien de temps prend une surveillance manuelle ?</a></li>
+<li><a href="#construire-le-referentiel-des-synonymes">Construire le référentiel des synonymes</a></li>
+<li><a href="#collecter-les-alertes-pubmed-et-les-avis-de-lefsa">Collecter les alertes PubMed et les avis de l’EFSA</a></li>
+<li><a href="#regrouper-les-notices-sans-perdre-les-liens-avec-les-ingredients">Regrouper les notices sans perdre les liens avec les ingrédients</a></li>
+<li><a href="#classer-les-preuves">Classer les preuves</a></li>
+<li><a href="#traiter-les-contradictions">Traiter les contradictions</a></li>
+<li><a href="#prioriser-les-alertes">Prioriser les alertes</a></li>
+<li><a href="#bilan-dune-semaine-de-surveillance-de-100-ingredients">Bilan d’une semaine de surveillance de 100 ingrédients</a></li>
+<li><a href="#mettre-en-place-en-six-etapes">Mettre en place en six étapes</a></li>
+<li><a href="#limites-et-incertitudes">Limites et incertitudes</a></li>
+<li><a href="#suivre-les-synonymes-et-les-corrections-dans-evidaxo">Suivre les synonymes et les corrections dans Evidaxo</a></li>
+<li><a href="#questions-frequentes">Questions fréquentes</a></li>
+<li><a href="#mesurer-la-couverture-des-alertes">Mesurer la couverture des alertes</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+<h2 id="combien-de-temps-prend-une-surveillance-manuelle">Combien de temps prend une surveillance manuelle ?</h2>
+<p>Faisons une hypothèse <strong>fictive</strong> : 100 ingrédients, deux sources, une vérification hebdomadaire de 6 minutes par recherche. Cela représente 100 × 2 × 6 = 1 200 minutes, soit 20 heures par semaine, avant la moindre lecture. Remplacez ces chiffres par les vôtres.</p>
+<p>Le volume est aussi en cause. Au 23 décembre 2026, une recherche PubMed sur <code>berberine</code> renvoie 10 612 notices. Personne ne les relit chaque semaine ; on veut les <strong>nouveautés pertinentes</strong>.</p>
+<p>S'ajoutent des défauts moins visibles : requêtes différentes selon la personne, résultats non datés, aucune trace de ce qui a été écarté.</p>
+<h2 id="construire-le-referentiel-des-synonymes">Construire le référentiel des synonymes</h2>
+<p>Chaque ingrédient a besoin d'une fiche : nom usuel, nom latin, partie de plante, formes chimiques, noms commerciaux, langues, et termes à exclure.</p>
+<p>Mesure réelle, relevée le 23 décembre 2026 avec l'API E-utilities de PubMed :</p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Requête</th>
+<th scope="col" role="columnheader">Notices</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Requête</span><code>curcumin</code></td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Notices</span>30 259</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Requête</span><code>turmeric</code></td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Notices</span>9 906</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Requête</span><code>"Curcuma longa"</code></td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Notices</span>4 232</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Requête</span><code>curcumin OR turmeric OR "Curcuma longa"</code></td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Notices</span>34 642</td>
+</tr>
+</tbody>
+</table></div>
+<p>Partir de <code>turmeric</code> seul laisse de côté la majorité de ces notices. À l'inverse, élargir ajoute du bruit : la curcumine isolée et un extrait de rhizome ne sont pas la même préparation.</p>
+<p>PubMed transforme en partie la saisie (correspondance automatique des termes). L'API renvoie la traduction exécutée, qu'il faut relire et archiver :</p>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code class="language-bash">curl -s &quot;https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&amp;retmode=json&amp;retmax=0&amp;term=turmeric&quot;
+</code></pre>
+<p>Au moment de la mesure, <code>turmeric</code> était étendu entre autres à <code>"curcuma"[MeSH Terms]</code> et <code>"turmeric extract"[Supplementary Concept]</code>.</p>
+<p>Pour ne relever que les nouveautés, filtrez sur la date d'entrée dans PubMed, ici les sept derniers jours :</p>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code class="language-bash">curl -s &quot;https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&amp;retmode=json&amp;term=turmeric&amp;datetype=edat&amp;reldate=7&quot;
+</code></pre>
+<p>Sans clé d'API, le service annonçait au moment du test une limite de 3 (en-tête de réponse <code>X-RateLimit-Limit</code>). Avec 100 ingrédients, espacez les appels, à 3 au plus par seconde, et vérifiez les conditions d'usage de NCBI.</p>
+<h2 id="collecter-les-alertes-pubmed-et-les-avis-de-lefsa">Collecter les alertes PubMed et les avis de l’EFSA</h2>
+<p><img style="max-width:100%;height:auto" src="infographic-01.webp" alt="Chaîne de traitement en six étapes avec volumes fictifs : 640 résultats réduits à 9 lectures expertes" width="1200" height="900" loading="lazy"></p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Flux</th>
+<th scope="col" role="columnheader">Source</th>
+<th scope="col" role="columnheader">Rythme proposé</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Flux</span>Littérature</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Source</span>PubMed (alerte, flux RSS ou E-utilities)</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Rythme proposé</span>Hebdomadaire</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Flux</span>Évaluations</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Source</span>EFSA Journal, consultations, comptes rendus</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Rythme proposé</span>Hebdomadaire</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Flux</span>Droit</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Source</span>Journal officiel de l'UE, textes consolidés</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Rythme proposé</span>Hebdomadaire</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Flux</span>Alertes</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Source</span>RASFF, autorités nationales</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Rythme proposé</span>Quotidien à hebdomadaire</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Flux</span>Intégrité</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Source</span>Crossref et Retraction Watch, PubMed</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Rythme proposé</span>Hebdomadaire</td>
+</tr>
+</tbody>
+</table></div>
+<p>Les rythmes sont des propositions. Pour les ingrédients, ajoutez au flux réglementaire le nom de la plante : un acte peut viser une espèce sans citer votre nom commercial. Pour PubMed, vérifiez l’interprétation des termes dans Search Details en suivant l’<a href="https://pubmed.ncbi.nlm.nih.gov/help/">aide de la National Library of Medicine</a>. Conservez pour chaque exécution la requête, la date et le nombre de résultats. Une collecte qui renvoie zéro doit se distinguer d'une collecte en panne.</p>
+<h2 id="regrouper-les-notices-sans-perdre-les-liens-avec-les-ingredients">Regrouper les notices sans perdre les liens avec les ingrédients</h2>
+<p>Le même article revient par plusieurs requêtes et plusieurs ingrédients. Fusionnez la notice, pas les liens : une publication peut concerner deux ingrédients.</p>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code class="language-python">def dedup(records):
+    &quot;&quot;&quot;Return (publications, review). Identifier conflicts are never merged silently.&quot;&quot;&quot;
+    seen, out, review = {}, [], []
+    for r in records:
+        pmid = r.get(&quot;pmid&quot;)
+        keys = [(&quot;pmid&quot;, pmid), (&quot;doi&quot;, (r.get(&quot;doi&quot;) or &quot;&quot;).strip().lower())]
+        keys = [key for key in keys if key[1]]
+        matches = {id(seen[key]): seen[key] for key in keys if key in seen}
+        hit = next(iter(matches.values()), None)
+        conflict = len(matches) &gt; 1 or bool(
+            hit and pmid and hit.get(&quot;pmid&quot;) and pmid != hit[&quot;pmid&quot;]
+        )
+        if conflict or not keys:
+            review.append(r)  # manual review
+            continue
+        if hit is None:
+            hit = {**r, &quot;ingredients&quot;: set()}
+            out.append(hit)
+        elif pmid and not hit.get(&quot;pmid&quot;):
+            hit[&quot;pmid&quot;] = pmid
+        hit[&quot;ingredients&quot;].add(r[&quot;ingredient&quot;])
+        for key in keys:
+            seen[key] = hit
+    return out, review
+</code></pre>
+<p>Ce code est un point de départ. Il place dans <code>review</code> les conflits d'identifiants (un même DOI pour deux PMID, ou une notice qui relie deux entrées distinctes) et les notices sans identifiant : une personne les traite. Il dépend de l'ordre d'arrivée et ne fusionne pas rétroactivement. Une rectification ou une rétractation n'est pas un doublon : reliez-la à l'article d'origine.</p>
+<p>Sur ce dernier point, une recherche PubMed <code>"Retracted Publication"[pt] AND curcumin</code> renvoyait 171 notices au 23 décembre 2026. Le filtre ne dit rien de la qualité des autres articles.</p>
+<h2 id="classer-les-preuves">Classer les preuves</h2>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Catégorie</th>
+<th scope="col" role="columnheader">Contenu</th>
+<th scope="col" role="columnheader">Usage prudent</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Catégorie</span>Acte et décision</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contenu</span>Règlement, décision de justice</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Usage prudent</span>Obligation : lire la portée et les dates</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Catégorie</span>Avis d'autorité</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contenu</span>Évaluation collective</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Usage prudent</span>Signal fort, sans effet juridique propre</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Catégorie</span>Synthèse</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contenu</span>Revue systématique, méta-analyse</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Usage prudent</span>Vérifier les études incluses et leur qualité</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Catégorie</span>Essai clinique</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contenu</span>Étude interventionnelle</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Usage prudent</span>Comparer préparation, dose, population</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Catégorie</span>Observationnel et cas</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contenu</span>Cohortes, rapports de cas</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Usage prudent</span>Signal de sécurité, causalité à évaluer</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Catégorie</span>Préclinique</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contenu</span>Animal, in vitro</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Usage prudent</span>Hypothèse, pas un effet chez l'homme</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Catégorie</span>Intégrité</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Contenu</span>Correction, rétractation, préoccupation</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Usage prudent</span>Revoir toutes les conclusions liées</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ces catégories orientent le tri. Une méta-analyse mal conduite peut valoir moins qu'un essai solide, et un rapport de cas peut justifier une action de sécurité.</p>
+<h2 id="traiter-les-contradictions">Traiter les contradictions</h2>
+<p>Avant de conclure à une contradiction, comparez dans cet ordre : préparation, dose, durée, population, critère mesuré, plan d'étude, financement déclaré, corrections. Souvent, les deux résultats ne portent pas sur la même chose.</p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Situation</th>
+<th scope="col" role="columnheader">Conduite</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Situation</span>Préparations différentes</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Conduite</span>Ne pas fusionner ; rattacher chacune à ses produits</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Situation</span>Essais comparables, résultats opposés</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Conduite</span>Noter l'incertitude, ne pas choisir le résultat favorable</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Situation</span>Signal de sécurité contre essais rassurants</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Conduite</span>Traiter le signal : un essai de petite taille n'est pas conçu pour détecter un effet rare</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Situation</span>Projet d'avis contre avis final</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Conduite</span>Le plus récent adopté prévaut ; conserver l'historique</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sur les monacolines, les considérants du règlement (UE) 2022/860 rapportent ce raisonnement de l'EFSA : des essais de taille limitée, non conçus pour détecter les effets indésirables, ne pouvaient écarter les cas rapportés.</p>
+<h2 id="prioriser-les-alertes">Prioriser les alertes</h2>
+<p><img style="max-width:100%;height:auto" src="infographic-02.webp" alt="Grille de priorisation P1 à P4 selon la nature du signal et l&#x27;exposition du portefeuille" width="1200" height="900" loading="lazy"></p>
+<p>Deux axes suffisent au départ.</p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader"></th>
+<th scope="col" role="columnheader">Produit commercialisé</th>
+<th scope="col" role="columnheader">Projet en développement</th>
+<th scope="col" role="columnheader">Ingrédient non utilisé</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key"></span>Acte applicable, alerte ou <strong>signal de sécurité</strong>, y compris rapport de cas, génotoxicité, cancérogénicité ou toxicité animale</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Produit commercialisé</span>P1</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Projet en développement</span>P1</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ingrédient non utilisé</span>P3</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key"></span>Avis d'autorité ou rétractation liée à un dossier</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Produit commercialisé</span>P1</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Projet en développement</span>P2</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ingrédient non utilisé</span>P3</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key"></span>Synthèse ou essai modifiant une conclusion</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Produit commercialisé</span>P2</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Projet en développement</span>P2</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ingrédient non utilisé</span>P4</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key"></span>Préclinique sans enjeu de sécurité, ou bruit</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Produit commercialisé</span>P4</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Projet en développement</span>P4</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ingrédient non utilisé</span>P4</td>
+</tr>
+</tbody>
+</table></div>
+<p>Un résultat préclinique n'est pas du bruit lorsqu'il porte sur la sécurité. Deux exemples relèvent de la première ligne : la génotoxicité in vitro relevée dans le projet d'avis de l'EFSA sur la <a href="/blog/berberine-risques-scientifiques-reglementaires-efsa/">berbérine</a>, et la cancérogénicité chez le rongeur pour <em>Hydrastis canadensis</em>.</p>
+<p><strong>P1</strong> : lecture sous 1 jour ouvré. <strong>P2</strong> : sous 5 jours. <strong>P3</strong> : revue mensuelle. <strong>P4</strong> : archivage avec motif. Ces délais sont des choix internes. Une règle automatique propose la priorité ; une personne la confirme. Tirez chaque mois un échantillon des P4 pour vérifier qu'aucun signal utile n'y dort.</p>
+<p>Pour noter la gravité d'un signal, voir la <a href="/blog/identifier-ingredients-risque-scientifique-reglementaire/">matrice de risque par ingrédient</a>. Pour les rôles et le registre, voir la <a href="/blog/veille-scientifique-reglementaire-laboratoire/">méthode de veille</a> ; pour l'usage de l'IA sur PubMed, voir <a href="/blog/pubmed-ia-reponses-scientifiques-verifiables/">les réponses vérifiables</a>.</p>
+<h2 id="bilan-dune-semaine-de-surveillance-de-100-ingredients">Bilan d’une semaine de surveillance de 100 ingrédients</h2>
+<p>Les ingrédients, les volumes et les références de cette semaine type sont fictifs.</p>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Étape (semaine type)</th>
+<th scope="col" role="columnheader">Nombre</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Étape (semaine type)</span>Ingrédients suivis</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Nombre</span>100</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Étape (semaine type)</span>Résultats bruts</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Nombre</span>640</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Étape (semaine type)</span>Après dédoublonnage</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Nombre</span>410</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Étape (semaine type)</span>Après exclusion motivée (hors périmètre)</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Nombre</span>120</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Étape (semaine type)</span>Liés à un produit ou un projet</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Nombre</span>34</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Étape (semaine type)</span>P1 et P2 à lire par un expert</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Nombre</span>9</td>
+</tr>
+</tbody>
+</table></div>
+<div class="t" tabindex="0" role="region" aria-label="Tableau"><table class="compact-table" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Alerte fictive</th>
+<th scope="col" role="columnheader">Ingrédient</th>
+<th scope="col" role="columnheader">Nature</th>
+<th scope="col" role="columnheader">Priorité</th>
+<th scope="col" role="columnheader">Décision</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Alerte fictive</span>F-01</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ingrédient</span>Plante A</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Nature</span>Avis d'autorité, 2 produits en vente</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Priorité</span>P1</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Décision</span>Réunion dans la journée</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Alerte fictive</span>F-02</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ingrédient</span>Minéral B</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Nature</span>Deux essais opposés, doses différentes</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Priorité</span>P2</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Décision</span>Rattacher séparément, pas de changement</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Alerte fictive</span>F-03</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ingrédient</span>Extrait C</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Nature</span>Rétractation d'une étude citée dans un argumentaire</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Priorité</span>P1</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Décision</span>Suspendre la référence, revoir le support</td>
+</tr>
+<tr role="row">
+<td role="cell"><span aria-hidden="true" class="cell-key">Alerte fictive</span>F-04</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Ingrédient</span>Nutriment D</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Nature</span>Étude in vitro d'efficacité, sans signal de sécurité</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Priorité</span>P4</td>
+<td role="cell"><span aria-hidden="true" class="cell-key">Décision</span>Archiver avec motif</td>
+</tr>
+</tbody>
+</table></div>
+<p>Dans ce scénario, l'expert lit en priorité 9 éléments au lieu de 640 ; s'y ajoutent la revue mensuelle des P3 et le contrôle par échantillon des P4. Cette réduction n'a de valeur que si les exclusions sont contrôlées.</p>
+<h2 id="mettre-en-place-en-six-etapes">Mettre en place en six étapes</h2>
+<ol>
+<li><strong>Dresser</strong> la liste des ingrédients et les relier aux références.</li>
+<li><strong>Rédiger</strong> les synonymes pour les dix plus exposés, tester chaque requête, lire sa traduction.</li>
+<li><strong>Automatiser</strong> la collecte et le dédoublonnage.</li>
+<li><strong>Écrire</strong> les règles d'exclusion et de priorité.</li>
+<li><strong>Mesurer</strong> pendant quatre semaines : volume, temps de lecture, oublis retrouvés par une autre voie.</li>
+<li><strong>Étendre</strong> par lots de vingt ingrédients, en ajustant les requêtes.</li>
+</ol>
+<h2 id="limites-et-incertitudes">Limites et incertitudes</h2>
+<ul>
+<li>Les comptes PubMed varient dans le temps et selon la requête ; ils ne mesurent pas la qualité.</li>
+<li>PubMed ne couvre pas toute la littérature, et les métadonnées peuvent être incomplètes.</li>
+<li>Certaines sources n'offrent pas d'export simple : un contrôle manuel demeure.</li>
+<li>Le code présenté est illustratif et n'est pas celui d'un produit.</li>
+<li>L'exemple et les volumes du scénario sont fictifs.</li>
+</ul>
+<h2 id="suivre-les-synonymes-et-les-corrections-dans-evidaxo">Suivre les synonymes et les corrections dans Evidaxo</h2>
+<p>La version d’essai d’Evidaxo suit les substances et leurs synonymes déclarés. Elle relie les publications aux produits et signale les corrections ou rétractations repérées dans les métadonnées publiques. Le classement automatique sur deux axes et la couverture des sources réglementaires restent à développer. Le gain de temps reste à mesurer.</p>
+<h2 id="questions-frequentes">Questions fréquentes</h2>
+<h3 id="comment-reprendre-la-veille-quand-un-ingredient-change-de-nom">Comment reprendre la veille quand un ingrédient change de nom ?</h3>
+<p>Conservez l’ancien nom et sa période d’usage. Comparez les résultats de l’ancienne requête et de la nouvelle sur la même période. Examinez les références présentes dans une seule liste avant de modifier l’alerte.</p>
+<h3 id="faut-il-surveiller-les-100-ingredients-au-meme-rythme">Faut-il surveiller les 100 ingrédients au même rythme ?</h3>
+<p>Non. Suivez chaque semaine les ingrédients exposés ou sensibles, et les autres chaque mois. La collecte automatique peut rester hebdomadaire pour tous.</p>
+<h3 id="les-alertes-pubmed-suffisent-elles">Les alertes PubMed suffisent-elles ?</h3>
+<p>Elles couvrent une partie de la littérature. Elles ne couvrent ni le droit, ni les alertes de sécurité, ni les consultations.</p>
+<h3 id="comment-savoir-si-une-requete-oublie-des-articles">Comment savoir si une requête oublie des articles ?</h3>
+<p>Constituez un jeu de références connues et vérifiez qu'elle les retrouve. Refaites le test après chaque modification.</p>
+<h3 id="une-ia-peut-elle-remplacer-la-lecture">Une IA peut-elle remplacer la lecture ?</h3>
+<p>Elle peut aider à trier et à résumer avec renvoi à la source. La qualification d'un signal et la décision restent humaines.</p>
+<h2 id="mesurer-la-couverture-des-alertes">Mesurer la couverture des alertes</h2>
+<p><strong>Prochaine action.</strong> Sur dix ingrédients, <a href="https://evidaxo.com/blog/creer-alerte-pubmed/">créez une alerte PubMed que l’équipe pourra reprendre</a>. Après quatre semaines, comptez les références uniques et les études connues qui manquent.</p>
+<p>Révision éditoriale du <time datetime="2026-12-27">27.12.2026</time>.</p>
+<h2 id="sources">Sources</h2>
+<p>Consultées le 23 décembre 2026.</p>
+<ol>
+<li>NLM, <a href="https://pubmed.ncbi.nlm.nih.gov/help/">aide de PubMed</a>.</li>
+<li>PubMed, comptages de l'API ESearch relevés le 23 décembre 2026, par exemple la <a href="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&amp;retmode=json&amp;retmax=0&amp;term=curcumin+OR+turmeric+OR+%22Curcuma+longa%22">requête combinée</a> et la <a href="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&amp;retmode=json&amp;retmax=0&amp;term=%22Retracted+Publication%22%5Bpt%5D+AND+curcumin">requête des notices rétractées</a>.</li>
+<li>Crossref, <a href="https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/">documentation Retraction Watch</a>.</li>
+<li><a href="http://data.europa.eu/eli/reg/2022/860/oj">Règlement (UE) 2022/860</a>.</li>
+<li>EFSA, <a href="https://connect.efsa.europa.eu/RM/sfc/servlet.shepherd/document/download/069Tk00000K6q6rIAB">projet d'avis sur les préparations à berbérine</a>.</li>
+</ol>
+<p><em>Dernière vérification : 23 décembre 2026.</em></p></div>
+
+<nav class="guide-return" aria-label="Après ce guide"><a href="/blog/">Tous les guides</a><a href="#top">Haut de page ↑</a></nav>
+</div>
+</article>
+
+
+
+
+<section class="plate on-teal next">
+
+ <h2>Découvrez un exemple <em>de veille</em></h2>
+ <div><p>Créatine · Publication réelle, dossier fictif. Sans inscription.</p>
+
+ <a class="action" href="/espace/?demo=nutrition&amp;visite=1">Lancer la démo <i aria-hidden="true">↑</i></a></div>
+</section>
+</main>
+<footer class="site-footer" data-mega>
+ <div class="mega-top" id="contact">
+  <div class="mega-cta"><h2 id="contact-title">Parlons de <em>votre prochaine revue</em></h2>
+   <p>Vingt minutes pour tester Evidaxo sur une question de votre équipe, à partir de sources publiques.</p>
+   <div class="actions"><a class="action" href="mailto:contact@evidaxo.com?subject=Evidaxo%20%E2%80%94%20d%C3%A9mo%20de%2020%20minutes" data-event="booking_click">Demander une démo de 20 min <b aria-hidden="true">→</b></a><a class="plain" href="/assets/essai/parcours.html">Voir toutes les démos</a></div>
+  </div>
+  <nav class="mega-links" aria-label="Plan du site">
+   <div><a class="mega-title" href="/modules/">Plateforme</a><a href="/modules/veille-scientifique/">Veille scientifique</a><a href="/modules/copilote/">Copilote</a><a href="/modules/revue-scientifique/">Revue scientifique</a><a href="/modules/academie/">Académie</a><a href="/modules/radar-et-impacts/">Radar et impacts</a><a href="/modules/gouvernance/">Gouvernance</a><a href="/modules/bibliotheque/">Bibliothèque</a><a href="/modules/veille-innovation/">Veille innovation</a><a href="/dashboard.html?visite=1#plateforme">Tableau de bord</a><a href="/#tarifs">Tarifs</a></div>
+   <div><a class="mega-title" href="/secteurs/">Solutions</a><a href="/secteurs/micronutrition/">Micronutrition</a><a href="/secteurs/pharmaceutique/">Pharmaceutique</a><a href="/secteurs/dermocosmetique/">Dermocosmétique</a><a href="/secteurs/ingredients/">Fabricants d’ingrédients</a><a href="/secteurs/recherche-scientifique/">Recherche scientifique</a><a href="/besoins/">Cas d’usage</a></div>
+   <div><strong class="mega-title">Ressources</strong><a href="/roi/">Simulateur ROI</a><a href="/assets/essai/pilote.html">Évaluer un pilote</a><a href="/blog/">Blog</a><a href="/sources/">Sources scientifiques</a><a href="/#faq">Questions fréquentes</a></div>
+   <div><strong class="mega-title">Entreprise</strong><a href="/">Evidaxo</a><a href="/contact/">Contact</a><a href="https://www.linkedin.com/company/evidaxo/" rel="noopener noreferrer">LinkedIn</a><a href="/conditions-utilisation/">Conditions d’utilisation</a></div>
+   <div><strong class="mega-title">Confiance et sécurité</strong><a href="/ia/">IA et contrôle humain</a><a href="/securite/">Sécurité</a><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Données personnelles</a><a href="/cookies/">Cookies et traceurs</a><button type="button" data-cookie-settings hidden>Gérer mes cookies</button></div>
+  </nav>
+ </div>
+ <div class="mega-contact"><a class="access-score" href="/accessibilite/#mesure">Accessibilité de l’accueil <span>Lighthouse · 100/100</span></a><a href="#top">Haut de page ↑</a></div>
+ <span class="wordmark" aria-hidden="true">Evidaxo</span>
+</footer>
+<script type="module" src="/assets/produit/mesure.js"></script>
+
+</body></html>
