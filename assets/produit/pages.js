@@ -173,3 +173,42 @@ if(evidence){
  };
  evidence.querySelector('.filter').hidden=false;
 }
+
+// One prepared study from the public exercise. This is separate from results returned by a live search.
+const committee=$('.committee-line');
+if(committee){
+ const pair=committee.querySelector('[data-pair]');
+ const {pmid,registry}=committee.dataset;
+ const nct=registry.split('/').pop();
+ if(/^[0-9]+$/.test(pmid)&&/^NCT[0-9]{8}$/.test(nct)){
+  pair.hidden=false;
+  pair.addEventListener('click',()=>{
+   const header='Essai;Type;PMID;Registre;Comparateur;Publication;Fiche du registre;Statut';
+   const row=['ROXI-APEX','Protocole',pmid,nct,'Apixaban','https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/',registry,'Rapprochement manuel à vérifier'];
+   saveFile('Evidaxo-ROXI-APEX.csv','text/csv;charset=utf-8','\ufeff'+header+'\r\n'+row.join(';')+'\r\n');
+  });
+ }
+}
+
+// Export only the published example. No input, network request, storage or tracking.
+const caseDownload=$('[data-case-download]');
+if(caseDownload){
+ caseDownload.hidden=false;
+ $('.save-note').hidden=false;
+ caseDownload.addEventListener('click',()=>{
+  const text=selector=>$(selector).textContent.trim();
+  const lines=[
+   'Evidaxo · Exercice sur dossier fictif',text('h1'),'',text('.review-sheet figcaption'),
+   text('#example-title'),text('.explain p'),'',
+   ...all('.review-sheet section').flatMap(section=>[section.querySelector('h3').textContent,section.querySelector('p').textContent,'']),
+   text('.review-result p'),'','À tester en équipe',text('.proof-test h2+p'),
+   text('.proof-test h3'),text('.proof-test h3+p'),'',
+   'Références à vérifier',...all('.proofline a[target]').map(a=>a.href),
+   '','Grille à compléter pendant la relecture',
+   '[ ] Source retrouvée et version vérifiée','[ ] Réserve identifiée','[ ] Décision motivée',
+   'Motif de la décision ________________________','Prochaine vérification ________________________','',
+   'Document de travail fictif. La décision appartient à votre équipe.'
+  ];
+  saveFile('Evidaxo-exercice-'+document.body.dataset.entry+'.txt','text/plain;charset=utf-8','\ufeff'+lines.join('\r\n'));
+ });
+}

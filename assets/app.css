@@ -80,7 +80,7 @@ h1, h2, h3, p { margin: 0; }
 .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
 .topbar-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .topbar-note { font-size: 12.5px; color: var(--ink-3); }
-.topbar-right { display: flex; align-items: center; gap: 8px; }
+.topbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .pill { display: inline-flex; align-items: center; gap: 7px; height: 28px; padding: 0 12px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); font-size: 12px; font-weight: 600; color: var(--ink-2); white-space: nowrap; }
 .pill--mint { background: var(--accent-soft); border-color: transparent; color: var(--accent-strong); }
 .pill i { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }

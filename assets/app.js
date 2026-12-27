@@ -109,6 +109,11 @@ import {
     else v.innerHTML = { plateforme: viewPlateforme, veille: viewVeille, copilote: viewCopilote, academie: viewAcademie, radar: viewRadar, gouvernance: viewGouvernance }[S.route]();
     if (S.route.startsWith('actif-')) drawTrace();
     if(!document.querySelector('[data-guide]'))$('.topbar-right').insertAdjacentHTML('afterbegin',guideButton);
+    // Never include a visitor’s search, question or arbitrary URL fragment in the subject.
+    const demoTopic = isMedicine(S.route) ? 'Veille médicament' : ROUTE_TITLE[S.route] || 'Veille scientifique';
+    for (const anchor of document.querySelectorAll('[data-demo-contact]')) {
+      anchor.href = 'mailto:contact@evidaxo.com?subject=' + encodeURIComponent('Démo Evidaxo · ' + demoTopic);
+    }
     dashboardGuide(S.route);
     if (pendingFocus) {
       const el = v.querySelector(pendingFocus);

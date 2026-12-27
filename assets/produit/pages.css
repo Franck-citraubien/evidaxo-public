@@ -381,3 +381,68 @@
 .perimeter{max-width:72ch;margin:12px 0 28px}
 .perimeter>summary{cursor:pointer;color:var(--green);font-weight:550;padding:8px 0}
 .perimeter p{margin-block:8px}
+
+/* Secteurs et fonctionnalités. La comparaison et son corrigé restent lisibles sans JS. */
+.review-example,.test-project,.pilot-offer{display:grid;grid-template-columns:minmax(0, .92fr) minmax(0, 1.08fr);align-items:center;gap:clamp(34px,6.6vw,112px)}
+.review-example .explain>small,.proof-test>small:first-child{display:block;color:var(--green);font-weight:580;margin-bottom:20px}
+.discovery main :is(.review-example,.test-project,.pilot-offer) h2{font-size:clamp(32px,3.8vw,66px)}
+.discovery main :is(.review-example,.test-project,.pilot-offer) p{max-width:54ch;font-size:clamp(16px,1.24vw,21px)}
+.explain p,.proof-test h2+p,.pilot-offer p{margin:24px 0}
+.review-sheet{margin:0;padding:clamp(16px,2.4vw,36px);background:#f8f7fb;border:1px solid #e4e0ec;border-radius:26px;box-shadow:0 12px 30px #27194208}
+.committee-line{margin-top:20px;padding-top:16px;border-top:1px solid #dcd7e4}
+.committee-line button{margin-top:8px;min-height:44px;text-align:left;background:none}
+.review-sheet figcaption{font-size:clamp(16px,1.36vw,22px);font-weight:600;letter-spacing:-.03em}
+.review-sheet section{margin-top:18px;padding:clamp(16px,1.64vw,26px);border-radius:16px}
+.review-sheet .first-draft{background:#ffeadf}
+.review-sheet .next-draft{background:#d6f6ed}
+.review-sheet h3,.proof-test h3{font-size:clamp(19px,1.54vw,26px)}
+.discovery main .review-sheet p,.discovery main .case-answers p{font-size:clamp(16px,1.13vw,18px);color:var(--ink)}
+.review-sheet h3+p,.proof-test h3+p{margin-top:10px}
+.review-result{display:flex;align-items:flex-start;gap:12px;margin:20px 2px 0}
+.review-result span{color:var(--green);flex:none;display:inline-flex}
+.review-result svg{width:24px;height:24px}
+.test-project{align-items:start}
+.proof-test button{margin-top:28px;min-height:48px;padding:12px 22px}
+.case-jumps{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 26px;margin:12px auto;padding:0 12px}
+.case-jumps a{display:inline-flex;align-items:center;min-height:44px;color:var(--green);font-size:16px;font-weight:550;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.case-jumps a:hover{text-decoration-thickness:2px}
+@media(max-width:550px){
+ .discovery .module-name{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 12px;align-items:center}
+ .module-name img{grid-row:span 2;width:60px;height:60px;margin:-4px}
+ .module-name .state{justify-self:start;padding:4px 12px;font-size:13px}
+ .case-jumps{gap:0 14px}
+ .case-jumps a{font-size:14px}
+}
+.proof-test .save-note:not([hidden]){display:block;margin-top:12px}
+.case-answers{min-width:0}
+.discovery main .case-answers h2{font-size:clamp(26px,2vw,36px);margin-bottom:20px;letter-spacing:-.04em}
+.case-answers details{padding:0 clamp(16px,1.8vw,28px);border-radius:18px;background:white;margin-top:10px}
+.case-answers summary{display:flex;align-items:center;justify-content:space-between;gap:18px;list-style:none;padding-block:22px;cursor:pointer;font-size:clamp(17px,1.33vw,22px);font-weight:540;line-height:1.32;letter-spacing:-.024em}
+.case-answers summary::-webkit-details-marker{display:none}
+.case-answers summary::after{content:"+";display:grid;place-items:center;flex:none;color:var(--green);background:#e2f5ef;font-size:22px;width:32px;height:32px;line-height:1;border-radius:50%}
+.case-answers details[open] summary::after{content:"−";color:white;background:#09695e}
+.case-answers details p{padding:0 0 22px}
+.case-answers a{display:inline-block;margin-bottom:24px}
+.pilot-offer{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.pilot-offer p{margin-bottom:0}
+.pilot-offer>div:last-child{display:flex;flex-direction:column;justify-self:center;align-items:flex-start;gap:22px;max-width:100%}
+.pilot-offer .ink-link:focus-visible{outline-color:currentColor}
+.pilot-offer.on-teal .action{background:white;color:var(--green)}
+.pilot-offer.on-teal .action:hover{background:#d7f9ec}
+.find-task{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5vw}
+.find-task a{display:grid;gap:10px;padding-block:24px;border-top:1px solid #dcd7e4;color:#514a63;font-size:15px}
+.find-task strong{color:var(--ink);font-weight:510;font-size:clamp(20px,1.65vw,27px);letter-spacing:-.035em;line-height:1.25}
+.find-task a span:last-child{font-size:16px;color:var(--green);font-weight:560}
+.find-task i{font-style:normal}
+.find-task a:hover strong{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+[data-case-download][hidden]{display:none}
+@media(max-width:940px){
+ .review-example,.test-project,.pilot-offer{grid-template-columns:minmax(0,1fr)}
+ .pilot-offer>div:last-child{justify-self:start}
+}
+@media(max-width:700px){
+ .find-task{grid-template-columns:minmax(0,1fr)}
+ .review-result{gap:6px}
+ .proof-test button{max-width:100%;padding-inline:16px;text-align:left;font-size:16px}
+ .case-answers summary{gap:12px}
+}
