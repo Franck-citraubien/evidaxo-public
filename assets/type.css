@@ -7,3 +7,6 @@
 :root{--sans:Inter,Arial,sans-serif;--mono:var(--sans);font-family:var(--sans);font-synthesis:none}
 :where(button,input,textarea,select,code,pre,kbd,samp){font-family:inherit}
 :where(h1,h2,h3,h4,h5,h6) em{font-family:inherit;font-style:normal;font-size:inherit}
+/* Page d’erreur statique sans feuille de mise en page. */
+body:has(>h1:first-child + p:last-child){color:#101f23;background:#f6f9fa}
+body:has(>h1:first-child + p:last-child) a{color:#245762}

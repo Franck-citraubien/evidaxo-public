@@ -1,8 +1,8 @@
 [hidden]{display:none!important}
-:root{--violet:#ede8ff;--jade:#c5f5e5;--abricot:#ffe4d5}
-.product-header{display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;background:white;border-radius:48px;box-shadow:0 6px 24px #25163e0b;height:68px;padding:0 12px 0 24px;z-index:5}
-.product-header .login{background:#08786c;color:white}
-.product-header .login:hover{background:#005e55}
+:root{--violet:#e6f0f7;--jade:#d7ede8;--abricot:#e8f1f1}
+.product-header{display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;background:white;border-radius:48px;box-shadow:0 6px 24px #18383f0b;height:68px;padding:0 12px 0 24px;z-index:5}
+.product-header .login{background:#18454c;color:white}
+.product-header .login:hover{background:#28616a}
 header #links{gap:clamp(14px,1.8vw,38px)}
 header #links a{padding:10px 0;font-weight:525;white-space:nowrap}
 header #links a:is(:hover,[aria-current]){color:var(--green)}
@@ -48,11 +48,11 @@ header .login,.brand{white-space:nowrap}
 header #links{gap:clamp(22px,3vw,54px);font-size:15px}
 .nav-section{position:relative;display:flex;align-items:center}
 .product-header .disclosure{width:34px;height:36px;border-radius:20px;margin-left:2px}
-.product-header .disclosure:is(:hover,[aria-expanded=true]){color:var(--green);background:#e5f7ef}
+.product-header .disclosure:is(:hover,[aria-expanded=true]){color:var(--green);background:#e8f4f1}
 .disclosure[aria-expanded=true] svg{transform:rotate(180deg)}
-.flyout{position:absolute;top:calc(100% + 15px);left:50%;transform:translateX(-50%);background:white;box-shadow:0 12px 40px #1e133326;border-radius:21px;padding:12px;min-width:298px;max-height:calc(100dvh - 125px);overflow:auto}
+.flyout{position:absolute;top:calc(100% + 15px);left:50%;transform:translateX(-50%);background:white;box-shadow:0 12px 40px #101f2326;border-radius:21px;padding:12px;min-width:298px;max-height:calc(100dvh - 125px);overflow:auto}
 header #links .flyout a{display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:12px;font-size:14px;min-height:44px}
-header #links .flyout a:hover{background:#f4f1fa;text-decoration:none}
+header #links .flyout a:hover{background:#f1f6f7;text-decoration:none}
 header #links .flyout .nav-all{justify-content:space-between;color:var(--green);border-top:1px solid var(--line);margin-top:7px;border-radius:0 0 12px 12px}
 #nav-modules{display:grid;grid-template-columns:repeat(2,minmax(215px,1fr))}
 #nav-modules .nav-all{grid-column:1/-1}
@@ -63,7 +63,7 @@ body footer.site-footer{display:block;color:var(--ink);padding:48px var(--pad) 2
  .product-header{gap:12px}
  .product-header #links:not(.open){display:none}
  .product-header .menu{display:grid;place-items:center}
- .product-header #links.open{position:absolute;display:flex;flex-direction:column;align-items:stretch;gap:2px;box-shadow:0 14px 30px #2718391a;border-radius:20px;background:white;max-height:min(480px,70dvh)}
+ .product-header #links.open{position:absolute;display:flex;flex-direction:column;align-items:stretch;gap:2px;box-shadow:0 14px 30px #101f231a;border-radius:20px;background:white;max-height:min(480px,70dvh)}
  .product-header .nav-section{flex-wrap:wrap;justify-content:space-between}
  header #links.open a{padding-left:12px;flex:auto}
  .product-header .disclosure{width:44px;height:44px}
@@ -82,7 +82,7 @@ body>.skip{position:absolute;top:-150px;left:20px;z-index:10;background:white;co
 body>.skip:focus{top:12px}
 .clear-filters{background:none;color:var(--green);font-weight:550;padding:12px 6px;text-decoration:underline;text-underline-offset:4px}
 /* Accès client discret : le bouton principal sert la démo. */
-header #links .account{color:#5c566b;font-weight:450}
+header #links .account{color:#364e55;font-weight:450}
 @media(min-width:1100px) and (max-width:1379px){
  .product-header{gap:12px;padding-inline:20px 12px}
  header.product-header #links{gap:clamp(10px,1.15vw,16px);font-size:14px}
@@ -90,3 +90,9 @@ header #links .account{color:#5c566b;font-weight:450}
 }
 @media(max-width:580px){.product-header{gap:6px}}
 @media(max-width:380px){.product-header{gap:4px}}
+
+/* Actions partagées par la vitrine et les parcours publics */
+.product-header{box-shadow:0 6px 26px #2c536310,inset 0 0 0 1px #244e5910}
+body .action:not(:disabled){background:#18454c;color:white}
+body .action:not(:disabled):hover{background:#28616a;color:white}
+body .action:not(:disabled) :is(i,b){background:#d6eee7;color:#173f46}

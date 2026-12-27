@@ -1,20 +1,20 @@
 :root {
   color-scheme: light;
   --gutter: clamp(20px, 4vw, 48px);
-  --canvas: #F7F7F6;
+  --canvas: #f6f9fa;
   --surface: #FFFFFF;
-  --surface-muted: #F0F0EF;
-  --raised: #F4F5F4;
-  --ink: #202120;
-  --ink-2: #575C59;
-  --ink-3: #777C79;
-  --line: #E7E8E6;
+  --surface-muted: #f1f6f7;
+  --raised: #f1f6f7;
+  --ink: #101f23;
+  --ink-2: #52656c;
+  --ink-3: #52656c;
+  --line: #dae5e7;
   --line-soft: #EEF0EE;
-  --line-strong: #D8DBD8;
+  --line-strong: #bed3d9;
   --divider: #ECEDEB;
-  --accent: #45B8AA;
-  --accent-strong: #167F73;
-  --accent-deep: #0E3D38;
+  --accent: #73aaa8;
+  --accent-strong: #245762;
+  --accent-deep: #18454c;
   --accent-soft: #DDF3EF;
   --accent-pale: #EEF9F7;
   --amber: #8F5400;
@@ -23,7 +23,7 @@
   --sky-soft: #E3F0FA;
   --rose: #B42318;
   --rose-soft: #FCE9E7;
-  --gradient-primary: linear-gradient(180deg, #74CDBC 0%, #52B8A5 52%, #3FA894 100%);
+  --gradient-primary: linear-gradient(180deg, #bfe4d9 0%, #73aaa8 52%, #73aaa8 100%);
   --gradient-ink: linear-gradient(180deg, #1F2120 0%, #4B514E 100%);
   --shadow-card: 0 20px 44px -36px rgba(20, 24, 22, .28), 0 1px 2px rgba(20, 24, 22, .03);
   --shadow-float: 0 26px 52px -30px rgba(20, 24, 22, .32), 0 2px 6px rgba(20, 24, 22, .04);
@@ -151,7 +151,7 @@ dialog::backdrop{background:#07190d61;backdrop-filter:blur(3px)}
 #sidebar{position:sticky;top:0;display:flex;flex-direction:column;gap:17px;height:100dvh;background:#fff;border-right:1px solid var(--line);padding:22px 15px 14px;overflow-y:auto;scrollbar-width:thin;z-index:11}
 .brand{font-size:19px;color:var(--ink);letter-spacing:-.055em;line-height:1.2;gap:7px}
 .brand b{font-weight:690}
-.brand b span{color:#167F73}
+.brand b span{color:#245762}
 .brand:hover{text-decoration:none}
 #sidebar .brand{margin:0 7px}
 .tenant,.profile{display:flex;flex-direction:column;gap:3px}
@@ -166,7 +166,7 @@ dialog::backdrop{background:#07190d61;backdrop-filter:blur(3px)}
 #sidebar nav a svg+svg{margin-left:auto}
 .profile{margin-top:auto;border-top:1px solid var(--line);padding:15px 10px 0}
 .profile .btn{align-self:flex-start;margin-left:-10px}
-.topbar{position:sticky;z-index:9;top:0;gap:14px;height:65px;background:#f7f7f6ec;backdrop-filter:blur(20px);padding:0 clamp(20px,3vw,48px);border-bottom:1px solid var(--line)}
+.topbar{position:sticky;z-index:9;top:0;gap:14px;height:65px;background:#f6f9faec;backdrop-filter:blur(20px);padding:0 clamp(20px,3vw,48px);border-bottom:1px solid var(--line)}
 .topbar .actions{margin-left:auto}
 .topbar .icon-btn{display:none}
 .btn.avatar{border-radius:50%;padding:0;width:34px;height:34px;min-height:0;background:#d1ede7;color:var(--accent-deep);border-color:#bde1da;font-size:12px}
