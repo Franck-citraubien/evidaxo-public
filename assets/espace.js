@@ -1043,7 +1043,7 @@ async function record(){
 }
 function reviews(){
  return title('Revue scientifique','Avis du laboratoire et décisions de revue.'+(canReview(s)?' Pour donner un avis, ouvrez la fiche de la référence.':''),link('#veille','Consulter la veille','primary')+(canReview(s)||s.user.role==='auditor'?button('Registre des décisions','register','','sm'):''))+
- `<section class="card stack"><h2>${num(s.reviews.length)} avis visibles</h2>${listTools(s.reviews.length,'Filtrer les avis')}${s.reviews.map(reviewRow).join('')||empty('Aucun avis visible. Commencez par examiner une référence.',link('#veille','Choisir une référence'))}</section>`+comparisonList();
+ `<section class="card stack"><h2>${num(s.reviews.length)} avis visible${s.reviews.length>1?'s':''}</h2>${listTools(s.reviews.length,'Filtrer les avis')}${s.reviews.map(reviewRow).join('')||empty('Aucun avis visible. Commencez par examiner une référence.',link('#veille','Choisir une référence'))}</section>`+comparisonList();
 }
 function cite(x){
  const doc=desc(s.docs,x.id);

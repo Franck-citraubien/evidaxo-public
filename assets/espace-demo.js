@@ -37,6 +37,10 @@ export async function demo(key){
   const root=$('#app');
   if(!c){root.innerHTML=`<main class="public"><h1>Parcours introuvable</h1>${link('/#secteurs','Voir les secteurs')}</main>`;return;}
   const href='https://pubmed.ncbi.nlm.nih.gov/'+c.pmid+'/';
+  const publicSite=!!document.querySelector('meta[name="pe-showcase"]');
+  const nextStep=(tone,signup)=>publicSite
+    ?link('mailto:contact@evidaxo.com?subject='+encodeURIComponent('Démo Evidaxo · '+c.name),'Demander une démo',tone)
+    :link('/espace/?sector='+encodeURIComponent(key)+'#inscription',signup,tone);
   const nodes=[
     {kind:'publication',title:'PMID '+c.pmid,reason:c.citation,url:href,icon:'newspaper'},
     {kind:'Substance',title:c.topic,reason:'La publication cite cette substance. L’expert doit examiner la formulation et le contexte.',icon:'flask-conical'},
@@ -73,14 +77,14 @@ export async function demo(key){
       case 8:return `<h2>${e(c.question)}</h2>${tag('Formation v2')}<fieldset class="choices"><legend>Choisissez une réponse</legend>${c.answers.map((a,i)=>`<label class="choice"><input type="radio" name="choice" value="${i}" required ${selected===i?'checked':''}><span>${e(a)}</span></label>`).join('')}</fieldset>${selected>=0?'<div role="status" data-feedback>'+statusLine((selected===c.correct?'Bonne réponse. ':'À revoir. ')+c.why,selected===c.correct?'':'warning')+'</div>':''}`;
       case 9:return `<h2>${count()?'Une notion à consolider':'La boucle de révision est terminée'}</h2><div class="meter-row"><div class="meter-stat"><b>3</b>actions ouvertes au départ</div>${icon('chevron-right',23)}<div class="meter-stat green"><b>${count()}</b>action${count()===1?'':'s'} restante${count()===1?'':'s'}</div></div>
         ${[['Fiche scientifique v2',approved],['Formation actualisée',updated],['Réponse au quiz',selected===c.correct]].map(([name,ok])=>`<div class="row list-row"><strong>${name}</strong>${tag(ok?'Terminé':'À revoir',ok?'green':'warn')}</div>`).join('')}
-        <p>Indicateur du cas fictif uniquement. Il compte les tâches ouvertes, sans mesurer la qualité scientifique du dossier.</p><div class="actions">${count()?button('Réessayer le quiz','retry','','primary'):link('/espace/#inscription','Créer mon espace','primary')}${button('Télécharger le bilan','recap','','','download')}${link('/assets/essai/pilote.html','Évaluer un pilote')}${link('/secteurs/','Changer de secteur')}${button('Recommencer','restart')}</div>`;
+        <p>Indicateur du cas fictif uniquement. Il compte les tâches ouvertes, sans mesurer la qualité scientifique du dossier.</p><div class="actions">${count()?button('Réessayer le quiz','retry','','primary'):nextStep('primary','Créer mon espace')}${button('Télécharger le bilan','recap','','','download')}${link('/assets/essai/pilote.html','Évaluer un pilote')}${link('/secteurs/','Changer de secteur')}${button('Recommencer','restart')}</div>`;
     }
   };
   function render(focus=false){
     closeGuide();
     visited.add(step);
     document.title=headings[step]+' · '+c.name+' · Evidaxo';
-    root.innerHTML=`<header class="public-head">${brand}<div class="actions">${link('/assets/essai/parcours.html','Toutes les démos','ghost sm')}${document.querySelector('meta[name="pe-showcase"]')?link('/#contact','Nous contacter','sm primary'):link('/espace/?sector='+encodeURIComponent(key)+'#inscription','Créer un compte','sm primary')}</div></header>
+    root.innerHTML=`<header class="public-head">${brand}<div class="actions">${link('/assets/essai/parcours.html','Toutes les démos','ghost sm')}${nextStep('sm primary','Créer un compte')}</div></header>
     <main class="public" id="content" tabindex="-1" data-sector="${key}">
       <div class="case-head">
         <img src="/assets/produit/pictos/${key==='recherche'?'innovation':key}.svg" alt="" width="68" height="68">
