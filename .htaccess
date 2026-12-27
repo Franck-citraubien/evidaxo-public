@@ -3,7 +3,7 @@ Require all granted
 ErrorDocument 404 /404.html
 
 <IfModule mod_headers.c>
-  Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+  Header always set Strict-Transport-Security "max-age=31536000" env=EVIDAXO_TLS
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "DENY"
   Header always set Referrer-Policy "no-referrer"
@@ -18,6 +18,9 @@ ErrorDocument 404 /404.html
 </IfModule>
 
 RewriteEngine On
+# Evaluate TLS in the same context as the OVH redirect, including the www response.
+RewriteCond %{HTTPS} =on [NC]
+RewriteRule ^ - [E=EVIDAXO_TLS:1]
 # Keep certificate renewal independent from the rest of the site.
 RewriteRule ^\.well-known/acme-challenge/[A-Za-z0-9_-]+$ - [L]
 RewriteRule (^|/)\. - [F,L]
