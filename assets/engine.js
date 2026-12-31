@@ -125,7 +125,7 @@ export function doseMg(value) {
   return Number(match[1].replace(',', '.')) * (unit === 'g' ? 1000 : unit === 'mg' ? 1 : .001);
 }
 
-export const RULE_VERSION = 'PE-2.0';
+export const RULE_VERSION = 'PE-2.1';
 export const eligible = p => p.d?.key !== 'protocol' && !(p.f?.retract || p.f?.correction) && !!p.url;
 export function distinct(pubs) {
   const seen = new Set();
@@ -172,7 +172,7 @@ const INTENTS = [
   ['regulatory', /reglement|regulat|efsa|anses|dgccrf|interdi|restriction/],
   ['summary', /trimestre|principaux|direction generale|risques et (les )?opportunites/],
   ['promising', /prometteu|opportunit|innovation|piste|nouvelles? molecule/],
-  ['risk', /risque|remettre en (question|cause)|securite|toleran|toxic|danger|signal|alerte|indesirable|contredi/],
+  ['risk', /risque|remettre en (question|cause)|securite|toleran|toxic|danger|signa(?:l|ux)|alerte|indesirable|contredi/],
   ['trials', /essai|clinicaltrials|recrut/],
 ];
 const LIMITS = { 'reg-2022-860': { active: 'riz-rouge', max: 3, unit: 'mg de monacolines' }, 'reg-2022-2340': { active: 'the-vert', max: 800, unit: "mg d'EGCG" }, 'efsa-2023-b6': { active: 'b6', max: 12, unit: 'mg' } };
@@ -231,6 +231,17 @@ function limitChecks(M) {
   return out;
 }
 
+const STOP_RISK = /\b(?:safety|adverse|toxic|toxicity|side effects?)\b/i;
+const STOP_DENIAL = /\b(?:no|not|non|without|unrelated|absence of|neither)\b.{0,60}\b(?:safety|adverse|toxic|toxicity|side effects?)\b/i;
+const STOP_EXCLUDED = /\b(?:safety|adverse events?|toxicity|side effects?)\b.{0,40}\b(?:not|unrelated|ruled out|excluded|never)\b/i;
+const STOP_ADMIN = /\b(?:routine safety monitoring|(?:data and )?safety monitoring (?:board|committee)|safety reporting (?:requirements|obligations))\b/gi;
+/** A reading cue only. The original sponsor text remains visible in the registry view. */
+export function stoppedForSafety(why) {
+  const clauses = String(why || '').split(/[.;\n]|\b(?:but|however|although)\b/i);
+  return clauses.map(part => part.replace(STOP_ADMIN, '')).some(part =>
+    STOP_RISK.test(part) && !STOP_DENIAL.test(part) && !STOP_EXCLUDED.test(part));
+}
+
 function buildSignals(M) {
   const sig = [], start = M.snap.start12;
   for (const a of Object.values(M.A)) {
@@ -238,12 +249,13 @@ function buildSignals(M) {
       if ((p.date || '') < start && !p.f.retract && !p.f.correction) continue;
       for (const g of pubSignals(p)) sig.push({ id: `${g.kind}:${a.id}:${p.id}`, active: a.id, dim: g.dim, mat: g.mat, auto: true, title: p.title, pub: p, date: p.date, why: g.why, src: 'Europe PMC' });
     }
-    const st = (a.trials.stoppedList || []).filter(t => /safety|adverse|toxic|side effect/i.test(t.why || ''));
+    const st = (a.trials.stoppedList || []).filter(t => stoppedForSafety(t.why));
     for (const t of st) sig.push({ id: `cli:${a.id}:${t.nct}`, active: a.id, dim: 'clinique', mat: 1, auto: true, title: `Essai arrêté : ${t.title}`, date: t.updated, why: `Motif déclaré : ${t.why}`, src: 'ClinicalTrials.gov', url: `https://clinicaltrials.gov/study/${t.nct}`, ref: t.nct });
   }
   for (const ev of M.events) sig.push({ id: `off:${ev.id}`, active: ev.active, dim: ev.dimension, mat: ev.maturity, auto: false, official: true, title: ev.title, date: ev.date, why: ev.kind, src: ev.issuer, url: ev.url, ref: ev.ref, ev });
   for (const s of sig) {
-    s.version = RULE_VERSION;
+    // Only the clinical cue changed. Do not invalidate unrelated local reviews.
+    s.version = s.id.startsWith('cli:') ? RULE_VERSION : 'PE-2.0';
     s.sourceId = s.pub?.pmid ? `PMID ${s.pub.pmid}` : s.ref || s.pub?.doi || s.pub?.id;
     s.products = M.productsOf(s.active).map(p => p.code);
     s.revision = [s.version, s.pub?.revised || s.date, s.title, s.why].join('|');
@@ -493,12 +505,13 @@ function risk(A, ctx, M, roleId) {
     if (off.length) parts.push(plural(off.length, 'texte officiel', 'textes officiels'));
     if (sci.length) parts.push(`${plural(sci.length, 'publication', 'publications')} sans effet significatif ou aux résultats mixtes`);
     if (sec.length) parts.push(`${plural(sec.length, 'publication', 'publications')} évoquant un risque`);
-    if (cli.length) parts.push(plural(cli.length, 'essai arrêté pour un motif de sécurité', 'essais arrêtés pour un motif de sécurité'));
+    if (cli.length) parts.push(plural(cli.length, 'motif d’arrêt à relire', 'motifs d’arrêt à relire'));
     if (ret.length) parts.push(plural(ret.length, 'avis éditorial', 'avis éditoriaux'));
     A.lead = `${plural(sig.length, 'signal concerne', 'signaux concernent')} ${scope} : ${list(parts)}.`;
   }
   A.paras.push('Seuls les textes officiels ont une portée établie. Les signaux automatiques sont préliminaires : ils doivent être qualifiés dans le radar avant toute révision de fiche.');
   A.items = sig.slice(0, 14).map(s => ({ mat: s.mat, title: s.title, url: s.pub ? s.pub.url : s.url, detail: s.why, meta: [M.A[s.active].label, DIM_LABEL[s.dim], s.pub ? `${s.pub.journal || 'Europe PMC'}` : s.src, fmtDate(s.date)] }));
+  if (cli.length) A.limits.push('Consultez le motif déclaré par le promoteur. Un mot lié à la sécurité ne suffit pas à expliquer un arrêt.');
   A.limits.push('Signaux détectés par règles sur titres et résumés : rappel et précision non mesurés à ce stade.');
   A.limits.push('ANSES non collectée automatiquement (accès robot bloqué) : la nutrivigilance française n\'est pas couverte.');
   A.validation = validation(M, roleId, ids, ctx.products);
